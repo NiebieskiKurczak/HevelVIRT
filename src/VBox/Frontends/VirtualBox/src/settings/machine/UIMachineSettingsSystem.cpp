@@ -26,7 +26,17 @@
  */
 
 /* Qt includes: */
+#include <QButtonGroup>
+#include <QComboBox>
+#include <QFrame>
+#include <QGridLayout>
+#include <QHBoxLayout>
+#include <QLabel>
+#include <QPushButton>
 #include <QVBoxLayout>
+
+/* COM includes: */
+#include "KVMExecutionEngine.h"
 
 /* GUI includes: */
 #include "QITabWidget.h"
@@ -84,6 +94,7 @@ struct UIDataSettingsMachineSystem
         , m_fEnabledPAE(false)
         , m_fEnabledNestedHwVirtEx(false)
         /* Acceleration data: */
+        , m_enmExecutionEngine(KVMExecutionEngine_Default)
         , m_paravirtProvider(KParavirtProvider_None)
         , m_fEnabledNestedPaging(false)
     {}
@@ -115,6 +126,7 @@ struct UIDataSettingsMachineSystem
                && (m_fEnabledPAE == other.m_fEnabledPAE)
                && (m_fEnabledNestedHwVirtEx == other.m_fEnabledNestedHwVirtEx)
                /* Acceleration data: */
+               && (m_enmExecutionEngine == other.m_enmExecutionEngine)
                && (m_paravirtProvider == other.m_paravirtProvider)
                && (m_fEnabledNestedPaging == other.m_fEnabledNestedPaging)
                ;
@@ -166,6 +178,8 @@ struct UIDataSettingsMachineSystem
     /** Holds whether the Nested HW Virt Ex is enabled. */
     bool  m_fEnabledNestedHwVirtEx;
 
+    /** Holds the VM execution engine. */
+    KVMExecutionEngine m_enmExecutionEngine;
     /** Holds the paravirtualization provider. */
     KParavirtProvider  m_paravirtProvider;
     /** Holds whether the Nested Paging is enabled. */
@@ -189,6 +203,8 @@ UIMachineSettingsSystem::UIMachineSettingsSystem()
     , m_pEditorExecCap(0)
     , m_pEditorProcessorFeatures(0)
     , m_pTabAcceleration(0)
+    , m_pLabelExecutionEngine(0)
+    , m_pComboExecutionEngine(0)
     , m_pEditorParavirtProvider(0)
     , m_pEditorAccelerationFeatures(0)
 {
@@ -326,6 +342,7 @@ void UIMachineSettingsSystem::loadToCacheFrom(QVariant &data)
     }
 
     /* Gather old 'Acceleration' data: */
+    oldSystemData.m_enmExecutionEngine = m_machine.GetVMExecutionEngine();
     oldSystemData.m_paravirtProvider = m_machine.GetParavirtProvider();
 
     /* Cache old data: */
@@ -375,6 +392,11 @@ void UIMachineSettingsSystem::getFromCache()
     }
 
     /* Load old 'Acceleration' data from cache: */
+    if (m_pComboExecutionEngine)
+    {
+        const int iIdx = m_pComboExecutionEngine->findData(QVariant::fromValue(static_cast<int>(oldSystemData.m_enmExecutionEngine)));
+        m_pComboExecutionEngine->setCurrentIndex(iIdx >= 0 ? iIdx : 0);
+    }
     if (m_pEditorParavirtProvider)
         m_pEditorParavirtProvider->setValue(oldSystemData.m_paravirtProvider);
     if (m_pEditorAccelerationFeatures)
@@ -444,6 +466,8 @@ void UIMachineSettingsSystem::putToCache()
     newSystemData.m_fEnabledNestedHwVirtEx = isNestedHWVirtExEnabled();
 
     /* Gather 'Acceleration' data: */
+    if (m_pComboExecutionEngine)
+        newSystemData.m_enmExecutionEngine = static_cast<KVMExecutionEngine>(m_pComboExecutionEngine->currentData().toInt());
     if (m_pEditorParavirtProvider)
         newSystemData.m_paravirtProvider = m_pEditorParavirtProvider->value();
     /* Enable Nested Paging automatically if it's supported and
@@ -624,7 +648,16 @@ void UIMachineSettingsSystem::sltRetranslateUI()
 {
     m_pTabWidget->setTabText(m_pTabWidget->indexOf(m_pTabMotherboard), tr("&Motherboard"));
     m_pTabWidget->setTabText(m_pTabWidget->indexOf(m_pTabProcessor), tr("&Processor"));
-    m_pTabWidget->setTabText(m_pTabWidget->indexOf(m_pTabAcceleration), tr("Acce&leration"));
+    m_pTabWidget->setTabText(m_pTabWidget->indexOf(m_pTabAcceleration), tr("Acce&leration / Engine"));
+    if (m_pLabelExecutionEngine)
+        m_pLabelExecutionEngine->setText(tr("Virtualization &Engine:"));
+    if (m_pComboExecutionEngine)
+    {
+        m_pComboExecutionEngine->setItemText(0, tr("Native (KVM / Hyper-V) — Default"));
+        m_pComboExecutionEngine->setItemText(1, tr("Legacy HM (vboxdrv fallback)"));
+        m_pComboExecutionEngine->setItemText(2, tr("Emulation (IEM interpreter)"));
+        m_pComboExecutionEngine->setItemText(3, tr("Recompiler (IEM JIT)"));
+    }
 
     updateMinimumLayoutHint();
 }
@@ -707,22 +740,129 @@ void UIMachineSettingsSystem::prepare()
 
 void UIMachineSettingsSystem::prepareWidgets()
 {
-    /* Prepare main layout: */
+    /* Prepare main flat layout (Museum Specimen mockup — no QTabWidget subtabs): */
     QVBoxLayout *pLayoutMain = new QVBoxLayout(this);
-    if (pLayoutMain)
-    {
-        /* Prepare tab-widget: */
-        m_pTabWidget = new QITabWidget(this);
-        if (m_pTabWidget)
-        {
-            /* Prepare each tab separately: */
-            prepareTabMotherboard();
-            prepareTabProcessor();
-            prepareTabAcceleration();
+    if (!pLayoutMain)
+        return;
 
-            pLayoutMain->addWidget(m_pTabWidget);
-        }
+    pLayoutMain->setContentsMargins(0, 4, 0, 8);
+    pLayoutMain->setSpacing(12);
+
+    /* Keep hidden legacy tab widget so existing helper/validator code remains safe: */
+    m_pTabWidget = new QITabWidget(this);
+    if (m_pTabWidget)
+    {
+        prepareTabMotherboard();
+        prepareTabProcessor();
+        prepareTabAcceleration();
+        m_pTabWidget->hide();
     }
+
+    auto makeSectionHeader = [this](const QString &strText) {
+        QLabel *pLbl = new QLabel(strText, this);
+        pLbl->setObjectName("HevelSectionHeader");
+        return pLbl;
+    };
+    auto makeRule = [this]() {
+        QFrame *pLine = new QFrame(this);
+        pLine->setObjectName("HevelRule");
+        pLine->setFrameShape(QFrame::HLine);
+        pLine->setFixedHeight(1);
+        return pLine;
+    };
+
+    /* === SECTION 1: VIRTUALIZATION ENGINE (3 flat clickable cards) === */
+    pLayoutMain->addWidget(makeSectionHeader(tr("VIRTUALIZATION ENGINE")));
+
+    QHBoxLayout *pEngineRow = new QHBoxLayout();
+    pEngineRow->setSpacing(10);
+    QButtonGroup *pEngineGroup = new QButtonGroup(this);
+    pEngineGroup->setExclusive(true);
+
+    struct EngineCardDef { KVMExecutionEngine enm; const char *pszTitle; const char *pszDesc; };
+    const EngineCardDef aCards[] = {
+        { KVMExecutionEngine_Default,     "Native (KVM / Hyper-V)\nDefault · Linux/Windows", "No kernel module (/dev/kvm / WHPX)." },
+        { KVMExecutionEngine_HwVirt,      "Legacy HM\nFallback",                              "Old VMMR0.r0 hypervisor (vboxdrv)." },
+        { KVMExecutionEngine_Interpreter, "Emulation (IEM)\nDebug / Legacy OS",               "Software CPU emulation." }
+    };
+    for (int i = 0; i < 3; ++i)
+    {
+        QPushButton *pCard = new QPushButton(QString("%1\n%2").arg(aCards[i].pszTitle, aCards[i].pszDesc), this);
+        pCard->setObjectName("HevelEngineCard");
+        pCard->setCheckable(true);
+        pCard->setMinimumHeight(74);
+        pCard->setProperty("hevelEngineId", static_cast<int>(aCards[i].enm));
+        if (m_pComboExecutionEngine && m_pComboExecutionEngine->currentIndex() == i)
+            pCard->setChecked(true);
+        pEngineGroup->addButton(pCard, static_cast<int>(aCards[i].enm));
+        pEngineRow->addWidget(pCard, 1);
+
+        connect(pCard, &QPushButton::clicked, this, [this, enm = aCards[i].enm]() {
+            if (m_pComboExecutionEngine)
+            {
+                const int iIdx = m_pComboExecutionEngine->findData(QVariant::fromValue(static_cast<int>(enm)));
+                if (iIdx >= 0)
+                    m_pComboExecutionEngine->setCurrentIndex(iIdx);
+            }
+        });
+    }
+    pLayoutMain->addLayout(pEngineRow);
+    /* Keep combo hidden and sync cards whenever cache loads: */
+    if (m_pLabelExecutionEngine) m_pLabelExecutionEngine->hide();
+    if (m_pComboExecutionEngine)
+    {
+        m_pComboExecutionEngine->hide();
+        connect(m_pComboExecutionEngine, QOverload<int>::of(&QComboBox::currentIndexChanged),
+                this, [this, pEngineGroup](int) {
+            if (!m_pComboExecutionEngine) return;
+            const int iVal = m_pComboExecutionEngine->currentData().toInt();
+            if (QAbstractButton *pBtn = pEngineGroup->button(iVal))
+                pBtn->setChecked(true);
+        });
+    }
+
+    pLayoutMain->addWidget(makeRule());
+
+    /* === SECTION 2: MEMORY & CPU === */
+    pLayoutMain->addWidget(makeSectionHeader(tr("MEMORY & CPU")));
+    if (m_pEditorBaseMemory) pLayoutMain->addWidget(m_pEditorBaseMemory);
+    if (m_pEditorVCPU)       pLayoutMain->addWidget(m_pEditorVCPU);
+
+    pLayoutMain->addWidget(makeRule());
+
+    /* === SECTION 3: BOOT === */
+    pLayoutMain->addWidget(makeSectionHeader(tr("BOOT")));
+    if (m_pEditorBootOrder) pLayoutMain->addWidget(m_pEditorBootOrder);
+
+    /* === COLLAPSIBLE ADVANCED DRAWER === */
+    QPushButton *pToggle = new QPushButton(tr("▸ More options (EFI, chipset, TPM, nested, paravirtualization)"), this);
+    pToggle->setObjectName("HevelMoreToggle");
+    pToggle->setCheckable(true);
+    pLayoutMain->addWidget(pToggle);
+
+    QWidget *pAdvContainer = new QWidget(this);
+    QVBoxLayout *pAdvLayout = new QVBoxLayout(pAdvContainer);
+    pAdvLayout->setContentsMargins(0, 8, 0, 0);
+    pAdvLayout->setSpacing(10);
+    if (m_pEditorMotherboardFeatures)  pAdvLayout->addWidget(m_pEditorMotherboardFeatures);
+    if (m_pEditorChipset)              pAdvLayout->addWidget(m_pEditorChipset);
+    if (m_pEditorTpm)                  pAdvLayout->addWidget(m_pEditorTpm);
+    if (m_pEditorPointingHID)          pAdvLayout->addWidget(m_pEditorPointingHID);
+    if (m_pEditorExecCap)              pAdvLayout->addWidget(m_pEditorExecCap);
+    if (m_pEditorProcessorFeatures)    pAdvLayout->addWidget(m_pEditorProcessorFeatures);
+    if (m_pEditorParavirtProvider)     pAdvLayout->addWidget(m_pEditorParavirtProvider);
+    if (m_pEditorAccelerationFeatures) pAdvLayout->addWidget(m_pEditorAccelerationFeatures);
+    pAdvContainer->setVisible(false);
+    pLayoutMain->addWidget(pAdvContainer);
+
+    connect(pToggle, &QPushButton::toggled, this, [pToggle, pAdvContainer](bool fOpen) {
+        pAdvContainer->setVisible(fOpen);
+        pToggle->setText(fOpen
+            ? QObject::tr("▾ More options (EFI, chipset, TPM, nested, paravirtualization)")
+            : QObject::tr("▸ More options (EFI, chipset, TPM, nested, paravirtualization)"));
+    });
+
+    pLayoutMain->addStretch(1);
 }
 
 void UIMachineSettingsSystem::prepareTabMotherboard()
@@ -866,12 +1006,26 @@ void UIMachineSettingsSystem::prepareTabAcceleration()
             pLayoutAcceleration->setContentsMargins(iLeft / 2, iTop / 2, iRight / 2, iBottom / 2);
 #endif
 
+            /* Prepare HevelVIRT execution engine selector: */
+            m_pLabelExecutionEngine = new QLabel(m_pTabAcceleration);
+            m_pComboExecutionEngine = new QComboBox(m_pTabAcceleration);
+            if (m_pLabelExecutionEngine && m_pComboExecutionEngine)
+            {
+                m_pLabelExecutionEngine->setBuddy(m_pComboExecutionEngine);
+                m_pComboExecutionEngine->addItem(QString(), static_cast<int>(KVMExecutionEngine_Default));
+                m_pComboExecutionEngine->addItem(QString(), static_cast<int>(KVMExecutionEngine_HwVirt));
+                m_pComboExecutionEngine->addItem(QString(), static_cast<int>(KVMExecutionEngine_Interpreter));
+                m_pComboExecutionEngine->addItem(QString(), static_cast<int>(KVMExecutionEngine_Recompiler));
+                pLayoutAcceleration->addWidget(m_pLabelExecutionEngine, 0, 0);
+                pLayoutAcceleration->addWidget(m_pComboExecutionEngine, 0, 1);
+            }
+
             /* Prepare paravirtualization provider editor: */
             m_pEditorParavirtProvider = new UIParavirtProviderEditor(m_pTabAcceleration);
             if (m_pEditorParavirtProvider)
             {
                 m_pTabAcceleration->addEditor(m_pEditorParavirtProvider);
-                pLayoutAcceleration->addWidget(m_pEditorParavirtProvider, 0, 0, 1, 2);
+                pLayoutAcceleration->addWidget(m_pEditorParavirtProvider, 1, 0, 1, 2);
             }
 
             /* Prepare acceleration features editor: */
@@ -881,7 +1035,7 @@ void UIMachineSettingsSystem::prepareTabAcceleration()
             if (m_pEditorAccelerationFeatures)
             {
                 m_pTabAcceleration->addEditor(m_pEditorAccelerationFeatures);
-                pLayoutAcceleration->addWidget(m_pEditorAccelerationFeatures, 1, 0);
+                pLayoutAcceleration->addWidget(m_pEditorAccelerationFeatures, 2, 0);
             }
 
             addEditor(m_pTabAcceleration);
@@ -1210,6 +1364,12 @@ bool UIMachineSettingsSystem::saveAccelerationData()
         /* Get new data from cache: */
         const UIDataSettingsMachineSystem &newSystemData = m_pCache->data();
 
+        /* Save execution engine: */
+        if (fSuccess && isMachineOffline() && newSystemData.m_enmExecutionEngine != oldSystemData.m_enmExecutionEngine)
+        {
+            m_machine.SetVMExecutionEngine(newSystemData.m_enmExecutionEngine);
+            fSuccess = m_machine.isOk();
+        }
         /* Save paravirtualization provider: */
         if (fSuccess && isMachineOffline() && newSystemData.m_paravirtProvider != oldSystemData.m_paravirtProvider)
         {

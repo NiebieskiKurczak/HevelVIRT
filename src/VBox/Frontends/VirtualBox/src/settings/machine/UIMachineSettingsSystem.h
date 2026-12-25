@@ -40,6 +40,8 @@
 /* Forward declarations: */
 struct UIDataSettingsMachineSystem;
 typedef UISettingsCache<UIDataSettingsMachineSystem> UISettingsCacheMachineSystem;
+class QComboBox;
+class QLabel;
 class QITabWidget;
 class UIAccelerationFeaturesEditor;
 class UIBaseMemoryEditor;
@@ -189,6 +191,10 @@ private:
 
         /** Holds the 'Acceleration' tab instance. */
         UIEditor                     *m_pTabAcceleration;
+        /** Holds the execution engine label instance. */
+        QLabel                       *m_pLabelExecutionEngine;
+        /** Holds the execution engine selector instance. */
+        QComboBox                    *m_pComboExecutionEngine;
         /** Holds the paravirtualization provider editor instance. */
         UIParavirtProviderEditor     *m_pEditorParavirtProvider;
         /** Holds the acceleration features editor instance. */

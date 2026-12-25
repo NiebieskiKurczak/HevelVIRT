@@ -683,11 +683,12 @@ void UIFilterEditor::adjustEditorGeometry()
                        : 0;
     m_pToolButton->setGeometry(iButtonX, iButtonY, iMinimumButtonWidth, iMinimumButtonHeight);
 
-    /* Update minimum/maximum filter editor width: */
-    m_iUnfocusedEditorWidth = qMin(iWidth / 2 - iMinimumButtonWidth, iMinimumEditorWidth);
-    m_iFocusedEditorWidth = qMax(iWidth - iMinimumButtonWidth, iMinimumEditorWidth);
+    /* HevelVIRT: Keep search bar full width at all times (never collapse on unfocus). */
+    const int iFullWidth = qMax(iWidth - iMinimumButtonWidth, iMinimumEditorWidth);
+    m_iUnfocusedEditorWidth = iFullWidth;
+    m_iFocusedEditorWidth = iFullWidth;
     m_pAnimation->update();
-    setEditorWidth(m_fFocused ? m_iFocusedEditorWidth : m_iUnfocusedEditorWidth);
+    setEditorWidth(iFullWidth);
 }
 
 void UIFilterEditor::adjustEditorButtonIcon()
@@ -1078,8 +1079,9 @@ void UIAdvancedSettingsDialog::polishEvent()
     /* Apply actual experience mode: */
     sltHandleExperienceModeChanged();
 
-    /* Resize to minimum size: */
-    resize(minimumSizeHint());
+    /* Resize comfortably so all 3 engine cards and sidebar fit cleanly: */
+    setMinimumSize(940, 620);
+    resize(qMax(960, minimumSizeHint().width()), qMax(640, minimumSizeHint().height()));
     /* Explicit centering according to our parent: */
     gpDesktop->centerWidget(this, parentWidget(), false);
 
@@ -1422,13 +1424,11 @@ void UIAdvancedSettingsDialog::sltHandleExperienceModeCheckBoxChanged()
 
 void UIAdvancedSettingsDialog::sltHandleExperienceModeChanged()
 {
-    /* Acquire actual value: */
-    const bool fExpertMode = gEDataManager->isSettingsInExpertMode();
-
-    /* Update check-box state: */
+    /* HevelVIRT: Always show all settings (no Basic / Expert split). */
     m_pCheckBoxMode->blockSignals(true);
-    m_pCheckBoxMode->setChecked(fExpertMode);
+    m_pCheckBoxMode->setChecked(true);
     m_pCheckBoxMode->blockSignals(false);
+    m_pCheckBoxMode->hide();
 
     /* Reapply mode: */
     sltApplyFilteringRules();
@@ -1436,9 +1436,9 @@ void UIAdvancedSettingsDialog::sltHandleExperienceModeChanged()
 
 void UIAdvancedSettingsDialog::sltApplyFilteringRules()
 {
-    /* Filter-out page contents: */
+    /* Filter-out page contents (always expert mode — no Basic/Expert hiding): */
     foreach (UISettingsPageFrame *pFrame, m_frames.values())
-        pFrame->filterOut(m_pCheckBoxMode->isChecked(),
+        pFrame->filterOut(true,
                           m_pEditorFilter->text(),
                           m_flags);
 
@@ -1525,14 +1525,28 @@ void UIAdvancedSettingsDialog::prepare()
                 this, &UIAdvancedSettingsDialog::sltUpdateDisabledWidgetsLookAndFeel);
     }
 
-    /* Prepare central-widget: */
+    /* Prepare central-widget — colors come strictly from UICommon::loadColorTheme()
+     * (Auto / Light: Museum Specimen / Dark: Engraved Night Plate). */
     setCentralWidget(new QWidget);
     if (centralWidget())
     {
-        /* Prepare main layout: */
-        m_pLayoutMain = new QGridLayout(centralWidget());
+        centralWidget()->setObjectName("HevelSettingsRoot");
+        centralWidget()->setAutoFillBackground(true);
+        centralWidget()->setObjectName("HevelSettingsRoot");
+
+        QVBoxLayout *pRootVLayout = new QVBoxLayout(centralWidget());
+        pRootVLayout->setContentsMargins(0, 0, 0, 0);
+        pRootVLayout->setSpacing(0);
+
+        /* Prepare main layout (no top header strip): */
+        m_pLayoutMain = new QGridLayout();
         if (m_pLayoutMain)
         {
+            m_pLayoutMain->setContentsMargins(12, 12, 16, 12);
+            m_pLayoutMain->setHorizontalSpacing(14);
+            m_pLayoutMain->setVerticalSpacing(8);
+            pRootVLayout->addLayout(m_pLayoutMain, 1);
+
             /* Prepare widgets: */
             prepareSelector();
             prepareScrollArea();
@@ -1557,29 +1571,29 @@ void UIAdvancedSettingsDialog::prepareSelector()
     m_pLayoutMain->setColumnStretch(2, 1);
 
     /* Prepare mode checkbox: */
+    /* HevelVIRT: Keep Basic/Expert toggle hidden — single unified view. */
     m_pCheckBoxMode = new UIModeCheckBox(centralWidget());
     if (m_pCheckBoxMode)
     {
-        connect(m_pCheckBoxMode, &UIModeCheckBox::stateChanged,
-                this, &UIAdvancedSettingsDialog::sltHandleExperienceModeCheckBoxChanged);
-        connect(gEDataManager, &UIExtraDataManager::sigSettingsExpertModeChange,
-                this, &UIAdvancedSettingsDialog::sltHandleExperienceModeChanged);
-        m_pLayoutMain->addWidget(m_pCheckBoxMode, 0, 0);
+        m_pCheckBoxMode->setChecked(true);
+        m_pCheckBoxMode->hide();
+    }
+
+    /* Prepare filter editor at top of left sidebar: */
+    m_pEditorFilter = new UIFilterEditor(centralWidget());
+    if (m_pEditorFilter)
+    {
+        m_pEditorFilter->setMinimumWidth(196);
+        m_pEditorFilter->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Fixed);
+        connect(m_pEditorFilter, &UIFilterEditor::sigTextChanged,
+                this, &UIAdvancedSettingsDialog::sltApplyFilteringRules);
+        m_pLayoutMain->addWidget(m_pEditorFilter, 0, 0);
     }
 
     /* Prepare classical list-widget selector: */
     m_pSelector = new UISettingsSelectorListWidget(centralWidget());
     if (m_pSelector)
         m_pLayoutMain->addWidget(m_pSelector->widget(), 1, 0);
-
-    /* Prepare filter editor: */
-    m_pEditorFilter = new UIFilterEditor(centralWidget());
-    if (m_pEditorFilter)
-    {
-        connect(m_pEditorFilter, &UIFilterEditor::sigTextChanged,
-                this, &UIAdvancedSettingsDialog::sltApplyFilteringRules);
-        m_pLayoutMain->addWidget(m_pEditorFilter, 0, 2);
-    }
 
     /* Configure selector created above: */
     if (m_pSelector)
@@ -1616,8 +1630,8 @@ void UIAdvancedSettingsDialog::prepareScrollArea()
             m_pScrollArea->setWidget(m_pScrollViewport);
         }
 
-        /* Add scroll-area into main layout: */
-        m_pLayoutMain->addWidget(m_pScrollArea, 1, 2);
+        /* Add scroll-area across full right column: */
+        m_pLayoutMain->addWidget(m_pScrollArea, 0, 2, 2, 1);
     }
 }
 

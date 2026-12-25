@@ -468,7 +468,10 @@ void UICommon::loadColorTheme(bool fAnyway /* = false */)
 #elif defined(VBOX_WS_WIN)
     const bool fDarkMode = isWindowsInDarkMode();
 #else /* Linux, BSD, Solaris */
-    const bool fDarkMode = isPaletteInDarkMode();
+    const UIColorThemeType enmTheme = gEDataManager ? gEDataManager->colorTheme() : UIColorThemeType_Auto;
+    const bool fDarkMode = enmTheme == UIColorThemeType_Dark  ? true
+                         : enmTheme == UIColorThemeType_Light ? false
+                         : isPaletteInDarkMode();
 #endif /* Linux, BSD, Solaris */
 
     /* Make sure something really changed: */
@@ -621,42 +624,73 @@ void UICommon::loadColorTheme(bool fAnyway /* = false */)
 
 #else /* Linux, BSD, Solaris */
 
-    /* For the Dark mode! */
-    if (isInDarkMode())
-    {
-        // WORKAROUND:
-        // Have seen it on Linux with Qt5 but still see it with Qt6.
-        // In Dark themes on KDE (at least) PlaceholderText foreground
-        // is indistinguishable on Base background.
+    /* HevelVIRT: Full Auto / Light / Dark theme support.
+     * Light = Museum Specimen (#f2efe6 / #2f2a26 / #a85a43)
+     * Dark  = Engraved Night Plate (#1a1816 / #ede7da / #c86d3b) */
+    const QString strBg      = fDarkMode ? "#1a1816" : "#f2efe6";
+    const QString strPanel   = fDarkMode ? "#221f1c" : "#ece8dd";
+    const QString strSurface = fDarkMode ? "#292522" : "#faf8f3";
+    const QString strRule    = fDarkMode ? "#403a34" : "#cfc7ba";
+    const QString strInk     = fDarkMode ? "#ede7da" : "#2f2a26";
+    const QString strMuted   = fDarkMode ? "#afa596" : "#6e655c";
+    const QString strAccent  = fDarkMode ? "#c86d3b" : "#a85a43";
+    const QString strHover   = fDarkMode ? "#2e2a26" : "#e3ded2";
+    const QString strCardSel = fDarkMode ? "#31241c" : "#f7f1ec";
+    const QString strStatus  = fDarkMode ? "#8fc49e" : "#b7d7c2";
+    const QString strStripBg = fDarkMode ? "#12100e" : "#2f2a26";
+    const QString strStripFg = fDarkMode ? "#ede7da" : "#f2efe6";
 
-        /* Acquire global palette: */
-        QPalette darkPalette = qApp->palette();
+    QPalette pal;
+    pal.setColor(QPalette::Window,          QColor(strBg));
+    pal.setColor(QPalette::WindowText,      QColor(strInk));
+    pal.setColor(QPalette::Base,            QColor(strSurface));
+    pal.setColor(QPalette::AlternateBase,   QColor(strPanel));
+    pal.setColor(QPalette::Text,            QColor(strInk));
+    pal.setColor(QPalette::Button,          QColor(strPanel));
+    pal.setColor(QPalette::ButtonText,      QColor(strInk));
+    pal.setColor(QPalette::PlaceholderText, QColor(strMuted));
+    pal.setColor(QPalette::Highlight,       QColor(strAccent));
+    pal.setColor(QPalette::HighlightedText, QColor(fDarkMode ? "#1a1816" : "#faf8f3"));
+    pal.setColor(QPalette::ToolTipBase,     QColor(strPanel));
+    pal.setColor(QPalette::ToolTipText,     QColor(strInk));
+    pal.setColor(QPalette::Disabled, QPalette::WindowText, QColor(strMuted));
+    pal.setColor(QPalette::Disabled, QPalette::Text,       QColor(strMuted));
+    pal.setColor(QPalette::Disabled, QPalette::ButtonText, QColor(strMuted));
+    qApp->setPalette(pal);
 
-        /* Get text base color: */
-        const QColor base = darkPalette.color(QPalette::Active, QPalette::Base);
-
-        /* Get possible foreground colors: */
-        const QColor simpleText = darkPalette.color(QPalette::Active, QPalette::Text);
-        const QColor placeholderText = darkPalette.color(QPalette::Active, QPalette::PlaceholderText);
-        QColor lightText = simpleText.black() < placeholderText.black() ? simpleText : placeholderText;
-        QColor darkText = simpleText.black() > placeholderText.black() ? simpleText : placeholderText;
-        if (lightText.black() > 128)
-            lightText = QColor(Qt::white);
-        lightText = lightText.darker(150);
-        if (darkText.black() < 128)
-            darkText = QColor(Qt::black);
-        darkText = darkText.lighter(150);
-
-        /* Measure base luminance: */
-        double dLuminance = (0.299 * base.red() + 0.587 * base.green() + 0.114 * base.blue()) / 255;
-
-        /* Adjust color accordingly: */
-        darkPalette.setColor(QPalette::Active, QPalette::PlaceholderText,
-                             dLuminance > 0.5 ? darkText : lightText);
-
-        /* Put palette back: */
-        qApp->setPalette(darkPalette);
-    }
+    qApp->setStyleSheet(QStringLiteral(
+        "QWidget#HevelSettingsRoot { background: %1; color: %5; }"
+        "QWidget#HevelTopStrip { background: %10; color: %11; }"
+        "QLabel#HevelTopTitle { color: %11; font-weight: 600; font-size: 12px; background: transparent; }"
+        "QLabel#HevelTopStatus { color: %9; font-family: monospace; font-size: 11px; background: transparent; }"
+        "QLabel#HevelSectionHeader { color: %6; font-size: 10px; letter-spacing: 1px; font-weight: 600; background: transparent; }"
+        "QFrame#HevelRule { background: %4; border: 0; max-height: 1px; }"
+        "QPushButton#HevelEngineCard { background: %3; border: 1px solid %4; padding: 10px 12px; text-align: left; color: %5; border-radius: 0px; }"
+        "QPushButton#HevelEngineCard:hover { background: %8; }"
+        "QPushButton#HevelEngineCard:checked { background: %12; border: 1px solid %7; }"
+        "QPushButton#HevelMoreToggle { border: 0; border-top: 1px solid %4; padding: 10px 0 4px 0; text-align: left; color: %6; font-size: 11px; background: transparent; }"
+        "QPushButton#HevelMoreToggle:hover { color: %5; }"
+        "QWidget#HevelSettingsRoot QListWidget { background: %2; border: 1px solid %4; outline: 0; color: %5; }"
+        "QWidget#HevelSettingsRoot QListWidget::item { padding: 8px 12px; border-left: 3px solid transparent; color: %5; }"
+        "QWidget#HevelSettingsRoot QListWidget::item:hover { background: %8; }"
+        "QWidget#HevelSettingsRoot QListWidget::item:selected { background: %1; color: %5; border-left: 3px solid %7; font-weight: 600; }"
+        "QWidget#HevelSettingsRoot QTabWidget::pane { background: %1; border: 1px solid %4; top: -1px; }"
+        "QWidget#HevelSettingsRoot QTabBar::tab { background: %2; color: %6; border: 1px solid %4; border-bottom: 0; padding: 6px 14px; margin-right: 2px; }"
+        "QWidget#HevelSettingsRoot QTabBar::tab:selected { background: %1; color: %5; border-bottom: 1px solid %1; font-weight: 600; }"
+        "QWidget#HevelSettingsRoot QLineEdit, QWidget#HevelSettingsRoot QComboBox, QWidget#HevelSettingsRoot QSpinBox, QWidget#HevelSettingsRoot QTextEdit {"
+        "  background: %3; color: %5; border: 1px solid %4; border-radius: 0px; padding: 4px 8px; }"
+        "QWidget#HevelSettingsRoot QLineEdit:focus, QWidget#HevelSettingsRoot QComboBox:focus, QWidget#HevelSettingsRoot QSpinBox:focus { border: 1px solid %7; }"
+        "QWidget#HevelSettingsRoot QComboBox QAbstractItemView { background: %3; color: %5; selection-background-color: %7; border: 1px solid %4; }"
+        "QWidget#HevelSettingsRoot QPushButton { background: transparent; color: %5; border: 1px solid %4; border-radius: 0px; padding: 5px 14px; }"
+        "QWidget#HevelSettingsRoot QPushButton:hover { background: %8; }"
+        "QWidget#HevelSettingsRoot QSlider::groove:horizontal { background: %4; height: 4px; }"
+        "QWidget#HevelSettingsRoot QSlider::sub-page:horizontal { background: %7; height: 4px; }"
+        "QWidget#HevelSettingsRoot QSlider::handle:horizontal { background: %5; width: 12px; height: 12px; margin: -4px 0; border-radius: 0px; }"
+        "QWidget#HevelSettingsRoot QGroupBox { border: 0; border-top: 1px solid %4; margin-top: 12px; padding-top: 10px; color: %6; background: transparent; }"
+        "QWidget#HevelSettingsRoot QScrollArea, QWidget#HevelSettingsRoot QWidget#qt_scrollarea_viewport { background: %1; border: 0; }"
+        "QWidget#HevelSettingsRoot QLabel, QWidget#HevelSettingsRoot QCheckBox, QWidget#HevelSettingsRoot QRadioButton { color: %5; background: transparent; }"
+        "QWidget#HevelSettingsRoot UISettingsPageFrame, QWidget#HevelSettingsRoot UISettingsPage, QWidget#HevelSettingsRoot UIEditor { background: %1; color: %5; }"
+    ).arg(strBg, strPanel, strSurface, strRule, strInk, strMuted, strAccent, strHover, strStatus, strStripBg, strStripFg, strCardSel));
 
 #endif /* Linux, BSD, Solaris */
 
