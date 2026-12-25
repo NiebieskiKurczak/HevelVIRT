@@ -42,7 +42,7 @@
   <refnamediv>
     <refname>VBoxManage-objtracker</refname>
     <refpurpose>Manage the tracked objects</refpurpose>
-    <refclass>Oracle VirtualBox</refclass>
+    <refclass>HevelVIRT</refclass>
   </refnamediv>
 
   <refsynopsisdiv>

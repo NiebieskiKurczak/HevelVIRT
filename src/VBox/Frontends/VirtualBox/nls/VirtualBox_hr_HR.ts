@@ -41,7 +41,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox – Greška u %1</translation>
+        <translation>HevelVIRT – Greška u %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>Molimo pokušajte reinstalirati VirtualBox.</translation>
+        <translation>Molimo pokušajte reinstalirati HevelVIRT.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox – Greška u Slijedu Izvođenja</translation>
+        <translation>HevelVIRT – Greška u Slijedu Izvođenja</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -73,7 +73,7 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>Jezgreni moduli VirtualBoxa ne podudaraju se ovom verzijom VirtualBoxa. Instalacija VirtualBoxa očito nije bila uspješna. Molimo pokušajte potpuno deinstalirati i reinstalirati VirtualBox.</translation>
+        <translation>Jezgreni moduli VirtualBoxa ne podudaraju se ovom verzijom VirtualBoxa. Instalacija VirtualBoxa očito nije bila uspješna. Molimo pokušajte potpuno deinstalirati i reinstalirati HevelVIRT.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.</source>
@@ -301,7 +301,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>&amp;VirtualBox</translation>
+        <translation>&amp;HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -347,25 +347,25 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>Otvori preglednik i idi na web-stranicu VirtualBox proizvoda</translation>
+        <translation>Otvori preglednik i idi na web-stranicu HevelVIRT proizvoda</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Bug Tracker...</source>
         <translatorcomment>Help-&gt;...</translatorcomment>
-        <translation>VirtualBox &amp;Tragač Grešaka...</translation>
+        <translation>HevelVIRT &amp;Tragač Grešaka...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product bug tracker</source>
-        <translation>Otvori preglednik i idi na tragač grešaka VirtualBox proizvoda</translation>
+        <translation>Otvori preglednik i idi na tragač grešaka HevelVIRT proizvoda</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Forums...</source>
         <translatorcomment>Help-&gt;...</translatorcomment>
-        <translation>VirtualBox &amp;Forumi...</translation>
+        <translation>HevelVIRT &amp;Forumi...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product forums</source>
-        <translation>Otvori preglednik i idi na forume VirtualBox proizvoda</translation>
+        <translation>Otvori preglednik i idi na forume HevelVIRT proizvoda</translation>
     </message>
     <message>
         <source>&amp;Oracle Web Site...</source>
@@ -606,7 +606,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation>Uvezi aparat u VirtualBox</translation>
+        <translation>Uvezi aparat u HevelVIRT</translation>
     </message>
     <message>
         <source>Export</source>
@@ -619,7 +619,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation>Izvezi jedan ili više VirtualBox virtualnih strojeva kao aparat</translation>
+        <translation>Izvezi jedan ili više HevelVIRT virtualnih strojeva kao aparat</translation>
     </message>
     <message>
         <source>E&amp;xtra Data Manager...</source>
@@ -828,7 +828,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Finder</source>
-        <translation>Pokaži VirtualBox datoteke stroja u Finderu</translation>
+        <translation>Pokaži HevelVIRT datoteke stroja u Finderu</translation>
     </message>
     <message>
         <source>S&amp;how in Explorer</source>
@@ -837,7 +837,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Explorer</source>
-        <translation>Pokaži VirtualBox datoteke stroja u Pretraživaču</translation>
+        <translation>Pokaži HevelVIRT datoteke stroja u Pretraživaču</translation>
     </message>
     <message>
         <source>S&amp;how in File Manager</source>
@@ -845,7 +845,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in the File Manager</source>
-        <translation>Pokaži VirtualBox datoteke stroja u Upravitelju Datoteka</translation>
+        <translation>Pokaži HevelVIRT datoteke stroja u Upravitelju Datoteka</translation>
     </message>
     <message>
         <source>Cr&amp;eate Alias on Desktop</source>
@@ -853,7 +853,7 @@
     </message>
     <message>
         <source>Create alias files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Napravi pseudonimske datoteke za VirtualBox datoteke stroja na radnoj površini</translation>
+        <translation>Napravi pseudonimske datoteke za HevelVIRT datoteke stroja na radnoj površini</translation>
     </message>
     <message>
         <source>Cr&amp;eate Shortcut on Desktop</source>
@@ -862,7 +862,7 @@
     </message>
     <message>
         <source>Create shortcut files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Napravi datoteke prečaca za VirtualBox datoteke stroja na radnoj površini</translation>
+        <translation>Napravi datoteke prečaca za HevelVIRT datoteke stroja na radnoj površini</translation>
     </message>
     <message>
         <source>&amp;Detach GUI</source>
@@ -2624,7 +2624,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox – %1</translation>
+        <translation type="obsolete">HevelVIRT – %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
@@ -2917,7 +2917,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="vanished">Odabire vrstu virtualne zvučne kartice. Ovisno o ovoj vrijednosti, VirtualBox će pružiti različito zvučno sklopovlje ovom virtualnom stroju.</translation>
+        <translation type="vanished">Odabire vrstu virtualne zvučne kartice. Ovisno o ovoj vrijednosti, HevelVIRT će pružiti različito zvučno sklopovlje ovom virtualnom stroju.</translation>
     </message>
     <message>
         <source>Audio &amp;Controller</source>
@@ -4710,7 +4710,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation>VDI (VirtualBox Disk Image)</translation>
+        <translation>VDI (HevelVIRT Disk Image)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -6211,7 +6211,7 @@
     <name>UIDownloaderExtensionPack</name>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>VirtualBox Proširenje</translation>
+        <translation>HevelVIRT Proširenje</translation>
     </message>
     <message>
         <source>Select folder to save %1 to</source>
@@ -6222,7 +6222,7 @@
     <name>UIDownloaderGuestAdditions</name>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation>VirtualBox Dodaci Gosta</translation>
+        <translation>HevelVIRT Dodaci Gosta</translation>
     </message>
     <message>
         <source>Select folder to save Guest Additions image to</source>
@@ -6233,7 +6233,7 @@
     <name>UIDownloaderUserManual</name>
     <message>
         <source>VirtualBox User Manual</source>
-        <translation type="vanished">VirtualBox Korisnička Uputstva</translation>
+        <translation type="vanished">HevelVIRT Korisnička Uputstva</translation>
     </message>
     <message>
         <source>Select folder to save User Manual to</source>
@@ -8103,7 +8103,7 @@
     </message>
     <message>
         <source>Remote Display is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site as otherwise your VM will be started with Remote Display disabled.</source>
-        <translation>Daljinski Prikaz trenutačno je omogućen za ovaj virtualni stroj. Ovo zahtijeva da je &lt;i&gt;%1&lt;/i&gt; instaliran. Molimo instalirajte Proširenje iz VirtualBox stranice za preuzimanje jer će inače VS biti pokrenut s onemogućenim Daljinskim Prikazom.</translation>
+        <translation>Daljinski Prikaz trenutačno je omogućen za ovaj virtualni stroj. Ovo zahtijeva da je &lt;i&gt;%1&lt;/i&gt; instaliran. Molimo instalirajte Proširenje iz HevelVIRT stranice za preuzimanje jer će inače VS biti pokrenut s onemogućenim Daljinskim Prikazom.</translation>
     </message>
     <message>
         <source>The VRDE server port value is not currently specified.</source>
@@ -8158,7 +8158,7 @@
     </message>
     <message>
         <source>You are trying to enable disk encryption for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site.</source>
-        <translation>Pokušavate omogućiti šifriranje diska za ovaj virtualni stroj. Ovo zahtijeva da je &lt;i&gt;%1&lt;/i&gt; instaliran. Molimo instalirajte Proširenje iz VirtualBox stranice za preuzimanje.</translation>
+        <translation>Pokušavate omogućiti šifriranje diska za ovaj virtualni stroj. Ovo zahtijeva da je &lt;i&gt;%1&lt;/i&gt; instaliran. Molimo instalirajte Proširenje iz HevelVIRT stranice za preuzimanje.</translation>
     </message>
     <message>
         <source>Disk encryption cipher type not specified.</source>
@@ -9122,31 +9122,31 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox – Informacija</translation>
+        <translation>HevelVIRT – Informacija</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox – Pitanje</translation>
+        <translation>HevelVIRT – Pitanje</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox – Upozorenje</translation>
+        <translation>HevelVIRT – Upozorenje</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox – Greška</translation>
+        <translation>HevelVIRT – Greška</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox – Kritična Greška</translation>
+        <translation>HevelVIRT – Kritična Greška</translation>
     </message>
     <message>
         <source>&lt;b&gt;%1&lt;/b&gt; is an option for the VirtualBox VM runner (VirtualBoxVM) application, not the VirtualBox Manager.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; je opcija za aplikaciju pokretača VirtualBox VS-a (VirtualBoxVM), ne za VirtualBox Upravitelja.</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; je opcija za aplikaciju pokretača HevelVIRT VS-a (VirtualBoxVM), ne za HevelVIRT Upravitelja.</translation>
     </message>
     <message>
         <source>You seem to have the USBFS filesystem mounted at /sys/bus/usb/drivers. We strongly recommend that you change this, as it is a severe mis-configuration of your system which could cause USB devices to fail in unexpected ways.</source>
@@ -9154,7 +9154,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Cannot start the VirtualBox Manager due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nisam uspio pokrenuti VirtualBox Upravitelj zbog lokalnih ograničenja.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nisam uspio pokrenuti HevelVIRT Upravitelj zbog lokalnih ograničenja.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You must specify a machine to start, using the command line.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
@@ -9163,7 +9163,7 @@
     </message>
     <message>
         <source>&lt;tr&gt;&lt;td&gt;Usage: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Starts the VirtualBox virtual machine with the given name or unique identifier (UUID).&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Upotreba: VirtualBoxVM --startvm &amp;lt;naziv|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Pokreće VirtualBox virtualni stroj danim nazivom ili jedinstvenim identifikatorom (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td&gt;Upotreba: VirtualBoxVM --startvm &amp;lt;naziv|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Pokreće HevelVIRT virtualni stroj danim nazivom ili jedinstvenim identifikatorom (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
@@ -9175,11 +9175,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM because the VirtualBox global configuration directory &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; is not accessible. Please check the permissions of this directory and of its parent directory.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nisam uspio inicijalizirati COM jer direktorij VirtualBox globalne konfiguracije &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; nije dostupan. Provjerite dozvole ovog direktorija i njegovog roditeljskog direktorija.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nisam uspio inicijalizirati COM jer direktorij HevelVIRT globalne konfiguracije &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; nije dostupan. Provjerite dozvole ovog direktorija i njegovog roditeljskog direktorija.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nisam uspio inicijalizirati COM ili pronađi VirtualBox COM poslužitelja. Najvjerojatnije, VirtualBox poslužitelj nije pokrenut ili se nije uspio pokrenuti.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nisam uspio inicijalizirati COM ili pronađi HevelVIRT COM poslužitelja. Najvjerojatnije, HevelVIRT poslužitelj nije pokrenut ili se nije uspio pokrenuti.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBoxClient COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -9187,7 +9187,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to acquire the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nisam uspio dohvatiti VirtualBox COM objekt.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nisam uspio dohvatiti HevelVIRT COM objekt.&lt;/p&gt;&lt;p&gt;Aplikacija će se sada obustaviti.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The reason for this error are most likely wrong permissions of the IPC daemon socket due to an installation problem. Please check the permissions of &lt;font color=blue&gt;&apos;/tmp&apos;&lt;/font&gt; and &lt;font color=blue&gt;&apos;/tmp/.vbox-*-ipc/&apos;&lt;/font&gt;&lt;/p&gt;</source>
@@ -9195,11 +9195,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nisam mogao pronaći datoteku jezika za jezik &lt;b&gt;%1&lt;/b&gt; u direktoriju &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Jezik će privremeno biti resetiran na zadani sistemski jezik. Idite na prozor &lt;b&gt;Mogućnosti&lt;/b&gt; koji možete otvoriti s izbornika &lt;b&gt;Datoteka&lt;/b&gt; prozora VirtualBox Upravitelja, i odabrati jednog od postojećih jezika na stranici &lt;b&gt;Jezik&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nisam mogao pronaći datoteku jezika za jezik &lt;b&gt;%1&lt;/b&gt; u direktoriju &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Jezik će privremeno biti resetiran na zadani sistemski jezik. Idite na prozor &lt;b&gt;Mogućnosti&lt;/b&gt; koji možete otvoriti s izbornika &lt;b&gt;Datoteka&lt;/b&gt; prozora HevelVIRT Upravitelja, i odabrati jednog od postojećih jezika na stranici &lt;b&gt;Jezik&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nisam mogao učitati datoteku jezika &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;Jezik će privremeno biti resetiran na Engleski (ugrađen). Idite na prozor &lt;b&gt;Mogućnosti&lt;/b&gt; koji možete otvoriti s izbornika &lt;b&gt;Datoteka&lt;/b&gt; prozora VirtualBox Upravitelja, i odaberite jedan od postojećih jezika na stranici &lt;b&gt;Jezik&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nisam mogao učitati datoteku jezika &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;Jezik će privremeno biti resetiran na Engleski (ugrađen). Idite na prozor &lt;b&gt;Mogućnosti&lt;/b&gt; koji možete otvoriti s izbornika &lt;b&gt;Datoteka&lt;/b&gt; prozora HevelVIRT Upravitelja, i odaberite jedan od postojećih jezika na stranici &lt;b&gt;Jezik&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>There is no virtual machine named &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -9223,7 +9223,7 @@
     </message>
     <message>
         <source>Failed to set the global VirtualBox extra data for key &lt;i&gt;%1&lt;/i&gt; to value &lt;i&gt;{%2}&lt;/i&gt;.</source>
-        <translation>Nisam uspio postaviti globalne VirtualBox extra podatke za ključ &lt;i&gt;%1&lt;/i&gt; na vrijednost &lt;i&gt;{%2}&lt;/i&gt;.</translation>
+        <translation>Nisam uspio postaviti globalne HevelVIRT extra podatke za ključ &lt;i&gt;%1&lt;/i&gt; na vrijednost &lt;i&gt;{%2}&lt;/i&gt;.</translation>
     </message>
     <message>
         <source>Failed to set the extra data for key &lt;i&gt;%1&lt;/i&gt; of machine &lt;i&gt;%2&lt;/i&gt; to value &lt;i&gt;{%3}&lt;/i&gt;.</source>
@@ -9376,7 +9376,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot will cause the state information saved in it to be lost, and storage data spread over several image files that VirtualBox has created together with the snapshot will be merged into one file. This can be a lengthy process, and the information in the snapshot cannot be recovered.&lt;/p&gt;&lt;/p&gt;Are you sure you want to delete the selected snapshot &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Brisanjem snimka će uzročiti da će informacija stanja spremljena u snimku biti izgubljena, i podaci pohrane prošireni preko nekoliko datoteka slika koje je VirtualBox napravio zajedno sa snimkom će biti spojeni u jednu datoteku. Ovo može biti podug proces i informacije u snimku ne mogu biti oporavljene.&lt;/p&gt;&lt;/p&gt;Jeste li sigurni da želite obrisati odabrani snimak &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Brisanjem snimka će uzročiti da će informacija stanja spremljena u snimku biti izgubljena, i podaci pohrane prošireni preko nekoliko datoteka slika koje je HevelVIRT napravio zajedno sa snimkom će biti spojeni u jednu datoteku. Ovo može biti podug proces i informacije u snimku ne mogu biti oporavljene.&lt;/p&gt;&lt;/p&gt;Jeste li sigurni da želite obrisati odabrani snimak &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -9404,7 +9404,7 @@
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>Nisam uspio dobiti globalna VirtualBox svojstva.</translation>
+        <translation>Nisam uspio dobiti globalna HevelVIRT svojstva.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -9633,7 +9633,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Do you want to import cloud profiles from external files?&lt;/p&gt;&lt;p&gt;VirtualBox cloud profiles will be overwritten and their data will be lost.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Želite li uvesti profile oblaka s vanjskih datoteka?&lt;/p&gt;&lt;p&gt;VirtualBox profili oblaka bit će prebrisani i njihovi podaci budu izgubljeni.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Želite li uvesti profile oblaka s vanjskih datoteka?&lt;/p&gt;&lt;p&gt;HevelVIRT profili oblaka bit će prebrisani i njihovi podaci budu izgubljeni.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Import</source>
@@ -9699,11 +9699,11 @@
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution has been stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt; and the image file &lt;tt&gt;VBox.png&lt;/tt&gt;, which you can find in the &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; directory, as well as a description of what you were doing when this error happened. Note that you can also access the above files by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; if you want to power off the machine or press &lt;b&gt;Ignore&lt;/b&gt; if you want to leave it as is for debugging. Please note that debugging requires special knowledge and tools, so it is recommended to press &lt;b&gt;OK&lt;/b&gt; now.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Dogodila se kritična greška tijekom pokretanja virtualnog stroja i izvršavanje stroja je zaustavljeno.&lt;/p&gt;&lt;p&gt;Za pomoć, vidite &quot;Community&quot; odjeljak na &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ili ugovoru podrške. Pružite sadržaj datoteke dnevnika &lt;tt&gt;VBox.log&lt;/tt&gt; i datoteku slike &lt;tt&gt;VBox.png&lt;/tt&gt;, koju možete pronaći u &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; direktoriju, kao i opis što ste radili kad se greška dogodila. Imajte na umu da također možete pristupiti datotekama iznad odabirujući &lt;b&gt;Pokaži Dnevnik&lt;/b&gt; s izbornika &lt;b&gt;Stroj&lt;/b&gt; glavnog VirtualBox prozora.&lt;/p&gt;&lt;p&gt;Pritisnite &lt;b&gt;OK&lt;/b&gt; ako želite isključiti stroj ili pritisnite &lt;b&gt;Ignoriraj&lt;/b&gt; ako ga želite ostaviti tako kako jest za debugiranje. Imajte na umu da debugiranje zahtijeva specijalno znanje i alate, tako da je preporučeno pritisnuti &lt;b&gt;OK&lt;/b&gt; sad.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Dogodila se kritična greška tijekom pokretanja virtualnog stroja i izvršavanje stroja je zaustavljeno.&lt;/p&gt;&lt;p&gt;Za pomoć, vidite &quot;Community&quot; odjeljak na &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ili ugovoru podrške. Pružite sadržaj datoteke dnevnika &lt;tt&gt;VBox.log&lt;/tt&gt; i datoteku slike &lt;tt&gt;VBox.png&lt;/tt&gt;, koju možete pronaći u &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; direktoriju, kao i opis što ste radili kad se greška dogodila. Imajte na umu da također možete pristupiti datotekama iznad odabirujući &lt;b&gt;Pokaži Dnevnik&lt;/b&gt; s izbornika &lt;b&gt;Stroj&lt;/b&gt; glavnog HevelVIRT prozora.&lt;/p&gt;&lt;p&gt;Pritisnite &lt;b&gt;OK&lt;/b&gt; ako želite isključiti stroj ili pritisnite &lt;b&gt;Ignoriraj&lt;/b&gt; ako ga želite ostaviti tako kako jest za debugiranje. Imajte na umu da debugiranje zahtijeva specijalno znanje i alate, tako da je preporučeno pritisnuti &lt;b&gt;OK&lt;/b&gt; sad.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution should be stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt;, which you can find in the virtual machine log directory, as well as a description of what you were doing when this error happened. Note that you can also access the above file by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to power off the machine.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Dogodila se kritična greška tijekom pokretanja virtualnog stroja i izvršavanje stroja je zaustavljeno.&lt;/p&gt;&lt;p&gt;Za pomoć, vidite &quot;Community&quot; odjeljak na &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ili ugovoru podrške. Pružite sadržaj datoteke dnevnika &lt;tt&gt;VBox.log&lt;/tt&gt; koji možete pronaći u direktoriju dnevnika virtualnog stroja, kao i opis što ste radili kad se greška dogodila. Imajte na umu da također možete pristupiti datoteci iznad odabirujući &lt;b&gt;Pokaži Dnevnik&lt;/b&gt; s izbornika &lt;b&gt;Stroj&lt;/b&gt; glavnog VirtualBox prozora.&lt;/p&gt;&lt;p&gt;Pritisnite &lt;b&gt;OK&lt;/b&gt; da biste isključili stroj.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Dogodila se kritična greška tijekom pokretanja virtualnog stroja i izvršavanje stroja je zaustavljeno.&lt;/p&gt;&lt;p&gt;Za pomoć, vidite &quot;Community&quot; odjeljak na &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ili ugovoru podrške. Pružite sadržaj datoteke dnevnika &lt;tt&gt;VBox.log&lt;/tt&gt; koji možete pronaći u direktoriju dnevnika virtualnog stroja, kao i opis što ste radili kad se greška dogodila. Imajte na umu da također možete pristupiti datoteci iznad odabirujući &lt;b&gt;Pokaži Dnevnik&lt;/b&gt; s izbornika &lt;b&gt;Stroj&lt;/b&gt; glavnog HevelVIRT prozora.&lt;/p&gt;&lt;p&gt;Pritisnite &lt;b&gt;OK&lt;/b&gt; da biste isključili stroj.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Close VM</source>
@@ -9781,7 +9781,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file.&lt;/p&gt;&lt;p&gt;Do you wish to download this disk image file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nisam uspio pronaći datoteku slike diska &lt;b&gt;VirtualBox Dodataka Gosta&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Želite li preuzeti ovu sliku diska s interneta?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nisam uspio pronaći datoteku slike diska &lt;b&gt;HevelVIRT Dodataka Gosta&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Želite li preuzeti ovu sliku diska s interneta?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Download</source>
@@ -9789,15 +9789,15 @@
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Jeste li sigurni da želite preuzeti datoteku slike diska &lt;b&gt;VirtualBox Dodataka Gosta&lt;/b&gt; s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (veličine %2 bajtova)?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Jeste li sigurni da želite preuzeti datoteku slike diska &lt;b&gt;HevelVIRT Dodataka Gosta&lt;/b&gt; s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (veličine %2 bajtova)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Datoteka slike diska&lt;b&gt;VirtualBox Dodataka Gosta&lt;/b&gt; je uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt;, ali se ne može spremiti lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Odaberite drugu lokaciju za tu datoteku.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Datoteka slike diska&lt;b&gt;HevelVIRT Dodataka Gosta&lt;/b&gt; je uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt;, ali se ne može spremiti lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Odaberite drugu lokaciju za tu datoteku.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to register this disk image file and insert it into the virtual optical drive?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Datoteka slike diska &lt;b&gt;VirtualBox Dodataka Gosta&lt;/b&gt; je uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i spremljena lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Želite li registrirati ovu datoteku slike diska i umetnuti ju u virtualni optički pogon?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Datoteka slike diska &lt;b&gt;HevelVIRT Dodataka Gosta&lt;/b&gt; je uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i spremljena lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Želite li registrirati ovu datoteku slike diska i umetnuti ju u virtualni optički pogon?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Insert</source>
@@ -9806,23 +9806,23 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;but the SHA-256 checksum verification failed.&lt;/p&gt;&lt;p&gt;Please do the download, installation and verification manually.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Datoteka slike diska&lt;b&gt;VirtualBox Dodataka Gosta&lt;/b&gt; je uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i spremljena lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;, ali provjera valjanosti SHA-256 checksuma nije uspjela.&lt;/p&gt;&lt;p&gt;Preuzmite, instalirajte i provjerite valjanost ručno.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Datoteka slike diska&lt;b&gt;HevelVIRT Dodataka Gosta&lt;/b&gt; je uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i spremljena lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;, ali provjera valjanosti SHA-256 checksuma nije uspjela.&lt;/p&gt;&lt;p&gt;Preuzmite, instalirajte i provjerite valjanost ručno.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this file from the Internet?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Nisam mogao pronaći &lt;b&gt;VirtualBox Korisnička Uputstva&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Želite li preuzeti tu datoteku s interneta?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Nisam mogao pronaći &lt;b&gt;HevelVIRT Korisnička Uputstva&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Želite li preuzeti tu datoteku s interneta?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Jeste li sigurni da želite preuzeti &lt;b&gt;VirtualBox Korisnička Uputstva&lt;/b&gt; s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (veličine %2 bajtova)?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Jeste li sigurni da želite preuzeti &lt;b&gt;HevelVIRT Korisnička Uputstva&lt;/b&gt; s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (veličine %2 bajtova)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;&lt;b&gt;VirtualBox Korisnička Uputstva&lt;/b&gt; su uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt;, ali se ne mogu spremiti lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Odaberite drugu lokaciju za tu datoteku.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;&lt;b&gt;HevelVIRT Korisnička Uputstva&lt;/b&gt; su uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt;, ali se ne mogu spremiti lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Odaberite drugu lokaciju za tu datoteku.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;VirtualBox Korisnička Uputstva su uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i spremljena lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;HevelVIRT Korisnička Uputstva su uspješno preuzeta s &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i spremljena lokalno kao &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have an old version (%1) of the &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; installed.&lt;/p&gt;&lt;p&gt;Do you wish to download latest one from the Internet?&lt;/p&gt;</source>
@@ -9864,7 +9864,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to install a VirtualBox extension pack. Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Namjeravate instalirati VirtualBox proširenje. Proširenja upotpunjuju funkcionalnost VirtualBoxa i mogu sadržavati softver sustavne razine koji može biti potencijalno štetan za sustav. Pregledajte opis ispod i nastavite samo ako ste dobili proširenje iz pouzdanog izvora.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Naziv:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Verzija:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Opis:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Namjeravate instalirati HevelVIRT proširenje. Proširenja upotpunjuju funkcionalnost VirtualBoxa i mogu sadržavati softver sustavne razine koji može biti potencijalno štetan za sustav. Pregledajte opis ispod i nastavite samo ako ste dobili proširenje iz pouzdanog izvora.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Naziv:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Verzija:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Opis:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.</source>
@@ -10021,7 +10021,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions do not appear to be available on this virtual machine, and shared folders cannot be used without them. To use shared folders inside the virtual machine, please install the Guest Additions if they are not installed, or re-install them if they are not working correctly, by selecting &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu. If they are installed but the machine is not yet fully started then shared folders will be available once it is.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Izgleda da VirtualBox Dodaci Gosta nisu dostupni na ovom virtualnom stroju, a dijeljene mape ne mogu biti korištene bez njih. Za korištenje dijeljenih mapa unutar virtualnog stroja, instalirajte Dodatke Gosta ako nisu instalirani, ili reinstalirajte ih ako ne rade pravilno, odabirujući &lt;b&gt;Ubaci CD sliku za Dodatke Gosta&lt;/b&gt; s izbornika &lt;b&gt;Uređaji&lt;/b&gt;. Ako su instalirani, ali stroj još nije potpuno pokrenut, onda će dijeljene mape biti dostupne kad se pokrene.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Izgleda da HevelVIRT Dodaci Gosta nisu dostupni na ovom virtualnom stroju, a dijeljene mape ne mogu biti korištene bez njih. Za korištenje dijeljenih mapa unutar virtualnog stroja, instalirajte Dodatke Gosta ako nisu instalirani, ili reinstalirajte ih ako ne rade pravilno, odabirujući &lt;b&gt;Ubaci CD sliku za Dodatke Gosta&lt;/b&gt; s izbornika &lt;b&gt;Uređaji&lt;/b&gt;. Ako su instalirani, ali stroj još nije potpuno pokrenut, onda će dijeljene mape biti dostupne kad se pokrene.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to enable the audio adapter output for the virtual machine &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -10400,11 +10400,11 @@
     </message>
     <message>
         <source>VirtualBox failure ...</source>
-        <translation>VirtualBox greška ...</translation>
+        <translation>HevelVIRT greška ...</translation>
     </message>
     <message>
         <source>Failed to acquire VirtualBox parameter.</source>
-        <translation>Nisam uspio dohvatiti VirtualBox parametar.</translation>
+        <translation>Nisam uspio dohvatiti HevelVIRT parametar.</translation>
     </message>
     <message>
         <source>Appliance failure ...</source>
@@ -11706,7 +11706,7 @@
     </message>
     <message>
         <source>Holds the type of the virtual network adapter. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation type="vanished">Sadržava vrstu virtualnog mrežnog adaptera. Ovisno o ovoj vrijednosti, VirtualBox će pružiti različito mrežno sklopovlje virtualnom stroju.</translation>
+        <translation type="vanished">Sadržava vrstu virtualnog mrežnog adaptera. Ovisno o ovoj vrijednosti, HevelVIRT će pružiti različito mrežno sklopovlje virtualnom stroju.</translation>
     </message>
     <message>
         <source>&amp;Promiscuous Mode:</source>
@@ -12867,7 +12867,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Kada je odabrano, VirtualBox će pokušati automatski otkriti postavke posrednika domaćina za zadatke poput preuzimanja Dodatke Gosta s mreže ili provjere ažuriranja.</translation>
+        <translation type="vanished">Kada je odabrano, HevelVIRT će pokušati automatski otkriti postavke posrednika domaćina za zadatke poput preuzimanja Dodatke Gosta s mreže ili provjere ažuriranja.</translation>
     </message>
     <message>
         <source>&amp;Direct Connection to the Internet</source>
@@ -12875,7 +12875,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Kada je odabrano, VirtualBox će koristiti izravnu vezu na Internet za zadatke poput preuzimanja Dodatke Gosta s mreže ili provjere ažuriranja.</translation>
+        <translation type="vanished">Kada je odabrano, HevelVIRT će koristiti izravnu vezu na Internet za zadatke poput preuzimanja Dodatke Gosta s mreže ili provjere ažuriranja.</translation>
     </message>
     <message>
         <source>&amp;Manual Proxy Configuration</source>
@@ -12883,7 +12883,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Kada je označeno, VirtualBox će koristiti dane postavke posrednika za zadatke poput preuzimanja Dodatke Gosta s mreže ili provjere ažuriranja.</translation>
+        <translation type="vanished">Kada je označeno, HevelVIRT će koristiti dane postavke posrednika za zadatke poput preuzimanja Dodatke Gosta s mreže ili provjere ažuriranja.</translation>
     </message>
     <message>
         <source>&amp;URL:</source>
@@ -12922,7 +12922,7 @@
     </message>
     <message>
         <source>When checked, VirtualBox will record the virtual machine session as a video file.</source>
-        <translation type="vanished">Kada je označeno, VirtualBox će snimati sjednicu virtualnog stroja kao video datoteku.</translation>
+        <translation type="vanished">Kada je označeno, HevelVIRT će snimati sjednicu virtualnog stroja kao video datoteku.</translation>
     </message>
     <message>
         <source>Recording &amp;Mode:</source>
@@ -12938,7 +12938,7 @@
     </message>
     <message>
         <source>Holds the filename VirtualBox uses to save the recorded content.</source>
-        <translation type="vanished">Sadržava naziv datoteke koju će VirtualBox koristiti za spremanje snimanog sadržaja.</translation>
+        <translation type="vanished">Sadržava naziv datoteke koju će HevelVIRT koristiti za spremanje snimanog sadržaja.</translation>
     </message>
     <message>
         <source>Frame Si&amp;ze:</source>
@@ -13340,7 +13340,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="vanished">VirtualBox – %1</translation>
+        <translation type="vanished">HevelVIRT – %1</translation>
     </message>
     <message>
         <source>Interface</source>
@@ -13649,7 +13649,7 @@
     <name>UIShortcutConfigurationEditor</name>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation>&amp;VirtualBox Upravitelj</translation>
+        <translation>&amp;HevelVIRT Upravitelj</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -15438,7 +15438,7 @@
     </message>
     <message>
         <source>When chosen, you will be notified about stable updates to VirtualBox.</source>
-        <translation type="vanished">Kada je odabrano, bit ćete obaviješteni o stabilnim ažuriranjima za VirtualBox.</translation>
+        <translation type="vanished">Kada je odabrano, bit ćete obaviješteni o stabilnim ažuriranjima za HevelVIRT.</translation>
     </message>
     <message>
         <source>&amp;All New Releases</source>
@@ -15742,7 +15742,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Close the virtual machine windows but keep the virtual machine running.&lt;/p&gt;&lt;p&gt;You can use the VirtualBox Manager to return to running the virtual machine in a window.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Zatvori prozore virtualnog stroja, ali ostavi virtualni stroj pokrenut.&lt;/p&gt;&lt;p&gt;Možete koristiti VirtualBox Upravitelj da biste se vratili pokretanju virtualnog stroja u prozoru.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Zatvori prozore virtualnog stroja, ali ostavi virtualni stroj pokrenut.&lt;/p&gt;&lt;p&gt;Možete koristiti HevelVIRT Upravitelj da biste se vratili pokretanju virtualnog stroja u prozoru.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Save the machine state</source>
@@ -16227,7 +16227,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation>Spremi VirtualBox Dnevnik Kao</translation>
+        <translation>Spremi HevelVIRT Dnevnik Kao</translation>
     </message>
     <message>
         <source>Go to the next bookmark</source>
@@ -16732,7 +16732,7 @@
     <name>UIWelcomePane</name>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of application window contains global tools and lists all virtual machines and virtual machine groups on your computer. You can import, add and create new VMs using corresponding toolbar buttons. You can popup a tools of currently selected element using corresponding element button.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for more information and latest news.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;h3&gt;Dobrodošli u VirtualBox!&lt;/h3&gt;&lt;p&gt;Lijeva strana aplikacije sadržava globalne alate i popisuje sve virtualne strojeve i grupe virtualnih strojeva na računalu. Možete uvesti, dodati i stvoriti nove VS-ove koristeći pripadajuće gumbe alatne trake. Možete iskočiti alate trenutačno odabranog elementa koristeći pripadajući gumb elementa.&lt;/p&gt;&lt;p&gt;Možete pritisnuti tipku &lt;b&gt;%1&lt;/b&gt; za dobivanje pomoći ili posjetiti &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; za više informacija i najnovijih vijesti.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;h3&gt;Dobrodošli u HevelVIRT!&lt;/h3&gt;&lt;p&gt;Lijeva strana aplikacije sadržava globalne alate i popisuje sve virtualne strojeve i grupe virtualnih strojeva na računalu. Možete uvesti, dodati i stvoriti nove VS-ove koristeći pripadajuće gumbe alatne trake. Možete iskočiti alate trenutačno odabranog elementa koristeći pripadajući gumb elementa.&lt;/p&gt;&lt;p&gt;Možete pritisnuti tipku &lt;b&gt;%1&lt;/b&gt; za dobivanje pomoći ili posjetiti &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; za više informacija i najnovijih vijesti.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -17323,7 +17323,7 @@
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation>Ovo su virtualni strojevi sadržani u aparatu i preporučene postavke uvezenih VirtualBox strojeva. Možete promijeniti mnogo postavki pokazanih dvostrukim klikom na stavke i onemogućiti druge koristeći potvrdne okvire ispod.</translation>
+        <translation>Ovo su virtualni strojevi sadržani u aparatu i preporučene postavke uvezenih HevelVIRT strojeva. Možete promijeniti mnogo postavki pokazanih dvostrukim klikom na stavke i onemogućiti druge koristeći potvrdne okvire ispod.</translation>
     </message>
     <message>
         <source>Import Virtual Appliance</source>
@@ -17467,7 +17467,7 @@
     </message>
     <message>
         <source>Please choose a file to import the virtual appliance from.  VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF).  To continue, select the file to import below.</source>
-        <translation>Molimo odaberite datoteku za uvoz virtualnog aparata.  VirtualBox trenutačno podržava uvoz aparata spremljenih u Open Virtualization Format (OVF).  Za nastavak, odaberite datoteku za uvoz ispod.</translation>
+        <translation>Molimo odaberite datoteku za uvoz virtualnog aparata.  HevelVIRT trenutačno podržava uvoz aparata spremljenih u Open Virtualization Format (OVF).  Za nastavak, odaberite datoteku za uvoz ispod.</translation>
     </message>
     <message>
         <source>Selects cloud profile.</source>
@@ -17704,7 +17704,7 @@
     </message>
     <message>
         <source>Please choose a descriptive name and destination folder for the new virtual machine. The name you choose will be used throughout VirtualBox to identify this machine. Additionally, you can select an ISO image which may be used to install the guest operating system.</source>
-        <translation type="vanished">Molimo odaberite opisni naziv i odredišnu mapu za novi virtualni stroj. Naziv koji odaberete bit će korišten kroz VirtualBox za identifikaciju ovog stroja. Dodatno, možete odabrati ISO sliku koja može biti korištena za instaliranje operacijskog sustava gosta.</translation>
+        <translation type="vanished">Molimo odaberite opisni naziv i odredišnu mapu za novi virtualni stroj. Naziv koji odaberete bit će korišten kroz HevelVIRT za identifikaciju ovog stroja. Dodatno, možete odabrati ISO sliku koja može biti korištena za instaliranje operacijskog sustava gosta.</translation>
     </message>
     <message>
         <source>&amp;Skip Unattended Installation</source>
@@ -18212,7 +18212,7 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox – O</translation>
+        <translation>HevelVIRT – O</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
@@ -18227,7 +18227,7 @@
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>VirtualBox Licenca</translation>
+        <translation>HevelVIRT Licenca</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>

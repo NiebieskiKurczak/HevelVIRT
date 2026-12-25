@@ -93,7 +93,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - Chyba v %1</translation>
+        <translation>HevelVIRT - Chyba v %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -109,7 +109,7 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver (vboxdrv) is either not loaded or there is a permission problem with /dev/vboxdrv. Please reinstall the kernel module by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root. Users of Ubuntu, Fedora or Mandriva should install the DKMS package first. This package keeps track of Linux kernel changes and recompiles the vboxdrv kernel module if necessary.</source>
-        <translation type="obsolete">Ovládač Linuxového jadra pre VirtualBox (vboxdrv) buď nie je načítaný alebo je problém s právami na /dev/vboxdrv. Prosím, preinštalujte modul jadra spustením&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;ako užívateľ root. Užívatelia Ubuntu, Fedory alebo Mandrivy by mali najprv nainštalovať balíček DKMS. Tento balíček sleduje zmeny Linuxového jadra a prekompiluje modul jadra vboxdrv, ak je to potrebné.</translation>
+        <translation type="obsolete">Ovládač Linuxového jadra pre HevelVIRT (vboxdrv) buď nie je načítaný alebo je problém s právami na /dev/vboxdrv. Prosím, preinštalujte modul jadra spustením&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;ako užívateľ root. Užívatelia Ubuntu, Fedory alebo Mandrivy by mali najprv nainštalovať balíček DKMS. Tento balíček sleduje zmeny Linuxového jadra a prekompiluje modul jadra vboxdrv, ak je to potrebné.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -117,7 +117,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - Chyba pri behu</translation>
+        <translation>HevelVIRT - Chyba pri behu</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -700,7 +700,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>Otvorí webový prehliadač a prejde na stránku produktu VirtualBox</translation>
+        <translation>Otvorí webový prehliadač a prejde na stránku produktu HevelVIRT</translation>
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
@@ -708,7 +708,7 @@
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation>&amp;O programe VirtualBox...</translation>
+        <translation>&amp;O programe HevelVIRT...</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -885,7 +885,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>&amp;VirtualBox</translation>
+        <translation>&amp;HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Window</source>
@@ -2904,7 +2904,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
@@ -6897,11 +6897,11 @@
     </message>
     <message>
         <source>Downloading the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</source>
-        <translation type="obsolete">Sťahuje sa obraz CD Hosťovské doplnky VirtualBox z &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
+        <translation type="obsolete">Sťahuje sa obraz CD Hosťovské doplnky HevelVIRT z &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
     </message>
     <message>
         <source>Cancel the VirtualBox Guest Additions disk image file download</source>
-        <translation type="obsolete">Zrušiť sťahovanie obrazu CD Hosťovské doplnky VirtualBox</translation>
+        <translation type="obsolete">Zrušiť sťahovanie obrazu CD Hosťovské doplnky HevelVIRT</translation>
     </message>
     <message>
         <source>Could not locate the file on the server (response: %1).</source>
@@ -6960,7 +6960,7 @@
     </message>
     <message>
         <source>Downloading the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</source>
-        <translation type="obsolete">Sťahujem obraz CD Hosťovské doplnky VirtualBox z &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
+        <translation type="obsolete">Sťahujem obraz CD Hosťovské doplnky HevelVIRT z &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
     </message>
     <message>
         <source>Cancel the VirtualBox Guest Additions disk image file download</source>
@@ -9169,7 +9169,7 @@
     <name>UIGlobalSettingsProxy</name>
     <message>
         <source>When checked, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Keď je voľba zaškrtnutá, VirtualBox použije zadané nastavenia proxy pre úlohy ako napríklad sťahovanie Hosťovských doplnkov alebo kontrolu aktualizácii.</translation>
+        <translation type="obsolete">Keď je voľba zaškrtnutá, HevelVIRT použije zadané nastavenia proxy pre úlohy ako napríklad sťahovanie Hosťovských doplnkov alebo kontrolu aktualizácii.</translation>
     </message>
     <message>
         <source>&amp;Enable Proxy</source>
@@ -10234,7 +10234,7 @@
     </message>
     <message>
         <source>&lt;p&gt;This wizard will guide you through importing an appliance.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF). To continue, select the file to import below:&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Tento sprievodca vás prevedie importom appliance.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;VirtualBox momentálne podporuje import appliancí uložených vo formáte Open Virtualization Format (OVF). Pre pokračovanie vyberte súbor pre import nižšie:&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Tento sprievodca vás prevedie importom appliance.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;HevelVIRT momentálne podporuje import appliancí uložených vo formáte Open Virtualization Format (OVF). Pre pokračovanie vyberte súbor pre import nižšie:&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -11167,7 +11167,7 @@
     <name>UIMachineLogic</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source> EXPERIMENTAL build %1r%2 - %3</source>
@@ -13454,27 +13454,27 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Informácia</translation>
+        <translation>HevelVIRT - Informácia</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Otázka</translation>
+        <translation>HevelVIRT - Otázka</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Upozornenie</translation>
+        <translation>HevelVIRT - Upozornenie</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Chyba</translation>
+        <translation>HevelVIRT - Chyba</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Kritická chyba</translation>
+        <translation>HevelVIRT - Kritická chyba</translation>
     </message>
     <message>
         <source>Do not show this message again</source>
@@ -13487,11 +13487,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nepodarilo sa inicializovať COM alebo nájsť VirtualBox COM server. Pravdepodobne VirtualBox server nebeží alebo sa ho nepodarilo spustiť.&lt;/p&gt;&lt;p&gt;Aplikácia sa teraz ukončí.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Nepodarilo sa inicializovať COM alebo nájsť HevelVIRT COM server. Pravdepodobne HevelVIRT server nebeží alebo sa ho nepodarilo spustiť.&lt;/p&gt;&lt;p&gt;Aplikácia sa teraz ukončí.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Nepodarilo sa vytvoriť VirtualBox COM objekt.&lt;/p&gt;&lt;p&gt;Aplikácia sa teraz ukončí.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Nepodarilo sa vytvoriť HevelVIRT COM objekt.&lt;/p&gt;&lt;p&gt;Aplikácia sa teraz ukončí.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to load the global GUI configuration.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -13503,7 +13503,7 @@
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>Nepodarilo sa nastaviť globálne vlastnosti VirtualBox.</translation>
+        <translation>Nepodarilo sa nastaviť globálne vlastnosti HevelVIRT.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -13687,7 +13687,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Cannot run VirtualBox in &lt;i&gt;VM Selector&lt;/i&gt; mode due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Nie je možné spustiť VirtualBox v režime &lt;i&gt;Výber VS&lt;/i&gt; kvôli lokálnym obmedzeniam.&lt;/p&gt;&lt;p&gt;Aplikácia bude teraz ukončená.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Nie je možné spustiť HevelVIRT v režime &lt;i&gt;Výber VS&lt;/i&gt; kvôli lokálnym obmedzeniam.&lt;/p&gt;&lt;p&gt;Aplikácia bude teraz ukončená.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;nobr&gt;Fatal Error&lt;/nobr&gt;</source>
@@ -13753,7 +13753,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to download the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;%3&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Nepodarilo sa stiahnuť obraz CD Hosťovských doplnkov VirtualBox z &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;%3&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Nepodarilo sa stiahnuť obraz CD Hosťovských doplnkov HevelVIRT z &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;%3&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Congratulations! You have been successfully registered as a user of VirtualBox.&lt;/p&gt;&lt;p&gt;Thank you for finding time to fill out the registration form!&lt;/p&gt;</source>
@@ -13880,7 +13880,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation type="obsolete">Otvorí webový prehliadač a prejde na stránku produktu VirtualBox</translation>
+        <translation type="obsolete">Otvorí webový prehliadač a prejde na stránku produktu HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -13892,11 +13892,11 @@
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">&amp;Registrovať VirtualBox...</translation>
+        <translation type="obsolete">&amp;Registrovať HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
-        <translation type="obsolete">Otvorí registračný formulár pre VirtualBox</translation>
+        <translation type="obsolete">Otvorí registračný formulár pre HevelVIRT</translation>
     </message>
     <message>
         <source>C&amp;heck for Updates...</source>
@@ -13908,7 +13908,7 @@
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation type="obsolete">&amp;O aplikácii VirtualBox...</translation>
+        <translation type="obsolete">&amp;O aplikácii HevelVIRT...</translation>
     </message>
     <message>
         <source>Show a window with product information</source>
@@ -17207,7 +17207,7 @@ ako veľkosť virtuálneho pevného disku.&lt;/p&gt;</translation>
 a new virtual machine for VirtualBox.&lt;/p&gt;
 &lt;p&gt;Use the &lt;b&gt;Next&lt;/b&gt; button to go the next page of the wizard
 and the &lt;b&gt;Back&lt;/b&gt; button to return to the previous page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Tento sprievodca vám pomôže vytvoriť nový virtuálny stroj VirtualBox.&lt;/p&gt;
+        <translation type="obsolete">&lt;p&gt;Tento sprievodca vám pomôže vytvoriť nový virtuálny stroj HevelVIRT.&lt;/p&gt;
 &lt;p&gt;Pre prechod na ďalšiu stránku sprievodcu použite tlačidlo &lt;b&gt;Ďalej&lt;/b&gt;
 a pre prechod na predošlú stránku tlačidlo &lt;b&gt;Späť&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
@@ -17223,7 +17223,7 @@ It will be used by all VirtualBox components to identify your virtual machine.&l
         <translation type="obsolete">&lt;p&gt;Zadajte názov nového virtuálneho stroja a vyberte typ hosťovského operačného
 systému, ktorý plánujete na virtuálny stroj nainštalovať.&lt;/p&gt;
 &lt;p&gt;Názov virtuálneho stroja označuje jeho hardvérovú a softvérovú konfiguráciu.
-Všetky súčasti VirtualBox ho použijú na označenie vášho virtuálneho stroja.&lt;/p&gt;</translation>
+Všetky súčasti HevelVIRT ho použijú na označenie vášho virtuálneho stroja.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>N&amp;ame</source>
@@ -17361,7 +17361,7 @@ preskočiť a pripojiť pevné disky neskôr pomocou dialógu Nastavenia virtuá
     </message>
     <message>
         <source>&lt;p&gt;This wizard will guide you through the steps that are necessary to create a new virtual machine for VirtualBox.&lt;/p&gt;&lt;p&gt;Use the &lt;b&gt;Next&lt;/b&gt; button to go the next page of the wizard and the &lt;b&gt;Back&lt;/b&gt; button to return to the previous page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Tento sprievodca vás prevedie krokmi potrebnými na vytvorenie nového virtuálneho stroja pre VirtualBox.&lt;/p&gt;&lt;p&gt;Použite tlačidlo &lt;b&gt;Ďalej&lt;/b&gt; pre prechod na nasledujúcu stranu sprievodcu a tlačidlo &lt;b&gt;Späť&lt;/b&gt; pre návrat na predchádzajúcu stranu.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Tento sprievodca vás prevedie krokmi potrebnými na vytvorenie nového virtuálneho stroja pre HevelVIRT.&lt;/p&gt;&lt;p&gt;Použite tlačidlo &lt;b&gt;Ďalej&lt;/b&gt; pre prechod na nasledujúcu stranu sprievodcu a tlačidlo &lt;b&gt;Späť&lt;/b&gt; pre návrat na predchádzajúcu stranu.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt; &amp;Back</source>
@@ -17441,7 +17441,7 @@ preskočiť a pripojiť pevné disky neskôr pomocou dialógu Nastavenia virtuá
     </message>
     <message>
         <source>&lt;p&gt;This wizard will guide you through the steps that are necessary to create a new virtual machine for VirtualBox.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Tento sprievodca vás prevedie všetkými krokmi, ktoré sú potrebné pre vytvorenie nového virtuálneho stroja pre VirtualBox.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Tento sprievodca vás prevedie všetkými krokmi, ktoré sú potrebné pre vytvorenie nového virtuálneho stroja pre HevelVIRT.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -18404,7 +18404,7 @@ preskočiť a pripojiť pevné disky neskôr pomocou dialógu Nastavenia virtuá
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="vanished">VirtualBox - %1</translation>
+        <translation type="vanished">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Proxy</source>
@@ -21124,11 +21124,11 @@ preskočiť a pripojiť pevné disky neskôr pomocou dialógu Nastavenia virtuá
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Uložiť záznamu VirtualBox ako</translation>
+        <translation type="obsolete">Uložiť záznamu HevelVIRT ako</translation>
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - Zobrazovač záznamov VirtualBox</translation>
+        <translation type="obsolete">%1 - Zobrazovač záznamov HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Refresh</source>
@@ -21263,7 +21263,7 @@ preskočiť a pripojiť pevné disky neskôr pomocou dialógu Nastavenia virtuá
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="unfinished">Uložiť záznamu VirtualBox ako</translation>
+        <translation type="unfinished">Uložiť záznamu HevelVIRT ako</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -23001,12 +23001,12 @@ preskočiť a pripojiť pevné disky neskôr pomocou dialógu Nastavenia virtuá
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>O aplikácii VirtualBox</translation>
+        <translation>O aplikácii HevelVIRT</translation>
     </message>
     <message>
         <source>&lt;qt&gt;VirtualBox Graphical User Interface Version %1&lt;br&gt;
 %2&lt;/qt&gt;</source>
-        <translation type="obsolete">&lt;qt&gt;Grafické používateľské rozhranie VirtualBox, verzia %1&lt;br&gt;
+        <translation type="obsolete">&lt;qt&gt;Grafické používateľské rozhranie HevelVIRT, verzia %1&lt;br&gt;
 %2&lt;/qt&gt;</translation>
     </message>
     <message>
@@ -23022,12 +23022,12 @@ preskočiť a pripojiť pevné disky neskôr pomocou dialógu Nastavenia virtuá
     <name>VBoxAboutNonOSEDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation type="obsolete">VirtualBox - O programe</translation>
+        <translation type="obsolete">HevelVIRT - O programe</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface
 Version %1</source>
-        <translation type="obsolete">Grafické používateľské rozhranie VirtualBox
+        <translation type="obsolete">Grafické používateľské rozhranie HevelVIRT
 verzia %1</translation>
     </message>
 </context>
@@ -23200,11 +23200,11 @@ verzia %1</translation>
     <name>VBoxConsoleWnd</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>innotek VirtualBox</source>
-        <translation type="obsolete">innotek VirtualBox</translation>
+        <translation type="obsolete">innotek HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Fullscreen Mode</source>
@@ -23359,15 +23359,15 @@ verzia %1</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="obsolete">&amp;Webstrínka VirtualBox...</translation>
+        <translation type="obsolete">&amp;Webstrínka HevelVIRT...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation type="obsolete">Otvorí webový prehliadač a prejde na stránku produktu VirtualBox</translation>
+        <translation type="obsolete">Otvorí webový prehliadač a prejde na stránku produktu HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation type="obsolete">&amp;O aplikácii VirtualBox...</translation>
+        <translation type="obsolete">&amp;O aplikácii HevelVIRT...</translation>
     </message>
     <message>
         <source>Show a window with product information</source>
@@ -23614,11 +23614,11 @@ verzia %1</translation>
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">&amp;Zaregistrovať VirtualBox...</translation>
+        <translation type="obsolete">&amp;Zaregistrovať HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
-        <translation type="obsolete">Otvorí formulár na registráciu VirtualBox</translation>
+        <translation type="obsolete">Otvorí formulár na registráciu HevelVIRT</translation>
     </message>
     <message>
         <source>Session I&amp;nformation Dialog</source>
@@ -23657,7 +23657,7 @@ verzia %1</translation>
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source> EXPERIMENTAL build %1r%2 - %3</source>
@@ -24113,7 +24113,7 @@ verzia %1</translation>
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Network</source>
@@ -26078,7 +26078,7 @@ verzia %1</translation>
     </message>
     <message>
         <source>VirtualBox Preferences</source>
-        <translation type="obsolete">Nastavenia VirtualBox</translation>
+        <translation type="obsolete">Nastavenia HevelVIRT</translation>
     </message>
     <message>
         <source>Holds the key used as a Host Key in the VM window. Activate the entry field and press a new Host Key. Note that alphanumeric, cursor movement and editing keys cannot be used.</source>
@@ -26688,7 +26688,7 @@ je zobrazený &lt;b&gt;tučným&lt;/b&gt; písmom. Voľbou &lt;i&gt;Štandardný
     <name>VBoxRegistrationDlg</name>
     <message>
         <source>VirtualBox Registration Dialog</source>
-        <translation type="obsolete">Registračný formulár pre VirtualBox</translation>
+        <translation type="obsolete">Registračný formulár pre HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Name</source>
@@ -26805,11 +26805,11 @@ je zobrazený &lt;b&gt;tučným&lt;/b&gt; písmom. Voľbou &lt;i&gt;Štandardný
     <name>VBoxSelectorWnd</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>innotek VirtualBox</source>
-        <translation type="obsolete">innotek VirtualBox</translation>
+        <translation type="obsolete">innotek HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Details</source>
@@ -26938,15 +26938,15 @@ je zobrazený &lt;b&gt;tučným&lt;/b&gt; písmom. Voľbou &lt;i&gt;Štandardný
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="obsolete">&amp;Webstránka VirtualBox...</translation>
+        <translation type="obsolete">&amp;Webstránka HevelVIRT...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation type="obsolete">Otvorí webový prehliadač a prejde na stránku produktu VirtualBox</translation>
+        <translation type="obsolete">Otvorí webový prehliadač a prejde na stránku produktu HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation type="obsolete">&amp;O aplikácii VirtualBox...</translation>
+        <translation type="obsolete">&amp;O aplikácii HevelVIRT...</translation>
     </message>
     <message>
         <source>Show a window with product information</source>
@@ -27026,7 +27026,7 @@ je zobrazený &lt;b&gt;tučným&lt;/b&gt; písmom. Voľbou &lt;i&gt;Štandardný
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">Za&amp;registrovať VirtualBox...</translation>
+        <translation type="obsolete">Za&amp;registrovať HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
@@ -27075,7 +27075,7 @@ je zobrazený &lt;b&gt;tučným&lt;/b&gt; písmom. Voľbou &lt;i&gt;Štandardný
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source>Re&amp;fresh</source>
@@ -27817,7 +27817,7 @@ je zobrazený &lt;b&gt;tučným&lt;/b&gt; písmom. Voľbou &lt;i&gt;Štandardný
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - Zobrazovač záznamov VirtualBox</translation>
+        <translation type="obsolete">%1 - Zobrazovač záznamov HevelVIRT</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -27825,7 +27825,7 @@ je zobrazený &lt;b&gt;tučným&lt;/b&gt; písmom. Voľbou &lt;i&gt;Štandardný
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Uložiť záznamu VirtualBox ako</translation>
+        <translation type="obsolete">Uložiť záznamu HevelVIRT ako</translation>
     </message>
     <message>
         <source>Help</source>

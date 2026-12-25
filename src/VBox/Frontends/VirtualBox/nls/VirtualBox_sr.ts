@@ -56,7 +56,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - Грешка у %1</translation>
+        <translation>HevelVIRT - Грешка у %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -64,7 +64,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>Поново инсталирати VirtualBox.</translation>
+        <translation>Поново инсталирати HevelVIRT.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.&lt;br/&gt;&lt;br/&gt;There are known problems with Linux 2.6.29. If you are running such a kernel, please edit /usr/src/vboxdrv-*/Makefile and enable &lt;i&gt;VBOX_USE_INSERT_PAGE = 1&lt;/i&gt;. After that, re-compile the kernel module by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.</source>
@@ -72,7 +72,7 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver (vboxdrv) is either not loaded or there is a permission problem with /dev/vboxdrv. Please reinstall the kernel module by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root. Users of Ubuntu, Fedora or Mandriva should install the DKMS package first. This package keeps track of Linux kernel changes and recompiles the vboxdrv kernel module if necessary.</source>
-        <translation type="obsolete">VirtualBox Linux kernel driver (vboxdrv) или није учитан или нема довољно права са /dev/vboxdrv. Поново инсталирати модул са&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;као root. Корисници Ubuntu, Fedora или Mandriva требају да прво инсталирају DKMS пакет. Пакет компилује vboxdrv ако потребно према промене језгра.</translation>
+        <translation type="obsolete">HevelVIRT Linux kernel driver (vboxdrv) или није учитан или нема довољно права са /dev/vboxdrv. Поново инсталирати модул са&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;као root. Корисници Ubuntu, Fedora или Mandriva требају да прво инсталирају DKMS пакет. Пакет компилује vboxdrv ако потребно према промене језгра.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -80,7 +80,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - Грешка рада</translation>
+        <translation>HevelVIRT - Грешка рада</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -92,11 +92,11 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>Кернел VirtualBox-а није исти као у овој верзији. Можда је инсталација програма погрешна. Може помоћи да се уклони и поново инсталира програм.</translation>
+        <translation>Кернел HevelVIRT-а није исти као у овој верзији. Можда је инсталација програма погрешна. Може помоћи да се уклони и поново инсталира програм.</translation>
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;may correct this. Make sure that you do not mix the OSE version and the PUEL version of VirtualBox.</source>
-        <translation type="vanished">Кернел VirtualBox-а није исти као у овој верзији. Можда је инсталација програма погрешна. Покретање&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;требало би да поправи проблем. Проверите да не промешате верзију OSE и PUEL „VirtualBox-а“.</translation>
+        <translation type="vanished">Кернел HevelVIRT-а није исти као у овој верзији. Можда је инсталација програма погрешна. Покретање&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;требало би да поправи проблем. Проверите да не промешате верзију OSE и PUEL „HevelVIRT-а“.</translation>
     </message>
     <message>
         <source>Kernel driver not accessible</source>
@@ -672,7 +672,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation type="unfinished">Отвори претраживач и иди на сајту VirtualBox-а</translation>
+        <translation type="unfinished">Отвори претраживач и иди на сајту HevelVIRT-а</translation>
     </message>
     <message>
         <source>Go back to showing all suppressed warnings and messages</source>
@@ -680,11 +680,11 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation type="unfinished">Проверити за нову верзију VirtualBox-а</translation>
+        <translation type="unfinished">Проверити за нову верзију HevelVIRT-а</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation type="unfinished">&amp;О VirtualBox-у...</translation>
+        <translation type="unfinished">&amp;О HevelVIRT-у...</translation>
     </message>
     <message>
         <source>Show a window with product information</source>
@@ -704,7 +704,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation type="unfinished">Увоз средства у VirtualBox</translation>
+        <translation type="unfinished">Увоз средства у HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Export Appliance...</source>
@@ -833,7 +833,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="unfinished">Сајт &amp;VirtualBox-а...</translation>
+        <translation type="unfinished">Сајт &amp;HevelVIRT-а...</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -2835,7 +2835,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
@@ -3172,7 +3172,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="obsolete">Одабрати тип виртуелне звучне картице. У зависности тога, &apos;VirtualBox&apos; ће дати различит аудио хардвер виртуелној машини.</translation>
+        <translation type="obsolete">Одабрати тип виртуелне звучне картице. У зависности тога, &apos;HevelVIRT&apos; ће дати различит аудио хардвер виртуелној машини.</translation>
     </message>
     <message>
         <source>Audio &amp;Controller</source>
@@ -6975,11 +6975,11 @@
     </message>
     <message>
         <source>Downloading the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</source>
-        <translation type="obsolete">Преузимање VirtualBox &apos;додатка госта&apos; са &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
+        <translation type="obsolete">Преузимање HevelVIRT &apos;додатка госта&apos; са &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
     </message>
     <message>
         <source>Cancel the VirtualBox Guest Additions disk image file download</source>
-        <translation type="obsolete">Поништи преузимање VirtualBox &apos;додатка госта&apos;</translation>
+        <translation type="obsolete">Поништи преузимање HevelVIRT &apos;додатка госта&apos;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to save the downloaded file as &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
@@ -7196,7 +7196,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Please specify a filename into which the appliance information will be written. Currently VirtualBox supports the Open Virtualization Format (OVF).</source>
-        <translation type="obsolete">Унети датотеку где информације требају да буду писане. За сада VirtualBox подржава &apos;Open Virtualization Format (OVF)&apos;.</translation>
+        <translation type="obsolete">Унети датотеку где информације требају да буду писане. За сада HevelVIRT подржава &apos;Open Virtualization Format (OVF)&apos;.</translation>
     </message>
     <message>
         <source>&amp;Export &gt;</source>
@@ -8127,7 +8127,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;You have started a newly created virtual machine for the first time. This wizard will help you to perform the steps necessary for booting an operating system of your choice on the virtual machine.&lt;/p&gt;&lt;p&gt;Note that you will not be able to install an operating system into this virtual machine right now because you did not attach any hard disk to it. If this is not what you want, you can cancel the execution of this wizard, select &lt;b&gt;Settings&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window to access the settings window of this machine and change the hard disk configuration.&lt;/p&gt;&lt;p&gt;Use the &lt;b&gt;Next&lt;/b&gt; button to go to the next page of the wizard and the &lt;b&gt;Back&lt;/b&gt; button to return to the previous page. You can also press &lt;b&gt;Cancel&lt;/b&gt; if you want to cancel the execution of this wizard.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Покренули сте, по први пут, нову креирану виртуелну машину. Овај асистент ће вам помоћи у процедури за бут система на виртуелну машину.&lt;/p&gt;&lt;p&gt;За сада не можете да инсталирате систем на машину пошто нисте прикачили хард диск. Ако не желите ово, можете поништити овај асистент: одабрати &lt;b&gt;Параметри&lt;/b&gt; са менија &lt;b&gt;Машина&lt;/b&gt; са главног прозора VirtualBox-а и променити параметре хард диска.&lt;/p&gt;&lt;p&gt;Користити &lt;b&gt;Напред&lt;/b&gt; за прелаз на следећи корак асистента и &lt;b&gt;Назад&lt;/b&gt; за предходни корак. Можете исто одабрати &lt;b&gt;Поништи&lt;/b&gt; ако желите да зауставите овај асистент.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Покренули сте, по први пут, нову креирану виртуелну машину. Овај асистент ће вам помоћи у процедури за бут система на виртуелну машину.&lt;/p&gt;&lt;p&gt;За сада не можете да инсталирате систем на машину пошто нисте прикачили хард диск. Ако не желите ово, можете поништити овај асистент: одабрати &lt;b&gt;Параметри&lt;/b&gt; са менија &lt;b&gt;Машина&lt;/b&gt; са главног прозора HevelVIRT-а и променити параметре хард диска.&lt;/p&gt;&lt;p&gt;Користити &lt;b&gt;Напред&lt;/b&gt; за прелаз на следећи корак асистента и &lt;b&gt;Назад&lt;/b&gt; за предходни корак. Можете исто одабрати &lt;b&gt;Поништи&lt;/b&gt; ако желите да зауставите овај асистент.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Select the type of media you would like to use for booting an operating system.&lt;/p&gt;</source>
@@ -9272,7 +9272,7 @@ p, li { white-space: pre-wrap; }
     <name>UIGlobalSettingsProxy</name>
     <message>
         <source>When checked, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Када одабрано, VirtualBox ће користити постаке проксија за, на пример, преузимање &apos;додатака госта&apos; или провере ажурирања.</translation>
+        <translation type="obsolete">Када одабрано, HevelVIRT ће користити постаке проксија за, на пример, преузимање &apos;додатака госта&apos; или провере ажурирања.</translation>
     </message>
     <message>
         <source>&amp;Enable Proxy</source>
@@ -9335,7 +9335,7 @@ p, li { white-space: pre-wrap; }
     <name>UIGlobalSettingsUpdate</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="vanished">Ако унето, програм ће се прикачивати на сајту VirtualBox-а да се провери ажурирање.</translation>
+        <translation type="vanished">Ако унето, програм ће се прикачивати на сајту HevelVIRT-а да се провери ажурирање.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -9359,7 +9359,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Choose this if you only wish to be notified about stable updates to VirtualBox.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Одабрати ово ако желите да будете обавештени само о стабилних ажурирања VirtualBox-а.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Одабрати ово ако желите да будете обавештени само о стабилних ажурирања HevelVIRT-а.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Stable Release Versions</source>
@@ -9367,7 +9367,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Choose this if you wish to be notified about all new VirtualBox releases.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Одабрати ово ако желите да будете обавештени о свим ажурирања VirtualBox-а.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Одабрати ово ако желите да будете обавештени о свим ажурирања HevelVIRT-а.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;All New Releases</source>
@@ -9375,7 +9375,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Choose this to be notified about all new VirtualBox releases and pre-release versions of VirtualBox.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Одабрати ово ако желите да будете обавештени о свим ажурирања VirtualBox-а и верзијама пре обнављивања.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Одабрати ово ако желите да будете обавештени о свим ажурирања HevelVIRT-а и верзијама пре обнављивања.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>All New Releases and &amp;Pre-Releases</source>
@@ -10179,7 +10179,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Use the &lt;span style=&quot; font-weight:600;&quot;&gt;Next&lt;/span&gt; button to go the next page of the wizard and the &lt;span style=&quot; font-weight:600;&quot;&gt;Back&lt;/span&gt; button to return to the previous page.&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;In order to import an appliance, you have to select a file describing the appliance first. Currently VirtualBox supports the Open Virtualization Format (OVF). To continue, select the file to import below:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;p, li { white-space: pre-wrap; }&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Аистент помаже у процесу извоза средства. &lt;/p&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Користити &lt;span style=&quot; font-weight:600;&quot;&gt;Даље&lt;/span&gt; за следећи лист асистента и &lt;span style=&quot; font-weight:600;&quot;&gt;Назад&lt;/span&gt; за предходни лист.&lt;/p&gt;
-&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;За увоз средства требате да одаберете датотеку која описујее средство. За сада VirtualBox подржава &apos;Open Virtualization Format (OVF)&apos;. за наставак, одабрати датотеку за увоз:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;За увоз средства требате да одаберете датотеку која описујее средство. За сада HevelVIRT подржава &apos;Open Virtualization Format (OVF)&apos;. за наставак, одабрати датотеку за увоз:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt; &amp;Back</source>
@@ -10199,7 +10199,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation type="obsolete">Ово су виртуелне машине које су у поставке VirtualBox машине. Можете променити пуно поставке са дуплим-кликом на елементе и да онемогучите друге са кутијицом.</translation>
+        <translation type="obsolete">Ово су виртуелне машине које су у поставке HevelVIRT машине. Можете променити пуно поставке са дуплим-кликом на елементе и да онемогучите друге са кутијицом.</translation>
     </message>
     <message>
         <source>Restore Defaults</source>
@@ -10217,7 +10217,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;This wizard will guide you through importing an appliance. &lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Use the &lt;span style=&quot; font-weight:600;&quot;&gt;Next&lt;/span&gt; button to go the next page of the wizard and the &lt;span style=&quot; font-weight:600;&quot;&gt;Back&lt;/span&gt; button to return to the previous page.&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF). To continue, select the file to import below:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;p, li { white-space: pre-wrap; }&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Асистент вам помаже у увозу средства. &lt;/p&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Користити &lt;span style=&quot; font-weight:600;&quot;&gt;Даље&lt;/span&gt; за следећи лист и &lt;span style=&quot; font-weight:600;&quot;&gt;Назад&lt;/span&gt; за предходни лист.&lt;/p&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;VirtualBox актуелно подржава увоз средства из Open Virtualization Format (OVF). За наставак, одабрати датотеку за увоз:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;p, li { white-space: pre-wrap; }&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Асистент вам помаже у увозу средства. &lt;/p&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Користити &lt;span style=&quot; font-weight:600;&quot;&gt;Даље&lt;/span&gt; за следећи лист и &lt;span style=&quot; font-weight:600;&quot;&gt;Назад&lt;/span&gt; за предходни лист.&lt;/p&gt;&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;HevelVIRT актуелно подржава увоз средства из Open Virtualization Format (OVF). За наставак, одабрати датотеку за увоз:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Import</source>
@@ -10240,14 +10240,14 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;This wizard will guide you through importing an appliance.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF). To continue, select the file to import below:&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Асистент Вас прати кроз увоз средства.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;VirtualBox подржава увоз средства сачувана у Open Virtualization формату (OVF). За наставак, одаберите датотеку за увоз:&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Асистент Вас прати кроз увоз средства.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;&lt;p&gt;HevelVIRT подржава увоз средства сачувана у Open Virtualization формату (OVF). За наставак, одаберите датотеку за увоз:&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
     <name>UIImportApplianceWzdPage2</name>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation type="obsolete">Ово су виртуелне машине које су у поставке VirtualBox машине. Можете променити пуно поставке са дуплим-кликом на елементе и да онемогучите друге са кутијицом.</translation>
+        <translation type="obsolete">Ово су виртуелне машине које су у поставке HevelVIRT машине. Можете променити пуно поставке са дуплим-кликом на елементе и да онемогучите друге са кутијицом.</translation>
     </message>
     <message>
         <source>Appliance Import Settings</source>
@@ -11187,7 +11187,7 @@ p, li { white-space: pre-wrap; }
     <name>UIMachineLogic</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source> EXPERIMENTAL build %1r%2 - %3</source>
@@ -11289,7 +11289,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="vanished">Одабрати тип виртуелне звучне картице. У зависности тога, &apos;VirtualBox&apos; ће дати различит аудио хардвер виртуелној машини.</translation>
+        <translation type="vanished">Одабрати тип виртуелне звучне картице. У зависности тога, &apos;HevelVIRT&apos; ће дати различит аудио хардвер виртуелној машини.</translation>
     </message>
     <message>
         <source>Extended Features:</source>
@@ -11595,7 +11595,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Defines the type of the virtual IDE controller. Depending on this value, VirtualBox will provide different virtual IDE hardware devices to the guest OS.</source>
-        <translation type="obsolete">Дефинише тип виртуелног IDE контролера. У зависности тога, &apos;VirtualBox&apos; ће дати различит IDE уређај госту.</translation>
+        <translation type="obsolete">Дефинише тип виртуелног IDE контролера. У зависности тога, &apos;HevelVIRT&apos; ће дати различит IDE уређај госту.</translation>
     </message>
     <message>
         <source>&amp;IDE Controller Type:</source>
@@ -11773,7 +11773,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Selects the type of the virtual network adapter. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation type="vanished">Одабрати тип виртуелног мрежног адаптера. У зависности одабирања, VirtualBox ће дати разлићите мреже виртуелној машини.</translation>
+        <translation type="vanished">Одабрати тип виртуелног мрежног адаптера. У зависности одабирања, HevelVIRT ће дати разлићите мреже виртуелној машини.</translation>
     </message>
     <message>
         <source>&amp;Attached to:</source>
@@ -12455,7 +12455,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Defines the type of the virtual IDE controller. Depending on this value, VirtualBox will provide different virtual IDE hardware devices to the guest OS.</source>
-        <translation type="obsolete">Дефинише тип виртуелног IDE контролера. У зависности тога, &apos;VirtualBox&apos; ће дати различит IDE уређај госту.</translation>
+        <translation type="obsolete">Дефинише тип виртуелног IDE контролера. У зависности тога, &apos;HevelVIRT&apos; ће дати различит IDE уређај госту.</translation>
     </message>
     <message>
         <source>&lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;&lt;br&gt;&lt;nobr&gt;Bus:&amp;nbsp;&amp;nbsp;%2&lt;/nobr&gt;&lt;br&gt;&lt;nobr&gt;Type:&amp;nbsp;&amp;nbsp;%3&lt;/nobr&gt;</source>
@@ -13218,7 +13218,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>USB 2.0 is currently enabled for this virtual machine. However, this requires the &lt;b&gt;%1&lt;/b&gt; to be installed. Please install the Extension Pack from the VirtualBox download site. After this you will be able to re-enable USB 2.0. It will be disabled in the meantime unless you cancel the current settings changes.</source>
-        <translation type="obsolete">USB 2.0 је активно за ову машину. Али, потребно је да &lt;b&gt;%1&lt;/b&gt; буде инсталиран. Инсталирајте пакет са VirtualBox сајта. После тога, мочићете да поново упали USB 2.0. Дотле, биће онемогућен осим ако поништите актуелне промене поставке.</translation>
+        <translation type="obsolete">USB 2.0 је активно за ову машину. Али, потребно је да &lt;b&gt;%1&lt;/b&gt; буде инсталиран. Инсталирајте пакет са HevelVIRT сајта. После тога, мочићете да поново упали USB 2.0. Дотле, биће онемогућен осим ако поништите актуелне промене поставке.</translation>
     </message>
 </context>
 <context>
@@ -14057,27 +14057,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Информација</translation>
+        <translation>HevelVIRT - Информација</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Питање</translation>
+        <translation>HevelVIRT - Питање</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Пажња</translation>
+        <translation>HevelVIRT - Пажња</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Грешка</translation>
+        <translation>HevelVIRT - Грешка</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Критична грешка</translation>
+        <translation>HevelVIRT - Критична грешка</translation>
     </message>
     <message>
         <source>Do not show this message again</source>
@@ -14090,15 +14090,15 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Неуспешна иницијализација COM-а или не може да се нађе COM сервер. Највероватније је да сервер VirtualBox-а није или не може да се покрене.&lt;/p&gt;&lt;p&gt;Програм ће се завршити.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Неуспешна иницијализација COM-а или не може да се нађе COM сервер. Највероватније је да сервер HevelVIRT-а није или не може да се покрене.&lt;/p&gt;&lt;p&gt;Програм ће се завршити.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Неуспешна креација COM објекта за VirtualBox.&lt;/p&gt;&lt;p&gt;Програм ће се зауставити.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Неуспешна креација COM објекта за HevelVIRT.&lt;/p&gt;&lt;p&gt;Програм ће се зауставити.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>Неуспешно постављање глобалних поставка VirtualBox-а.</translation>
+        <translation>Неуспешно постављање глобалних поставка HevelVIRT-а.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -14218,7 +14218,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Cannot run VirtualBox in &lt;i&gt;VM Selector&lt;/i&gt; mode due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;VirtualBox не може да се покрене у моду &lt;i&gt;Селектора  VM-а&lt;/i&gt;
+        <translation type="obsolete">&lt;p&gt;HevelVIRT не може да се покрене у моду &lt;i&gt;Селектора  VM-а&lt;/i&gt;
 &lt;p&gt;Програм ће се сада зауставити&lt;/p&gt;</translation>
     </message>
     <message>
@@ -14285,11 +14285,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the main VirtualBox window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Не може да се нађе датотека за језик &lt;b&gt;%1&lt;/b&gt; у фасцикли &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Језик ће бити врачен као системски. Ићи на дијалог &lt;b&gt;Параметри&lt;/b&gt; који се отвара са менија &lt;b&gt;Датотека&lt;/b&gt; са главног прозора VirtualBox-а, и одабрати постојећи језик са језичка &lt;b&gt;Језик&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Не може да се нађе датотека за језик &lt;b&gt;%1&lt;/b&gt; у фасцикли &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Језик ће бити врачен као системски. Ићи на дијалог &lt;b&gt;Параметри&lt;/b&gt; који се отвара са менија &lt;b&gt;Датотека&lt;/b&gt; са главног прозора HevelVIRT-а, и одабрати постојећи језик са језичка &lt;b&gt;Језик&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the main VirtualBox window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Не може да се нађе датотека за језик &lt;b&gt;%1&lt;/b&gt; у фасцикли &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Језик ће бити врачен на Енгленски. Ићи на дијалог &lt;b&gt;Параметри&lt;/b&gt; који се отвара са менија &lt;b&gt;Датотека&lt;/b&gt; са главног прозора VirtualBox-а, и одабрати постојећи језик са језичка &lt;b&gt;Језик&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Не може да се нађе датотека за језик &lt;b&gt;%1&lt;/b&gt; у фасцикли &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Језик ће бити врачен на Енгленски. Ићи на дијалог &lt;b&gt;Параметри&lt;/b&gt; који се отвара са менија &lt;b&gt;Датотека&lt;/b&gt; са главног прозора HevelVIRT-а, и одабрати постојећи језик са језичка &lt;b&gt;Језик&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions installed in the Guest OS are too old: the installed version is %1, the expected version is %2. Some features that require Guest Additions (mouse integration, guest display auto-resize) will most likely stop working properly.&lt;/p&gt;&lt;p&gt;Please update the Guest Additions to the current version by choosing &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu.&lt;/p&gt;</source>
@@ -14349,15 +14349,15 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Congratulations! You have been successfully registered as a user of VirtualBox.&lt;/p&gt;&lt;p&gt;Thank you for finding time to fill out the registration form!&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Честитамо! Успешно сте се регистровали као кпорисник VirtualBox-а.&lt;/p&gt;&lt;p&gt;Хвала што сте потпунили гормулар!&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Честитамо! Успешно сте се регистровали као кпорисник HevelVIRT-а.&lt;/p&gt;&lt;p&gt;Хвала што сте потпунили гормулар!&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to register the VirtualBox product&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Неуспешно регистровање VirtualBox производа&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Неуспешно регистровање HevelVIRT производа&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to save the global VirtualBox settings to &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Неуспено сачувавање VirtualBox параметри на &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Неуспено сачувавање HevelVIRT параметри на &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to load the global GUI configuration from &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -14482,7 +14482,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>Већ имате задњу верзију VirtualBox-а.</translation>
+        <translation>Већ имате задњу верзију HevelVIRT-а.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have &lt;b&gt;clicked the mouse&lt;/b&gt; inside the Virtual Machine display or pressed the &lt;b&gt;host key&lt;/b&gt;. This will cause the Virtual Machine to &lt;b&gt;capture&lt;/b&gt; the host mouse pointer (only if the mouse pointer integration is not currently supported by the guest OS) and the keyboard, which will make them unavailable to other applications running on your host machine.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;host key&lt;/b&gt; at any time to &lt;b&gt;uncapture&lt;/b&gt; the keyboard and mouse (if it is captured) and return them to normal operation. The currently assigned host key is shown on the status bar at the bottom of the Virtual Machine window, next to the&amp;nbsp;&lt;img src=:/hostkey_16px.png/&gt;&amp;nbsp;icon. This icon, together with the mouse icon placed nearby, indicate the current keyboard and mouse capture state.&lt;/p&gt;</source>
@@ -14514,11 +14514,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="obsolete">Сајт &amp;VirtualBox-а...</translation>
+        <translation type="obsolete">Сајт &amp;HevelVIRT-а...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation type="obsolete">Отвори претраживач и иди на сајту VirtualBox-а</translation>
+        <translation type="obsolete">Отвори претраживач и иди на сајту HevelVIRT-а</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -14530,11 +14530,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">&amp;Региструј VirtualBox...</translation>
+        <translation type="obsolete">&amp;Региструј HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
-        <translation type="obsolete">Отвори формулар регистровања VirtualBox-а</translation>
+        <translation type="obsolete">Отвори формулар регистровања HevelVIRT-а</translation>
     </message>
     <message>
         <source>C&amp;heck for Updates...</source>
@@ -14542,11 +14542,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation type="obsolete">Проверити за нову верзију VirtualBox-а</translation>
+        <translation type="obsolete">Проверити за нову верзију HevelVIRT-а</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation type="obsolete">&amp;О VirtualBox-у...</translation>
+        <translation type="obsolete">&amp;О HevelVIRT-у...</translation>
     </message>
     <message>
         <source>Show a window with product information</source>
@@ -14554,7 +14554,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Нађена новија верзија VirtualBox-а! Верзија &lt;b&gt;%1&lt;/b&gt; је доступна на &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Можете преузети ову верзију са овим линком:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Нађена новија верзија HevelVIRT-а! Верзија &lt;b&gt;%1&lt;/b&gt; је доступна на &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Можете преузети ову верзију са овим линком:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to release the %1 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;&lt;/nobr&gt;?&lt;/p&gt;&lt;p&gt;This will detach it from the following virtual machine(s): &lt;b&gt;%3&lt;/b&gt;.&lt;/p&gt;</source>
@@ -14646,7 +14646,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Failed to connect to the VirtualBox online registration service due to the following error:&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Неуспешно привезивање на онлајн серверу регистровања VirtualBox-а због ове грешке:&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Неуспешно привезивање на онлајн серверу регистровања HevelVIRT-а због ове грешке:&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Unable to obtain the new version information due to the following error:&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;</source>
@@ -14658,7 +14658,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Your existing VirtualBox settings files were automatically converted from the old format to a new format required by the new version of VirtualBox.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to start VirtualBox now or press &lt;b&gt;More&lt;/b&gt; if you want to get more information about what files were converted and access additional actions.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;Exit&lt;/b&gt; to terminate the VirtualBox application without saving the results of the conversion to disk.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Ваша подешавања VirtualBox-а ће бити конвертирани са старог у новом формату.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;У реду&lt;/b&gt; за покретање VirtualBox-а или &lt;b&gt;Више&lt;/b&gt; ако желите више информација а конвертиране датотеке.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;Излаз&lt;/b&gt; за завршавање VirtualBox-а без сачувавања резултат конверзије.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Ваша подешавања HevelVIRT-а ће бити конвертирани са старог у новом формату.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;У реду&lt;/b&gt; за покретање HevelVIRT-а или &lt;b&gt;Више&lt;/b&gt; ако желите више информација а конвертиране датотеке.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;Излаз&lt;/b&gt; за завршавање HevelVIRT-а без сачувавања резултат конверзије.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;More</source>
@@ -14672,11 +14672,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;The following VirtualBox settings files have been automatically converted to the new settings file format version &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;However, the results of the conversion were not saved back to disk yet. Please press:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Backup&lt;/b&gt; to create backup copies of the settings files in the old format before saving them in the new format;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Overwrite&lt;/b&gt; to save all auto-converted files without creating backup copies (it will not be possible to use these settings files with an older version of VirtualBox afterwards);&lt;/li&gt;%2&lt;/ul&gt;&lt;p&gt;It is recommended to always select &lt;b&gt;Backup&lt;/b&gt; because in this case it will be possible to go back to the previous version of VirtualBox (if necessary) without losing your current settings. See the VirtualBox Manual for more information about downgrading.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Ови параметри &apos;VirtualBox&apos;-а су цонвертирани у новију верзију &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Само резултат конверзије није још сачуван. Стиснути:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Сигурносна копија&lt;/b&gt; за креацију копије датотека у старој верзији пре сачувавање у новом формату;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Препиши&lt;/b&gt; за сачувавање свих ауто-конвертираних датотека (ове датотеке не могу се више користити са старијом верзијом &apos;VirtualBox&apos;-а);&lt;/li&gt;%2&lt;/ul&gt;&lt;p&gt;Препоручено је да увек одаберете &lt;b&gt;Сигурносна копија&lt;/b&gt; пошто ћете онда моћи да вратите предходну верзију VirtualBox-а (ако потребно) без губљења актуелних параметра. Видети помоћ VirtualBox-а за више информација о спуштање верзије&lt;./p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Ови параметри &apos;HevelVIRT&apos;-а су цонвертирани у новију верзију &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Само резултат конверзије није још сачуван. Стиснути:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Сигурносна копија&lt;/b&gt; за креацију копије датотека у старој верзији пре сачувавање у новом формату;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Препиши&lt;/b&gt; за сачувавање свих ауто-конвертираних датотека (ове датотеке не могу се више користити са старијом верзијом &apos;HevelVIRT&apos;-а);&lt;/li&gt;%2&lt;/ul&gt;&lt;p&gt;Препоручено је да увек одаберете &lt;b&gt;Сигурносна копија&lt;/b&gt; пошто ћете онда моћи да вратите предходну верзију HevelVIRT-а (ако потребно) без губљења актуелних параметра. Видети помоћ HevelVIRT-а за више информација о спуштање верзије&lt;./p&gt;</translation>
     </message>
     <message>
         <source>&lt;li&gt;&lt;b&gt;Exit&lt;/b&gt; to terminate VirtualBox without saving the results of the conversion to disk.&lt;/li&gt;</source>
-        <translation type="obsolete">&lt;li&gt;&lt;b&gt;Излаз&lt;/b&gt; за завршавање VirtualBox-а без сачувавања резултата конверзије диска.&lt;/li&gt;</translation>
+        <translation type="obsolete">&lt;li&gt;&lt;b&gt;Излаз&lt;/b&gt; за завршавање HevelVIRT-а без сачувавања резултата конверзије диска.&lt;/li&gt;</translation>
     </message>
     <message>
         <source>O&amp;verwrite</source>
@@ -14716,11 +14716,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Актуелно имате пре-верзију &apos;VirtualBox&apos;-а. Ова верзија није добра за коришћење за продукцију.</translation>
+        <translation>Актуелно имате пре-верзију &apos;HevelVIRT&apos;-а. Ова верзија није добра за коришћење за продукцију.</translation>
     </message>
     <message>
         <source>Could not access USB on the host system, because neither the USB file system (usbfs) nor the DBus and hal services are currently available. If you wish to use host USB devices inside guest systems, you must correct this and restart VirtualBox.</source>
-        <translation type="obsolete">Не можете да приступите USB на хосту, пошто ни USB систем (usbfs) ни DBus нису доступни. Ако желите да користите USB уређаје, требате да то поправите и да поново покренете VirtualBox.</translation>
+        <translation type="obsolete">Не можете да приступите USB на хосту, пошто ни USB систем (usbfs) ни DBus нису доступни. Ако желите да користите USB уређаје, требате да то поправите и да поново покренете HevelVIRT.</translation>
     </message>
     <message>
         <source>You are trying to shut down the guest with the ACPI power button. This is currently not possible because the guest does not support software shutdown.</source>
@@ -14773,7 +14773,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Your existing VirtualBox settings files will be automatically converted from the old format to a new format required by the new version of VirtualBox.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to start VirtualBox now or press &lt;b&gt;Exit&lt;/b&gt; if you want to terminate the VirtualBox application without any further actions.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Ваша VirtualBox параметра ће бити конвертирана у новој верзији потребно за нову верзију VirtualBox-а.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;У реду&lt;/b&gt; За покретање VirtualBox или &lt;b&gt;Излаз&lt;/b&gt; ако желите да прекинете VirtualBox без друге акције.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Ваша HevelVIRT параметра ће бити конвертирана у новој верзији потребно за нову верзију HevelVIRT-а.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;У реду&lt;/b&gt; За покретање HevelVIRT или &lt;b&gt;Излаз&lt;/b&gt; ако желите да прекинете HevelVIRT без друге акције.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to open appliance.</source>
@@ -14821,7 +14821,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Failed to register the VirtualBox product.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Погрешно регистровање VirtualBox производа.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Погрешно регистровање HevelVIRT производа.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to check files.</source>
@@ -14837,7 +14837,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>You are running an EXPERIMENTAL build of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Радите са ЕКСПЕРИМЕНТАЛНОЈ верзији VirtualBox-а. Ова верзија није за продукцију.</translation>
+        <translation>Радите са ЕКСПЕРИМЕНТАЛНОЈ верзији HevelVIRT-а. Ова верзија није за продукцију.</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to restore snapshot &lt;b&gt;%1&lt;/b&gt;? This will cause you to lose your current machine state, which cannot be recovered.&lt;/p&gt;</source>
@@ -14849,7 +14849,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot will cause the state information saved in it to be lost, and disk data spread over several image files that VirtualBox has created together with the snapshot will be merged into one file. This can be a lengthy process, and the information in the snapshot cannot be recovered.&lt;/p&gt;&lt;/p&gt;Are you sure you want to delete the selected snapshot &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Брисањем слике ће довести до губљења информације статутса, и податци који су у више слика што је „VirtualBox“ креирао ће бити спојене у једну датотеку. То може да потраје, и информације из слике неће моћи да се врати.&lt;/p&gt;&lt;/p&gt;Да ли сигурно желите да избришете одабрану слику &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Брисањем слике ће довести до губљења информације статутса, и податци који су у више слика што је „HevelVIRT“ креирао ће бити спојене у једну датотеку. То може да потраје, и информације из слике неће моћи да се врати.&lt;/p&gt;&lt;/p&gt;Да ли сигурно желите да избришете одабрану слику &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -14915,7 +14915,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Could not insert the VirtualBox Guest Additions installer disk image file into the virtual machine &lt;b&gt;%1&lt;/b&gt;, as the machine has no CD/DVD drives. Please add a drive using the storage page of the virtual machine settings window.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Не може да се инсталира VirtualBox &apos;додатци госта&apos; у машини &lt;b&gt;%1&lt;/b&gt;, пошто машина нема CD/DVD драјв. Додати драј машини.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Не може да се инсталира HevelVIRT &apos;додатци госта&apos; у машини &lt;b&gt;%1&lt;/b&gt;, пошто машина нема CD/DVD драјв. Додати драј машини.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
@@ -14924,7 +14924,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;The following VirtualBox settings files will be automatically converted from the old format to a new format required by the new version of VirtualBox.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to start VirtualBox now or press &lt;b&gt;Exit&lt;/b&gt; if you want to terminate the VirtualBox application without any further actions.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Ове датотеке подешавања VirtualBox-а ће бити конвертиране у новом формату.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;У реду&lt;/b&gt; за покретање VirtualBox-а или стиснути &lt;b&gt;Излаз&lt;/b&gt; ако желите да затворите VirtualBox без икакве акције.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Ове датотеке подешавања HevelVIRT-а ће бити конвертиране у новом формату.&lt;/p&gt;&lt;p&gt;Стиснути &lt;b&gt;У реду&lt;/b&gt; за покретање HevelVIRT-а или стиснути &lt;b&gt;Излаз&lt;/b&gt; ако желите да затворите HevelVIRT без икакве акције.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>hard disk</source>
@@ -15266,7 +15266,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;USB 2.0 is currently enabled for this virtual machine. However, this requires the &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; to be installed.&lt;/p&gt;&lt;p&gt;Please install the Extension Pack from the VirtualBox download site. After this you will be able to re-enable USB 2.0. It will be disabled in the meantime unless you cancel the current settings changes.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;USB 2.0 је актуелно упаљено. Али је потребно да &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; буде инсталиран.&lt;/p&gt;&lt;p&gt;Инсталирајте пакет са VirtualBox сајта. После тога, мочићете да поново упалите USB 2.0. Дотле биће угашено осим ако поништите актуелне промене поставке.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;USB 2.0 је актуелно упаљено. Али је потребно да &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; буде инсталиран.&lt;/p&gt;&lt;p&gt;Инсталирајте пакет са HevelVIRT сајта. После тога, мочићете да поново упалите USB 2.0. Дотле биће угашено осим ако поништите актуелне промене поставке.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Could not load the Host USB Proxy Service (VERR_FILE_NOT_FOUND). The service might not be installed on the host computer</source>
@@ -15274,11 +15274,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the &apos;vboxusers&apos; group.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">VirtualBox нема приступа USB уређајима. Можете то да промените тако што додате корисник у групи &apos;vboxusers&apos;.  Видети приручник за више детаље</translation>
+        <translation type="vanished">HevelVIRT нема приступа USB уређајима. Можете то да промените тако што додате корисник у групи &apos;vboxusers&apos;.  Видети приручник за више детаље</translation>
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by allowing your user to access the &apos;usbfs&apos; folder and files.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">VirtualBox нема приступа USB уређајима. Можете то да промените тако што дозволите корисник да приступи фасцикли &apos;usbfs&apos;.  Видети приручник за више детаље</translation>
+        <translation type="vanished">HevelVIRT нема приступа USB уређајима. Можете то да промените тако што дозволите корисник да приступи фасцикли &apos;usbfs&apos;.  Видети приручник за више детаље</translation>
     </message>
     <message>
         <source>The USB Proxy Service has not yet been ported to this host</source>
@@ -17002,11 +17002,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Cancel the VirtualBox Guest Additions disk image file download</source>
-        <translation type="obsolete">Поништи преузимање VirtualBox „додатка госта“</translation>
+        <translation type="obsolete">Поништи преузимање HevelVIRT „додатка госта“</translation>
     </message>
     <message>
         <source>Downloading the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</source>
-        <translation type="obsolete">Преузимање VirtualBox „додатка госта“&apos; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
+        <translation type="obsolete">Преузимање HevelVIRT „додатка госта“&apos; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
     </message>
 </context>
 <context>
@@ -18161,7 +18161,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&amp;VDI (VirtualBox Disk Image)</source>
-        <translation type="obsolete">VDI (VirtualBox диск слика)</translation>
+        <translation type="obsolete">VDI (HevelVIRT диск слика)</translation>
     </message>
     <message>
         <source>V&amp;MDK (Virtual Machine Disk)</source>
@@ -18466,7 +18466,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;This wizard will guide you through the steps that are necessary to create a new virtual machine for VirtualBox.&lt;/p&gt;&lt;p&gt;Use the &lt;b&gt;Next&lt;/b&gt; button to go the next page of the wizard and the &lt;b&gt;Back&lt;/b&gt; button to return to the previous page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Асистент вас прати кроз корака потребна за креирање виртуелне машине за VirtualBox.&lt;/p&gt;&lt;p&gt;Користити &lt;b&gt;Напред&lt;/b&gt; за даљи лист асистента и &lt;b&gt;Назад&lt;/b&gt; за врачење на предходни лист.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Асистент вас прати кроз корака потребна за креирање виртуелне машине за HevelVIRT.&lt;/p&gt;&lt;p&gt;Користити &lt;b&gt;Напред&lt;/b&gt; за даљи лист асистента и &lt;b&gt;Назад&lt;/b&gt; за врачење на предходни лист.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt; &amp;Back</source>
@@ -18478,7 +18478,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Enter a name for the new virtual machine and select the type of the guest operating system you plan to install onto the virtual machine.&lt;/p&gt;&lt;p&gt;The name of the virtual machine usually indicates its software and hardware configuration. It will be used by all VirtualBox components to identify your virtual machine.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Унети име за нову виртуелну машину и одабрати тип ОС-а госта који планирате да инсталирате.&lt;/p&gt;&lt;p&gt;Нормално име виртуелне машине показује конфигурацију софтвера и хардвера. То ће бити коришћено свим компонентима VirtualBox-а за идентификацију ваше виртуелне машине.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Унети име за нову виртуелну машину и одабрати тип ОС-а госта који планирате да инсталирате.&lt;/p&gt;&lt;p&gt;Нормално име виртуелне машине показује конфигурацију софтвера и хардвера. То ће бити коришћено свим компонентима HevelVIRT-а за идентификацију ваше виртуелне машине.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You are going to create a new virtual machine with the following parameters:&lt;/p&gt;</source>
@@ -18550,14 +18550,14 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;This wizard will guide you through the steps that are necessary to create a new virtual machine for VirtualBox.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Асистент Вам помаже да креирате нову виртуалну машинуза VirtualBox.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Асистент Вам помаже да креирате нову виртуалну машинуза HevelVIRT.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
     <name>UINewVMWzdPage2</name>
     <message>
         <source>&lt;p&gt;Enter a name for the new virtual machine and select the type of the guest operating system you plan to install onto the virtual machine.&lt;/p&gt;&lt;p&gt;The name of the virtual machine usually indicates its software and hardware configuration. It will be used by all VirtualBox components to identify your virtual machine.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Унети име за нову виртуелну машину и одабрати тип ОС-а госта који планирате да инсталирате.&lt;/p&gt;&lt;p&gt;Нормално име виртуелне машине показује конфигурацију софтвера и хардвера. То ће бити коришћено свим компонентима VirtualBox-а за идентификацију ваше виртуелне машине.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Унети име за нову виртуелну машину и одабрати тип ОС-а госта који планирате да инсталирате.&lt;/p&gt;&lt;p&gt;Нормално име виртуелне машине показује конфигурацију софтвера и хардвера. То ће бити коришћено свим компонентима HevelVIRT-а за идентификацију ваше виртуелне машине.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>N&amp;ame</source>
@@ -19472,7 +19472,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of this window is  a list of all virtual machines on your computer. The list is empty now because you haven&apos;t created any virtual machines yet.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;In order to create a new virtual machine, press the &lt;b&gt;New&lt;/b&gt; button in the main tool bar located at the top of the window.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for the latest information and news.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;h3&gt;Добродошли у VirtualBox!&lt;/h3&gt;&lt;p&gt;Леви део прозор показује списак виртуелне машине са рачунара. Списак је празан пошто нисте још креирали виртуелну машину.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;За креацију нове виртуелне машине, стиснути &lt;b&gt;Ново&lt;/b&gt; са главне траке која је на горњи део прозора.&lt;/p&gt;&lt;p&gt;Можете да стиснете &lt;b&gt;F1&lt;/b&gt; за инстантни помоћ, или ићи на &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; за задње информације и новости.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;h3&gt;Добродошли у HevelVIRT!&lt;/h3&gt;&lt;p&gt;Леви део прозор показује списак виртуелне машине са рачунара. Списак је празан пошто нисте још креирали виртуелну машину.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;За креацију нове виртуелне машине, стиснути &lt;b&gt;Ново&lt;/b&gt; са главне траке која је на горњи део прозора.&lt;/p&gt;&lt;p&gt;Можете да стиснете &lt;b&gt;F1&lt;/b&gt; за инстантни помоћ, или ићи на &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; за задње информације и новости.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Manager</source>
@@ -19637,7 +19637,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="vanished">VirtualBox - %1</translation>
+        <translation type="vanished">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Proxy</source>
@@ -21592,7 +21592,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>VirtualBox Update Wizard</source>
-        <translation type="obsolete">Асистент ажурирања VirtualBox-а</translation>
+        <translation type="obsolete">Асистент ажурирања HevelVIRT-а</translation>
     </message>
     <message>
         <source>Check for Updates</source>
@@ -21608,7 +21608,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Нађена новија верзија VirtualBox-а! Верзија &lt;b&gt;%1&lt;/b&gt; је доступна на &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Можете преузети ову верзију са овим линком:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Нађена новија верзија HevelVIRT-а! Верзија &lt;b&gt;%1&lt;/b&gt; је доступна на &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Можете преузети ову верзију са овим линком:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Unable to obtain the new version information due to the following network error:&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;</source>
@@ -21616,18 +21616,18 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation type="obsolete">Већ користите задњу верзију VirtualBox-а.</translation>
+        <translation type="obsolete">Већ користите задњу верзију HevelVIRT-а.</translation>
     </message>
     <message>
         <source>&lt;p&gt;This wizard will connect to the VirtualBox web-site and check if a newer version of VirtualBox is available.&lt;/p&gt;&lt;p&gt;Use the &lt;b&gt;Check&lt;/b&gt; button to check for a new version now or the &lt;b&gt;Cancel&lt;/b&gt; button if you do not want to perform this check.&lt;/p&gt;&lt;p&gt;You can run this wizard at any time by choosing &lt;b&gt;Check for Updates...&lt;/b&gt; from the &lt;b&gt;Help&lt;/b&gt; menu.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Асистент ће се привезати на сајту VirtualBox-а и проверити да ли има новија верзија.&lt;/p&gt;&lt;p&gt;Користити &lt;b&gt;Провери&lt;/b&gt; за проверу новије верзије или &lt;b&gt;Анулирај&lt;/b&gt; ако нећете да проверите.&lt;/p&gt;&lt;p&gt;Можете покренути овај асистент када год пожелите преко &lt;b&gt;Провери ажурирања...&lt;/b&gt; са менија &lt;b&gt;Помоћ&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Асистент ће се привезати на сајту HevelVIRT-а и проверити да ли има новија верзија.&lt;/p&gt;&lt;p&gt;Користити &lt;b&gt;Провери&lt;/b&gt; за проверу новије верзије или &lt;b&gt;Анулирај&lt;/b&gt; ако нећете да проверите.&lt;/p&gt;&lt;p&gt;Можете покренути овај асистент када год пожелите преко &lt;b&gt;Провери ажурирања...&lt;/b&gt; са менија &lt;b&gt;Помоћ&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
     <name>UIUpdateSettingsEditor</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="obsolete">Ако унето, програм ће се прикачивати на сајту VirtualBox-а да се провери ажурирање.</translation>
+        <translation type="obsolete">Ако унето, програм ће се прикачивати на сајту HevelVIRT-а да се провери ажурирање.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -22400,11 +22400,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Сачувај журнал VirtualBox-а као</translation>
+        <translation type="obsolete">Сачувај журнал HevelVIRT-а као</translation>
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - VirtualBox журнал</translation>
+        <translation type="obsolete">%1 - HevelVIRT журнал</translation>
     </message>
     <message>
         <source>&amp;Refresh</source>
@@ -22539,7 +22539,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="unfinished">Сачувај журнал VirtualBox-а као</translation>
+        <translation type="unfinished">Сачувај журнал HevelVIRT-а као</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -23648,7 +23648,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation type="unfinished">Ово су виртуелне машине које су у поставке VirtualBox машине. Можете променити пуно поставке са дуплим-кликом на елементе и да онемогучите друге са кутијицом.</translation>
+        <translation type="unfinished">Ово су виртуелне машине које су у поставке HevelVIRT машине. Можете променити пуно поставке са дуплим-кликом на елементе и да онемогучите друге са кутијицом.</translation>
     </message>
     <message>
         <source>Import Virtual Appliance</source>
@@ -24336,11 +24336,11 @@ p, li { white-space: pre-wrap; }
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox - О</translation>
+        <translation>HevelVIRT - О</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>VirtualBox Графички Интерфејс</translation>
+        <translation>HevelVIRT Графички Интерфејс</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -24429,7 +24429,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxConsoleWnd</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>&amp;Fullscreen Mode</source>
@@ -24821,7 +24821,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source>&lt;qt&gt;Indicates the status of the hardware virtualization features used by this virtual machine:&lt;br&gt;&lt;nobr&gt;&lt;b&gt;%1:&lt;/b&gt;&amp;nbsp;%2&lt;/nobr&gt;&lt;br&gt;&lt;nobr&gt;&lt;b&gt;%3:&lt;/b&gt;&amp;nbsp;%4&lt;/nobr&gt;&lt;/qt&gt;</source>
@@ -25026,7 +25026,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Network</source>
@@ -26858,7 +26858,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>VirtualBox Лиценца</translation>
+        <translation>HevelVIRT Лиценца</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>
@@ -27153,7 +27153,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxNIList</name>
     <message>
         <source>VirtualBox Host Interface %1</source>
-        <translation type="obsolete">VirtualBox интерфејс хоста %1</translation>
+        <translation type="obsolete">HevelVIRT интерфејс хоста %1</translation>
     </message>
     <message>
         <source>&lt;p&gt;Do you want to remove the selected host network interface &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;?&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Note:&lt;/b&gt; This interface may be in use by one or more network adapters of this or another VM. After it is removed, these adapters will no longer work until you correct their settings by either choosing a different interface name or a different adapter attachment type.&lt;/p&gt;</source>
@@ -27218,7 +27218,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxRegistrationDlg</name>
     <message>
         <source>VirtualBox Registration Dialog</source>
-        <translation type="obsolete">Регистровање VirtualBox-а</translation>
+        <translation type="obsolete">Регистровање HevelVIRT-а</translation>
     </message>
     <message>
         <source>&amp;Name</source>
@@ -27242,7 +27242,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Welcome to the VirtualBox Registration Form!</source>
-        <translation type="obsolete">Добродошли у формулар регистровања VirtualBox -а!</translation>
+        <translation type="obsolete">Добродошли у формулар регистровања HevelVIRT -а!</translation>
     </message>
     <message>
         <source>Could not perform connection handshake.</source>
@@ -27250,7 +27250,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Please fill out this registration form to let us know that you use VirtualBox and, optionally, to keep you informed about VirtualBox news and updates.&lt;/p&gt;&lt;p&gt;Enter your full name using Latin characters and your e-mail address to the fields below. Sun Microsystems will use this information only to gather product usage statistics and to send you VirtualBox newsletters. In particular, Sun Microsystems will never pass your data to third parties. Detailed information about how we use your personal data can be found in the &lt;b&gt;Privacy Policy&lt;/b&gt; section of the VirtualBox Manual or on the &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Privacy Policy&lt;/a&gt; page of the VirtualBox web-site.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Please fill out this registration form to let us know that you use VirtualBox and, optionally, to keep you informed about VirtualBox news and updates.&lt;/p&gt;&lt;p&gt;Enter your full name using Latin characters and your e-mail address to the fields below. Sun Microsystems will use this information only to gather product usage statistics and to send you VirtualBox newsletters. In particular, Sun Microsystems will never pass your data to third parties. Detailed information about how we use your personal data can be found in the &lt;b&gt;Privacy Policy&lt;/b&gt; section of the VirtualBox Manual or on the &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Privacy Policy&lt;/a&gt; page of the VirtualBox web-site.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Please fill out this registration form to let us know that you use HevelVIRT and, optionally, to keep you informed about HevelVIRT news and updates.&lt;/p&gt;&lt;p&gt;Enter your full name using Latin characters and your e-mail address to the fields below. Sun Microsystems will use this information only to gather product usage statistics and to send you HevelVIRT newsletters. In particular, Sun Microsystems will never pass your data to third parties. Detailed information about how we use your personal data can be found in the &lt;b&gt;Privacy Policy&lt;/b&gt; section of the HevelVIRT Manual or on the &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Privacy Policy&lt;/a&gt; page of the HevelVIRT web-site.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Check this box if you do not want to receive mail from Sun Microsystems at the e-mail address specified above.</source>
@@ -27270,7 +27270,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Please fill out this registration form to let us know that you use VirtualBox and, optionally, to keep you informed about VirtualBox news and updates.&lt;/p&gt;&lt;p&gt;Please use Latin characters only to fill in  the fields below. Sun Microsystems will use this information only to gather product usage statistics and to send you VirtualBox newsletters. In particular, Sun Microsystems will never pass your data to third parties. Detailed information about how we use your personal data can be found in the &lt;b&gt;Privacy Policy&lt;/b&gt; section of the VirtualBox Manual or on the &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Privacy Policy&lt;/a&gt; page of the VirtualBox web-site.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Молимо вас да попунити овај формулар да би знали да користите VirtualBox и, необавезно, да будете информисани о ажурирања VirtualBox-а.&lt;/p&gt;&lt;p&gt;Унети само латинске карактере. Sun Microsystems користи ове информације само за статистике и да вам пошаље VirtualBox новости. Sun Microsystems неће никада попустити Ваше податке другима. Детаљи о употреби личних информацијама може се наћи у &lt;b&gt;Политика приватности&lt;/b&gt; руковника или на &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Политика приватности&lt;/a&gt; сајта.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Молимо вас да попунити овај формулар да би знали да користите HevelVIRT и, необавезно, да будете информисани о ажурирања HevelVIRT-а.&lt;/p&gt;&lt;p&gt;Унети само латинске карактере. Sun Microsystems користи ове информације само за статистике и да вам пошаље HevelVIRT новости. Sun Microsystems неће никада попустити Ваше податке другима. Детаљи о употреби личних информацијама може се наћи у &lt;b&gt;Политика приватности&lt;/b&gt; руковника или на &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Политика приватности&lt;/a&gt; сајта.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>I &amp;already have a Sun Online account:</source>
@@ -27347,7 +27347,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxSelectorWnd</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>&amp;Details</source>
@@ -27476,7 +27476,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of this window is  a list of all virtual machines on your computer. The list is empty now because you haven&apos;t created any virtual machines yet.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;In order to create a new virtual machine, press the &lt;b&gt;New&lt;/b&gt; button in the main tool bar located at the top of the window.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for the latest information and news.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;h3&gt;Добродошли у VirtualBox!&lt;/h3&gt;&lt;p&gt;Леви део прозор показује списак виртуелне машине са рачунара. Списак је празан пошто нисте још креирали виртуелну машину.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;За креацију нове виртуелне машине, стиснути &lt;b&gt;Ново&lt;/b&gt; са главне траке која је на горњи део прозора.&lt;/p&gt;&lt;p&gt;Можете да стиснете &lt;b&gt;F1&lt;/b&gt; за инстантни помоћ, или ићи на &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; за задње информације и новости.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;h3&gt;Добродошли у HevelVIRT!&lt;/h3&gt;&lt;p&gt;Леви део прозор показује списак виртуелне машине са рачунара. Списак је празан пошто нисте још креирали виртуелну машину.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;За креацију нове виртуелне машине, стиснути &lt;b&gt;Ново&lt;/b&gt; са главне траке која је на горњи део прозора.&lt;/p&gt;&lt;p&gt;Можете да стиснете &lt;b&gt;F1&lt;/b&gt; за инстантни помоћ, или ићи на &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; за задње информације и новости.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Virtual Media Manager...</source>
@@ -27493,7 +27493,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Import Appliance...</source>
@@ -27501,7 +27501,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation type="obsolete">Увоз средства у VirtualBox</translation>
+        <translation type="obsolete">Увоз средства у HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Export Appliance...</source>
@@ -28072,7 +28072,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - VirtualBox журнал</translation>
+        <translation type="obsolete">%1 - HevelVIRT журнал</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -28080,7 +28080,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Сачувај журнал VirtualBox-а као</translation>
+        <translation type="obsolete">Сачувај журнал HevelVIRT-а као</translation>
     </message>
     <message>
         <source>&amp;Find</source>
@@ -28222,7 +28222,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>you have selected a 64-bit guest OS type for this VM. VirtualBox does not currently support more than one virtual CPU for 64-bit guests executed on 32-bit hosts.</source>
-        <translation type="obsolete">одабрали сте 64-битни ОС. VirtualBox не подржава више од један виртуелни ЦПУ за 64-битни госта која раде на 32-битна хоста.</translation>
+        <translation type="obsolete">одабрали сте 64-битни ОС. HevelVIRT не подржава више од један виртуелни ЦПУ за 64-битни госта која раде на 32-битна хоста.</translation>
     </message>
     <message>
         <source>you have 2D Video Acceleration enabled. As 2D Video Acceleration is supported for Windows guests only, this feature will be disabled.</source>

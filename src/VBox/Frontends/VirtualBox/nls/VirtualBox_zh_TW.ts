@@ -41,7 +41,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - 錯誤於 %1</translation>
+        <translation>HevelVIRT - 錯誤於 %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>請嘗試重新安裝 VirtualBox。</translation>
+        <translation>請嘗試重新安裝 HevelVIRT。</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - 執行階段錯誤</translation>
+        <translation>HevelVIRT - 執行階段錯誤</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -73,7 +73,7 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>VirtualBox 核心模組不符合這個 VirtualBox 的版本。 顯然 VirtualBox 的安裝不成功。 請嘗試完整解除安裝並重新安裝 VirtualBox。</translation>
+        <translation>HevelVIRT 核心模組不符合這個 HevelVIRT 的版本。 顯然 HevelVIRT 的安裝不成功。 請嘗試完整解除安裝並重新安裝 HevelVIRT。</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.</source>
@@ -81,15 +81,15 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver is either not loaded or not set up correctly. Please try setting it up again by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.&lt;br/&gt;&lt;br/&gt;If your system has EFI Secure Boot enabled you may also need to sign the kernel modules (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) before you can load them. Please see your Linux system&apos;s documentation for more information.</source>
-        <translation>無法載入或設定不正確的 VirtualBox Linux 核心驅動程式。 請嘗試以 root 執行 &lt;br&gt;&lt;br&gt;  &lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;。&lt;br/&gt;&lt;br/&gt;如果您的系統啟用了 EFI 安全開機，您可能還需要對核心模組 (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) 進行簽名，然後才能載入它們。 有關詳細資訊，請參閱 Linux 系統文件。</translation>
+        <translation>無法載入或設定不正確的 HevelVIRT Linux 核心驅動程式。 請嘗試以 root 執行 &lt;br&gt;&lt;br&gt;  &lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;。&lt;br/&gt;&lt;br/&gt;如果您的系統啟用了 EFI 安全開機，您可能還需要對核心模組 (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) 進行簽名，然後才能載入它們。 有關詳細資訊，請參閱 Linux 系統文件。</translation>
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;may correct this. Make sure that you are not mixing builds of VirtualBox from different sources.</source>
-        <translation>VirtualBox 核心模組不符合這個 VirtualBox 的版本。 顯然 VirtualBox 的安裝不成功。 執行 &lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt; 可能會修正這種情況。 確認您沒有混合來自不同來源的 VirtualBox 組建。</translation>
+        <translation>HevelVIRT 核心模組不符合這個 HevelVIRT 的版本。 顯然 HevelVIRT 的安裝不成功。 執行 &lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt; 可能會修正這種情況。 確認您沒有混合來自不同來源的 HevelVIRT 組建。</translation>
     </message>
     <message>
         <source>This VirtualBox application was built for a different CPU architecture (&lt;b&gt;%1&lt;/b&gt;) than the host (&lt;b&gt;%2&lt;/b&gt;). Please reinstall.</source>
-        <translation>這個 VirtualBox 應用程式的 CPU 架構 (&lt;b&gt;%1&lt;/b&gt;) 與主機 (&lt;b&gt;%2&lt;/b&gt;) 不同。 請重新安裝。</translation>
+        <translation>這個 HevelVIRT 應用程式的 CPU 架構 (&lt;b&gt;%1&lt;/b&gt;) 與主機 (&lt;b&gt;%2&lt;/b&gt;) 不同。 請重新安裝。</translation>
     </message>
     <message>
         <source>Mismatching CPU Architecture</source>
@@ -289,7 +289,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>VirtualBox(&amp;V)</translation>
+        <translation>HevelVIRT(&amp;V)</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -329,27 +329,27 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation>VirtualBox 網站(&amp;V)...</translation>
+        <translation>HevelVIRT 網站(&amp;V)...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>開啟瀏覽器並移至 VirtualBox 產品網站</translation>
+        <translation>開啟瀏覽器並移至 HevelVIRT 產品網站</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Bug Tracker...</source>
-        <translation>VirtualBox 偵錯追蹤器(&amp;V)...</translation>
+        <translation>HevelVIRT 偵錯追蹤器(&amp;V)...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product bug tracker</source>
-        <translation>開啟瀏覽器並移至 VirtualBox 產品偵錯追蹤器</translation>
+        <translation>開啟瀏覽器並移至 HevelVIRT 產品偵錯追蹤器</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Forums...</source>
-        <translation>VirtualBox 討論區(&amp;V)...</translation>
+        <translation>HevelVIRT 討論區(&amp;V)...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product forums</source>
-        <translation>開啟瀏覽器並移至 VirtualBox 產品討論區</translation>
+        <translation>開啟瀏覽器並移至 HevelVIRT 產品討論區</translation>
     </message>
     <message>
         <source>&amp;Oracle Web Site...</source>
@@ -373,11 +373,11 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation>檢查新的 VirtualBox 版本</translation>
+        <translation>檢查新的 HevelVIRT 版本</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation>關於 VirtualBox(&amp;A)...</translation>
+        <translation>關於 HevelVIRT(&amp;A)...</translation>
     </message>
     <message>
         <source>Display a window with product information</source>
@@ -576,7 +576,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation>將應用裝置匯入到 VirtualBox 中</translation>
+        <translation>將應用裝置匯入到 HevelVIRT 中</translation>
     </message>
     <message>
         <source>Export</source>
@@ -588,7 +588,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation>將一個或多個 VirtualBox 虛擬機器匯出為應用裝置</translation>
+        <translation>將一個或多個 HevelVIRT 虛擬機器匯出為應用裝置</translation>
     </message>
     <message>
         <source>E&amp;xtra Data Manager...</source>
@@ -752,7 +752,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Finder</source>
-        <translation>在 Finder 中顯示 VirtualBox Machine Definition 檔</translation>
+        <translation>在 Finder 中顯示 HevelVIRT Machine Definition 檔</translation>
     </message>
     <message>
         <source>S&amp;how in Explorer</source>
@@ -760,7 +760,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Explorer</source>
-        <translation>在檔案總管中顯示 VirtualBox Machine Definition 檔</translation>
+        <translation>在檔案總管中顯示 HevelVIRT Machine Definition 檔</translation>
     </message>
     <message>
         <source>S&amp;how in File Manager</source>
@@ -768,7 +768,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in the File Manager</source>
-        <translation>在檔案管理員中顯示 VirtualBox Machine Definition 檔</translation>
+        <translation>在檔案管理員中顯示 HevelVIRT Machine Definition 檔</translation>
     </message>
     <message>
         <source>Cr&amp;eate Alias on Desktop</source>
@@ -776,7 +776,7 @@
     </message>
     <message>
         <source>Create alias files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>在桌面上建立 VirtualBox Machine Definition 檔案的別名檔</translation>
+        <translation>在桌面上建立 HevelVIRT Machine Definition 檔案的別名檔</translation>
     </message>
     <message>
         <source>Cr&amp;eate Shortcut on Desktop</source>
@@ -784,7 +784,7 @@
     </message>
     <message>
         <source>Create shortcut files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>在桌面上建立 VirtualBox Machine Definition 檔案的捷徑檔</translation>
+        <translation>在桌面上建立 HevelVIRT Machine Definition 檔案的捷徑檔</translation>
     </message>
     <message>
         <source>&amp;Detach GUI</source>
@@ -2029,7 +2029,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox user guide</source>
-        <translation>開啟瀏覽器並移至 VirtualBox 使用者指南</translation>
+        <translation>開啟瀏覽器並移至 HevelVIRT 使用者指南</translation>
     </message>
     <message>
         <source>&amp;Preferences</source>
@@ -2391,7 +2391,7 @@
     <message>
         <source>VirtualBox - Preferences</source>
         <comment>global preferences dialog name</comment>
-        <translation>VirtualBox - 喜好設定</translation>
+        <translation>HevelVIRT - 喜好設定</translation>
     </message>
 </context>
 <context>
@@ -2658,7 +2658,7 @@
     </message>
     <message>
         <source>Virtual sound card type. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation>虛擬音效卡類型。 根據這個值，VirtualBox 將為虛擬機器提供不同的音訊硬體。</translation>
+        <translation>虛擬音效卡類型。 根據這個值，HevelVIRT 將為虛擬機器提供不同的音訊硬體。</translation>
     </message>
 </context>
 <context>
@@ -4086,7 +4086,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation>VDI (VirtualBox 磁碟映像)</translation>
+        <translation>VDI (HevelVIRT 磁碟映像)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -5226,7 +5226,7 @@
     <name>UIDownloaderExtensionPack</name>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>VirtualBox Extension Pack</translation>
+        <translation>HevelVIRT Extension Pack</translation>
     </message>
     <message>
         <source>Select folder to save %1 to</source>
@@ -5237,7 +5237,7 @@
     <name>UIDownloaderGuestAdditions</name>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation>VirtualBox Guest Additions</translation>
+        <translation>HevelVIRT Guest Additions</translation>
     </message>
     <message>
         <source>Select folder to save Guest Additions image to</source>
@@ -5248,7 +5248,7 @@
     <name>UIDownloaderUserManual</name>
     <message>
         <source>VirtualBox User Guide</source>
-        <translation>VirtualBox 使用者指南</translation>
+        <translation>HevelVIRT 使用者指南</translation>
     </message>
     <message>
         <source>Select folder to save User Guide to</source>
@@ -6278,11 +6278,11 @@
     <name>UIHomePane</name>
     <message>
         <source>&lt;h3&gt;Get started with VirtualBox&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;Configure VirtualBox Manager to work with your computer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;Create a new virtual machine (VM)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#open#&gt;Open a saved VirtualBox VM&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;Import a VM from open virtualization or cloud formats&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Refer to the &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;VirtualBox documentation&lt;/a&gt; or press %1 for help.&lt;/p&gt;&lt;p&gt;Visit &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; to download test builds, access the source code, and more.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;開始使用 VirtualBox&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;組態 VirtualBox 管理員以與您的電腦搭配使用&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;建立新的虛擬機器 (VM)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#openp#&gt;開啟已儲存的 VirtualBox VM&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;從開放虛擬化或雲端格式匯入 VM&lt;/a&gt;&lt;/p&gt;&lt;p&gt;請參閱 &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;VirtualBox 文件&lt;/a&gt; 或按下 %1 取得協助。 &lt;/p&gt;&lt;p&gt;造訪 &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; 以下載測試版本、存取原始碼等。&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;開始使用 HevelVIRT&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;組態 HevelVIRT 管理員以與您的電腦搭配使用&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;建立新的虛擬機器 (VM)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#openp#&gt;開啟已儲存的 HevelVIRT VM&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;從開放虛擬化或雲端格式匯入 VM&lt;/a&gt;&lt;/p&gt;&lt;p&gt;請參閱 &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;VirtualBox 文件&lt;/a&gt; 或按下 %1 取得協助。 &lt;/p&gt;&lt;p&gt;造訪 &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; 以下載測試版本、存取原始碼等。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;h3&gt;Please choose Experience Mode!&lt;/h3&gt;By default, the VirtualBox GUI is hiding some options, tools and wizards. &lt;p&gt;The &lt;b&gt;Basic Mode&lt;/b&gt; is intended for those users who are not interested in advanced functionality and prefer a simpler, cleaner interface.&lt;/p&gt;&lt;p&gt;The &lt;b&gt;Expert Mode&lt;/b&gt; is intended for experienced users who wish to utilize all VirtualBox functionality.&lt;/p&gt;&lt;p&gt;You can choose whether you are a beginner or experienced user by selecting required option at the right. This choice can always be changed in Global Preferences or Machine Settings windows.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;請選擇體驗模式!&lt;/h3&gt;VirtualBox GUI 預設隱藏一些選項、工具和精靈。 &lt;p&gt;&lt;b&gt;基本模式&lt;/b&gt;適用於對進階功能不感興趣且喜歡更簡單、更清晰介面的使用者。&lt;/p&gt;&lt;p&gt;&lt;b&gt;專家模式&lt;/b&gt;適用於希望利用 VirtualBox 所有功能經驗豐富的使用者。&lt;/p&gt;&lt;p&gt;您可以透過選取右側的所需選項，選擇您是初學者還是經驗豐富的使用者。 這個選擇始終可以在「全域喜好設定」或「機器設定」視窗中變更。&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;請選擇體驗模式!&lt;/h3&gt;HevelVIRT GUI 預設隱藏一些選項、工具和精靈。 &lt;p&gt;&lt;b&gt;基本模式&lt;/b&gt;適用於對進階功能不感興趣且喜歡更簡單、更清晰介面的使用者。&lt;/p&gt;&lt;p&gt;&lt;b&gt;專家模式&lt;/b&gt;適用於希望利用 HevelVIRT 所有功能經驗豐富的使用者。&lt;/p&gt;&lt;p&gt;您可以透過選取右側的所需選項，選擇您是初學者還是經驗豐富的使用者。 這個選擇始終可以在「全域喜好設定」或「機器設定」視窗中變更。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Basic Mode</source>
@@ -6874,7 +6874,7 @@
     </message>
     <message>
         <source>Remote Display is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site as otherwise your VM will be started with Remote Display disabled.</source>
-        <translation>目前已為這個虛擬機器啟用遠端顯示。 但是，這需要安裝 &lt;i&gt;%1&lt;/i&gt;。 請從 VirtualBox 下載網站安裝 Extension Pack，否則您的虛擬機器將在停用遠端顯示的情形下啟動。</translation>
+        <translation>目前已為這個虛擬機器啟用遠端顯示。 但是，這需要安裝 &lt;i&gt;%1&lt;/i&gt;。 請從 HevelVIRT 下載網站安裝 Extension Pack，否則您的虛擬機器將在停用遠端顯示的情形下啟動。</translation>
     </message>
     <message>
         <source>The VRDE server port value is not currently specified.</source>
@@ -6921,7 +6921,7 @@
     </message>
     <message>
         <source>You are trying to enable disk encryption for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site.</source>
-        <translation>您正在嘗試為這部虛擬機器啟用磁碟加密。 但是，這需要安裝 &lt;i&gt;%1&lt;/i&gt;。 請從 VirtualBox 下載網站安裝 Extension Pack。</translation>
+        <translation>您正在嘗試為這部虛擬機器啟用磁碟加密。 但是，這需要安裝 &lt;i&gt;%1&lt;/i&gt;。 請從 HevelVIRT 下載網站安裝 Extension Pack。</translation>
     </message>
     <message>
         <source>Disk encryption cipher type not specified.</source>
@@ -7742,31 +7742,31 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - 資訊</translation>
+        <translation>HevelVIRT - 資訊</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - 問題</translation>
+        <translation>HevelVIRT - 問題</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - 警告</translation>
+        <translation>HevelVIRT - 警告</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - 錯誤</translation>
+        <translation>HevelVIRT - 錯誤</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - 嚴重錯誤</translation>
+        <translation>HevelVIRT - 嚴重錯誤</translation>
     </message>
     <message>
         <source>&lt;b&gt;%1&lt;/b&gt; is an option for the VirtualBox VM runner (VirtualBoxVM) application, not the VirtualBox Manager.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt;是 VirtualBox VM 執行程式 (VirtualBoxVM) 應用程式的選項，而不是 VirtualBox 管理員。</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt;是 HevelVIRT VM 執行程式 (VirtualBoxVM) 應用程式的選項，而不是 HevelVIRT 管理員。</translation>
     </message>
     <message>
         <source>You seem to have the USBFS filesystem mounted at /sys/bus/usb/drivers. We strongly recommend that you change this, as it is a severe mis-configuration of your system which could cause USB devices to fail in unexpected ways.</source>
@@ -7774,7 +7774,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Cannot start the VirtualBox Manager due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;由於本機限制，無法啟動 VirtualBox 管理員。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;由於本機限制，無法啟動 HevelVIRT 管理員。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You must specify a machine to start, using the command line.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
@@ -7783,23 +7783,23 @@
     </message>
     <message>
         <source>&lt;tr&gt;&lt;td&gt;Usage: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Starts the VirtualBox virtual machine with the given name or unique identifier (UUID).&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;用法: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;使用給予的名稱或唯一識別碼 (UUID) 啟動 VirtualBox 虛擬機器。&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td&gt;用法: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;使用給予的名稱或唯一識別碼 (UUID) 啟動 HevelVIRT 虛擬機器。&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
-        <translation>您正在執行 VirtualBox 的預先發行版本。 這個版本不適合生產使用。</translation>
+        <translation>您正在執行 HevelVIRT 的預先發行版本。 這個版本不適合生產使用。</translation>
     </message>
     <message>
         <source>You are running an EXPERIMENTAL build of VirtualBox. This version is not suitable for production use.</source>
-        <translation>您正在執行 VirtualBox 的實驗組建。 這個版本不適合生產使用。</translation>
+        <translation>您正在執行 HevelVIRT 的實驗組建。 這個版本不適合生產使用。</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM because the VirtualBox global configuration directory &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; is not accessible. Please check the permissions of this directory and of its parent directory.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;初始化 COM 失敗，因為無法存取 VirtualBox 全域組態目錄 &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;。 請檢查這個目錄及其上層目錄的權限。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;初始化 COM 失敗，因為無法存取 HevelVIRT 全域組態目錄 &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;。 請檢查這個目錄及其上層目錄的權限。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;初始化 COM 或尋找 VirtualBox COM 伺服器失敗。 最有可能的情況是 VirtualBox 伺服器未執行或無法啟動。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;初始化 COM 或尋找 HevelVIRT COM 伺服器失敗。 最有可能的情況是 HevelVIRT 伺服器未執行或無法啟動。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBoxClient COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -7807,7 +7807,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to acquire the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;無法獲取 VirtualBox COM 物件。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;無法獲取 HevelVIRT COM 物件。&lt;/p&gt;&lt;p&gt;應用程式現在將終止。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The reason for this error are most likely wrong permissions of the IPC daemon socket due to an installation problem. Please check the permissions of &lt;font color=blue&gt;&apos;/tmp&apos;&lt;/font&gt; and &lt;font color=blue&gt;&apos;/tmp/.vbox-*-ipc/&apos;&lt;/font&gt;&lt;/p&gt;</source>
@@ -7815,11 +7815,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;在目錄 &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; 中找不到語言 &lt;b&gt;%1&lt;/b&gt; 的語言檔。&lt;/p&gt;&lt;p&gt;語言將臨時重設為系統預設語言。 請移至「&lt;b&gt;喜好設定&lt;/b&gt;」視窗 (可以從「VirtualBox 管理員」視窗的「&lt;b&gt;檔案&lt;/b&gt;」功能表開啟視窗)，然後在「&lt;b&gt;語言&lt;/b&gt;」頁上選擇現有語言之一。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;在目錄 &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; 中找不到語言 &lt;b&gt;%1&lt;/b&gt; 的語言檔。&lt;/p&gt;&lt;p&gt;語言將臨時重設為系統預設語言。 請移至「&lt;b&gt;喜好設定&lt;/b&gt;」視窗 (可以從「HevelVIRT 管理員」視窗的「&lt;b&gt;檔案&lt;/b&gt;」功能表開啟視窗)，然後在「&lt;b&gt;語言&lt;/b&gt;」頁上選擇現有語言之一。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;無法載入語言檔 &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;。 &lt;p&gt;語言將臨時重設為英語 (內建)。 請移至「&lt;b&gt;喜好設定&lt;/b&gt;」視窗 (可以從「VirtualBox 管理員」視窗的「&lt;b&gt;檔案&lt;/b&gt;」功能表開啟視窗)，然後在「&lt;b&gt;語言&lt;/b&gt;」頁上選擇現有語言之一。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;無法載入語言檔 &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;。 &lt;p&gt;語言將臨時重設為英語 (內建)。 請移至「&lt;b&gt;喜好設定&lt;/b&gt;」視窗 (可以從「HevelVIRT 管理員」視窗的「&lt;b&gt;檔案&lt;/b&gt;」功能表開啟視窗)，然後在「&lt;b&gt;語言&lt;/b&gt;」頁上選擇現有語言之一。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>There is no virtual machine named &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -7843,7 +7843,7 @@
     </message>
     <message>
         <source>Failed to set the global VirtualBox extra data for key &lt;i&gt;%1&lt;/i&gt; to value &lt;i&gt;{%2}&lt;/i&gt;.</source>
-        <translation>無法將金鑰 &lt;i&gt;%1&lt;/i&gt; 的全域 VirtualBox 額外資料設定為 &lt;i&gt;{%2}&lt;/i&gt;。</translation>
+        <translation>無法將金鑰 &lt;i&gt;%1&lt;/i&gt; 的全域 HevelVIRT 額外資料設定為 &lt;i&gt;{%2}&lt;/i&gt;。</translation>
     </message>
     <message>
         <source>Failed to set the extra data for key &lt;i&gt;%1&lt;/i&gt; of machine &lt;i&gt;%2&lt;/i&gt; to value &lt;i&gt;{%3}&lt;/i&gt;.</source>
@@ -7955,7 +7955,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot will cause the state information saved in it to be lost, and storage data spread over several image files that VirtualBox has created together with the snapshot will be merged into one file. This can be a lengthy process, and the information in the snapshot cannot be recovered.&lt;/p&gt;&lt;/p&gt;Are you sure you want to delete the selected snapshot &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;刪除快照將造成儲存在快照中的狀態資訊遺失，分佈在 VirtualBox 與快照一起建立的多個映像檔上的儲存體資料將合併到一個檔案中。 這可能是一個漫長的過程，並且無法恢復快照中的資訊。&lt;/p&gt;&lt;p&gt;您確定要刪除選取的快照 &lt;b&gt;%1&lt;/b&gt; 嗎?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;刪除快照將造成儲存在快照中的狀態資訊遺失，分佈在 HevelVIRT 與快照一起建立的多個映像檔上的儲存體資料將合併到一個檔案中。 這可能是一個漫長的過程，並且無法恢復快照中的資訊。&lt;/p&gt;&lt;p&gt;您確定要刪除選取的快照 &lt;b&gt;%1&lt;/b&gt; 嗎?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -7983,7 +7983,7 @@
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>無法設定全域 VirtualBox 內容。</translation>
+        <translation>無法設定全域 HevelVIRT 內容。</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -8203,7 +8203,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Do you want to import cloud profiles from external files?&lt;/p&gt;&lt;p&gt;VirtualBox cloud profiles will be overwritten and their data will be lost.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;您要從外部檔案匯入雲端設定檔嗎?&lt;/p&gt;&lt;p&gt;將覆寫 VirtualBox 雲端設定檔，它們的資料將遺失。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;您要從外部檔案匯入雲端設定檔嗎?&lt;/p&gt;&lt;p&gt;將覆寫 HevelVIRT 雲端設定檔，它們的資料將遺失。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Import</source>
@@ -8253,11 +8253,11 @@
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution has been stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt; and the image file &lt;tt&gt;VBox.png&lt;/tt&gt;, which you can find in the &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; directory, as well as a description of what you were doing when this error happened. Note that you can also access the above files by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; if you want to power off the machine or press &lt;b&gt;Ignore&lt;/b&gt; if you want to leave it as is for debugging. Please note that debugging requires special knowledge and tools, so it is recommended to press &lt;b&gt;OK&lt;/b&gt; now.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;執行虛擬機器時出現嚴重錯誤，並且電腦執行已停止。&lt;/p&gt;&lt;p&gt;有關說明，請參閱 &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; 的社群部分或聯絡支援。 請提供日誌檔 &lt;tt&gt;VBox.log&lt;/tt&gt; 和圖片檔 &lt;tt&gt;VBox.png&lt;/tt&gt; 的內容 (您可以在 &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;目錄中找到)，以及這個錯誤發生時您正在執行的操作說明。 請注意，您也可以透過從主 VirtualBox 視窗的「&lt;b&gt;機器&lt;/b&gt;」功能表中選取「&lt;b&gt;顯示日誌&lt;/b&gt;」來存取上述檔案。&lt;/p&gt;&lt;p&gt;如果要關閉電腦電源，請按下 [&lt;b&gt;確定&lt;/b&gt;]，如果要使其保持偵錯狀態，請按下 [&lt;b&gt;忽略&lt;/b&gt;]。 請注意，偵錯需要特殊的知識和工具，因此建議立即按下 [&lt;b&gt;確定&lt;/b&gt;]。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;執行虛擬機器時出現嚴重錯誤，並且電腦執行已停止。&lt;/p&gt;&lt;p&gt;有關說明，請參閱 &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; 的社群部分或聯絡支援。 請提供日誌檔 &lt;tt&gt;VBox.log&lt;/tt&gt; 和圖片檔 &lt;tt&gt;VBox.png&lt;/tt&gt; 的內容 (您可以在 &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;目錄中找到)，以及這個錯誤發生時您正在執行的操作說明。 請注意，您也可以透過從主 HevelVIRT 視窗的「&lt;b&gt;機器&lt;/b&gt;」功能表中選取「&lt;b&gt;顯示日誌&lt;/b&gt;」來存取上述檔案。&lt;/p&gt;&lt;p&gt;如果要關閉電腦電源，請按下 [&lt;b&gt;確定&lt;/b&gt;]，如果要使其保持偵錯狀態，請按下 [&lt;b&gt;忽略&lt;/b&gt;]。 請注意，偵錯需要特殊的知識和工具，因此建議立即按下 [&lt;b&gt;確定&lt;/b&gt;]。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution should be stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt;, which you can find in the virtual machine log directory, as well as a description of what you were doing when this error happened. Note that you can also access the above file by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to power off the machine.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;執行虛擬機器時出現嚴重錯誤，並且電腦執行已停止。&lt;/p&gt;&lt;p&gt;有關說明，請參閱 &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; 的社群部分或聯絡支援。 請提供日誌檔 &lt;tt&gt;VBox.log&lt;/tt&gt; 的內容 (您可以在虛擬機器日誌目錄中找到)，以及這個錯誤發生時您正在執行的操作說明。 請注意，您也可以透過從主 VirtualBox 視窗的「&lt;b&gt;機器&lt;/b&gt;」功能表中選取「&lt;b&gt;顯示日誌&lt;/b&gt;」來存取上述檔案。&lt;/p&gt;&lt;p&gt;請按下 [&lt;b&gt;確定&lt;/b&gt;] 來關閉電腦電源。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;執行虛擬機器時出現嚴重錯誤，並且電腦執行已停止。&lt;/p&gt;&lt;p&gt;有關說明，請參閱 &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; 的社群部分或聯絡支援。 請提供日誌檔 &lt;tt&gt;VBox.log&lt;/tt&gt; 的內容 (您可以在虛擬機器日誌目錄中找到)，以及這個錯誤發生時您正在執行的操作說明。 請注意，您也可以透過從主 HevelVIRT 視窗的「&lt;b&gt;機器&lt;/b&gt;」功能表中選取「&lt;b&gt;顯示日誌&lt;/b&gt;」來存取上述檔案。&lt;/p&gt;&lt;p&gt;請按下 [&lt;b&gt;確定&lt;/b&gt;] 來關閉電腦電源。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Close VM</source>
@@ -8314,11 +8314,11 @@
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;新版本的 VirtualBox 已經發佈! 版本 &lt;b&gt;%1&lt;/b&gt; 在&lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt; 上可用。&lt;/p&gt;&lt;p&gt;您可以使用以下連結下載這個版本:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;新版本的 HevelVIRT 已經發佈! 版本 &lt;b&gt;%1&lt;/b&gt; 在&lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt; 上可用。&lt;/p&gt;&lt;p&gt;您可以使用以下連結下載這個版本:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>您已經在執行最新版本的 VirtualBox。</translation>
+        <translation>您已經在執行最新版本的 HevelVIRT。</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have version %1 of the &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; installed.&lt;/p&gt;&lt;p&gt;You should download and install version %3 of this extension pack from Oracle!&lt;/p&gt;</source>
@@ -8326,7 +8326,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file.&lt;/p&gt;&lt;p&gt;Do you wish to download this disk image file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;找不到 &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; 磁碟映像檔。&lt;/p&gt;&lt;p&gt;是否要從 Internet 下載這個磁碟映像檔?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;找不到 &lt;b&gt;HevelVIRT Guest Additions&lt;/b&gt; 磁碟映像檔。&lt;/p&gt;&lt;p&gt;是否要從 Internet 下載這個磁碟映像檔?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Download</source>
@@ -8334,15 +8334,15 @@
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;您確定要從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載 &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; 磁碟映像檔 (大小 %2 bytes) 嗎?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;您確定要從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載 &lt;b&gt;HevelVIRT Guest Additions&lt;/b&gt; 磁碟映像檔 (大小 %2 bytes) 嗎?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; 磁碟映像檔已從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載成功，但無法在本機儲存為 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;。&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;請為該檔案選擇其它位置。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;HevelVIRT Guest Additions&lt;/b&gt; 磁碟映像檔已從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載成功，但無法在本機儲存為 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;。&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;請為該檔案選擇其它位置。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;but the SHA-256 checksum verification failed.&lt;/p&gt;&lt;p&gt;Please do the download, installation and verification manually.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; 磁碟映像檔已從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載成功，並在本機儲存為 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;，&lt;/nobr&gt;但 SHA-256 校驗碼驗證失敗。&lt;/p&gt;&lt;p&gt;請手動進行下載、安裝和驗證。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;HevelVIRT Guest Additions&lt;/b&gt; 磁碟映像檔已從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載成功，並在本機儲存為 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;，&lt;/nobr&gt;但 SHA-256 校驗碼驗證失敗。&lt;/p&gt;&lt;p&gt;請手動進行下載、安裝和驗證。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have an old version (%1) of the &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; installed.&lt;/p&gt;&lt;p&gt;Do you wish to download latest one from the Internet?&lt;/p&gt;</source>
@@ -8384,11 +8384,11 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to install a VirtualBox extension pack. Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;您即將安裝 VirtualBox 擴充包。 擴充包補充了 VirtualBox 的功能，但可能包含對您的系統有害的系統級軟體。 請檢閱以下描述，只有在您從受信任的來源獲得擴充包的情況下才繼續。&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;名稱:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;版本:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;描述:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p</translation>
+        <translation>&lt;p&gt;您即將安裝 HevelVIRT 擴充包。 擴充包補充了 HevelVIRT 的功能，但可能包含對您的系統有害的系統級軟體。 請檢閱以下描述，只有在您從受信任的來源獲得擴充包的情況下才繼續。&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;名稱:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;版本:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;描述:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p</translation>
     </message>
     <message>
         <source>Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.</source>
-        <translation>擴充功能包補充了 VirtualBox 的功能，但可能包含對您的系統有害的系統級軟體。 請檢閱以下描述，只有在您從受信任的來源取得擴充功能包的情況下才繼續。</translation>
+        <translation>擴充功能包補充了 HevelVIRT 的功能，但可能包含對您的系統有害的系統級軟體。 請檢閱以下描述，只有在您從受信任的來源取得擴充功能包的情況下才繼續。</translation>
     </message>
     <message>
         <source>&lt;p&gt;An older version of the extension pack is already installed, would you like to upgrade? &lt;p&gt;%1&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;New Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Current Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%5&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
@@ -8416,7 +8416,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to remove the VirtualBox extension pack &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Are you sure you want to proceed?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;您即將移除 VirtualBox 擴充包 &lt;b&gt;%1&lt;/b&gt;。&lt;/p&gt;&lt;p&gt;您確定要繼續嗎?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;您即將移除 HevelVIRT 擴充包 &lt;b&gt;%1&lt;/b&gt;。&lt;/p&gt;&lt;p&gt;您確定要繼續嗎?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to open the Extension Pack &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -8521,7 +8521,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions do not appear to be available on this virtual machine, and shared folders cannot be used without them. To use shared folders inside the virtual machine, please install the Guest Additions if they are not installed, or re-install them if they are not working correctly, by selecting &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu. If they are installed but the machine is not yet fully started then shared folders will be available once it is.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;VirtualBox Guest Additions 似乎在這部虛擬機器上不可用，並且如果沒有它們，則無法使用共用資料夾。 若要在虛擬機器內使用共用資料夾，若未安裝請安裝 Guest Additions，若無法正常動作，則重新安裝，方法是從「&lt;b&gt;裝置&lt;/b&gt;」功能表中選擇「&lt;b&gt;插入 Guest Additions CD 映像&lt;/b&gt;」。 如果它們已安裝，但電腦尚未完全啟動，則共用資料夾將在啟動後可用。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;HevelVIRT Guest Additions 似乎在這部虛擬機器上不可用，並且如果沒有它們，則無法使用共用資料夾。 若要在虛擬機器內使用共用資料夾，若未安裝請安裝 Guest Additions，若無法正常動作，則重新安裝，方法是從「&lt;b&gt;裝置&lt;/b&gt;」功能表中選擇「&lt;b&gt;插入 Guest Additions CD 映像&lt;/b&gt;」。 如果它們已安裝，但電腦尚未完全啟動，則共用資料夾將在啟動後可用。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to enable the audio adapter output for the virtual machine &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -8888,7 +8888,7 @@
     </message>
     <message>
         <source>VirtualBox failure ...</source>
-        <translation>VirtualBox 失敗 ...</translation>
+        <translation>HevelVIRT 失敗 ...</translation>
     </message>
     <message>
         <source>Failed to acquire VirtualBox parameter.</source>
@@ -9426,15 +9426,15 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to continue with Guest Additions installation?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; 磁碟映像檔已從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載成功，並在本機儲存為 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;。&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;您希望繼續 Guest Additions 安裝嗎?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;HevelVIRT Guest Additions&lt;/b&gt; 磁碟映像檔已從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載成功，並在本機儲存為 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;。&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;您希望繼續 Guest Additions 安裝嗎?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox User Guide&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;找不到 &lt;b&gt;VirtualBox 使用者指南&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;。&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;是否要從 Internet 下載這個磁碟映像檔?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;找不到 &lt;b&gt;HevelVIRT 使用者指南&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;。&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;是否要從 Internet 下載這個磁碟映像檔?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox User Guide&lt;/b&gt; from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;您確定要從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載 &lt;b&gt;VirtualBox 使用者指南&lt;/b&gt; (大小 %2 bytes) 嗎?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;您確定要從 &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; 下載 &lt;b&gt;HevelVIRT 使用者指南&lt;/b&gt; (大小 %2 bytes) 嗎?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Guide has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
@@ -9442,11 +9442,11 @@
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the &apos;vboxusers&apos; group.  Please see the user guide for a more detailed explanation</source>
-        <translation>目前不允許 VirtualBox 存取 USB 裝置。 您可以透過將使用者加入到「vboxusers」群組來變更這個設定。 有關更詳細的說明，請參閱使用者指南</translation>
+        <translation>目前不允許 HevelVIRT 存取 USB 裝置。 您可以透過將使用者加入到「vboxusers」群組來變更這個設定。 有關更詳細的說明，請參閱使用者指南</translation>
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by allowing your user to access the &apos;usbfs&apos; folder and files.  Please see the user guide for a more detailed explanation</source>
-        <translation>目前不允許 VirtualBox 存取 USB 裝置。 您可以透過允許使用者存取「usbfs」資料夾和檔案來變更這個設定。 有關更詳細的說明，請參閱使用者指南</translation>
+        <translation>目前不允許 HevelVIRT 存取 USB 裝置。 您可以透過允許使用者存取「usbfs」資料夾和檔案來變更這個設定。 有關更詳細的說明，請參閱使用者指南</translation>
     </message>
     <message>
         <source>User guide downloaded ...</source>
@@ -9997,7 +9997,7 @@
     </message>
     <message>
         <source>Virtual network adapter type. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation>虛擬網路適配器類型。 根據這個值，VirtualBox 會為虛擬機器提供不同的網路硬體。</translation>
+        <translation>虛擬網路適配器類型。 根據這個值，HevelVIRT 會為虛擬機器提供不同的網路硬體。</translation>
     </message>
     <message>
         <source>&amp;Promiscuous Mode</source>
@@ -11057,15 +11057,15 @@
     </message>
     <message>
         <source>VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>VirtualBox 將嘗試自動偵測主機 Proxy 設定，以執行從網路下載 Guest Additions 或檢查更新等任務</translation>
+        <translation>HevelVIRT 將嘗試自動偵測主機 Proxy 設定，以執行從網路下載 Guest Additions 或檢查更新等任務</translation>
     </message>
     <message>
         <source>VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>VirtualBox 將使用直接 Internet 連線，以執行從網路下載 Guest Additions 或檢查更新等任務</translation>
+        <translation>HevelVIRT 將使用直接 Internet 連線，以執行從網路下載 Guest Additions 或檢查更新等任務</translation>
     </message>
     <message>
         <source>VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>VirtualBox 將使用提供的 Proxy 設定，以執行從網路下載 Guest Additions 或檢查更新等任務</translation>
+        <translation>HevelVIRT 將使用提供的 Proxy 設定，以執行從網路下載 Guest Additions 或檢查更新等任務</translation>
     </message>
     <message>
         <source>&amp;URL</source>
@@ -11119,7 +11119,7 @@
     </message>
     <message>
         <source>VirtualBox will record the virtual machine session as a video file</source>
-        <translation>VirtualBox 會將虛擬機器工作階段錄製為視訊檔案</translation>
+        <translation>HevelVIRT 會將虛擬機器工作階段錄製為視訊檔案</translation>
     </message>
     <message>
         <source>Recording &amp;Mode</source>
@@ -11135,7 +11135,7 @@
     </message>
     <message>
         <source>The filename VirtualBox uses to save the recorded content</source>
-        <translation>VirtualBox 用於保存錄製內容的檔案名稱</translation>
+        <translation>HevelVIRT 用於保存錄製內容的檔案名稱</translation>
     </message>
     <message>
         <source>Frame Si&amp;ze</source>
@@ -11490,7 +11490,7 @@
     <name>UIShortcutConfigurationEditor</name>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation>VirtualBox 管理員(&amp;V)</translation>
+        <translation>HevelVIRT 管理員(&amp;V)</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -12443,7 +12443,7 @@
     <name>UIToolsView</name>
     <message>
         <source>Contains a list of VirtualBox tools.</source>
-        <translation>包含 VirtualBox 工具的清單。</translation>
+        <translation>包含 HevelVIRT 工具的清單。</translation>
     </message>
 </context>
 <context>
@@ -12905,23 +12905,23 @@
     </message>
     <message>
         <source>Notify about stable updates to VirtualBox</source>
-        <translation>通知有關 VirtualBox 的穩定更新</translation>
+        <translation>通知有關 HevelVIRT 的穩定更新</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases</source>
-        <translation>通知有關所有新的 VirtualBox 發行</translation>
+        <translation>通知有關所有新的 HevelVIRT 發行</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases and pre-release versions of VirtualBox</source>
-        <translation>通知有關所有新的 VirtualBox 發行和 VirtualBox 的預發行版本</translation>
+        <translation>通知有關所有新的 HevelVIRT 發行和 HevelVIRT 的預發行版本</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases, pre-release versions and testing builds of VirtualBox.</source>
-        <translation>通知有關所有新的 VirtualBox 發行，VirtualBox 的預發行版本和測試組建。</translation>
+        <translation>通知有關所有新的 HevelVIRT 發行，HevelVIRT 的預發行版本和測試組建。</translation>
     </message>
     <message>
         <source>Periodically connect to the VirtualBox website and check whether a new VirtualBox version is available</source>
-        <translation>定時連線到 VirtualBox 網站並檢查新的 VirtualBox 版本是否可用</translation>
+        <translation>定時連線到 HevelVIRT 網站並檢查新的 HevelVIRT 版本是否可用</translation>
     </message>
     <message>
         <source>&amp;Once per</source>
@@ -13137,7 +13137,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Close the virtual machine windows but keep the virtual machine running.&lt;/p&gt;&lt;p&gt;You can use the VirtualBox Manager to return to running the virtual machine in a window.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;關閉虛擬機器視窗，但保持虛擬機器執行。&lt;/p&gt;&lt;p&gt;您可以使用 VirtualBox 管理員返回在視窗中執行虛擬機器。&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;關閉虛擬機器視窗，但保持虛擬機器執行。&lt;/p&gt;&lt;p&gt;您可以使用 HevelVIRT 管理員返回在視窗中執行虛擬機器。&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Save the machine state</source>
@@ -13594,7 +13594,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation>將 VirtualBox 日誌另存為</translation>
+        <translation>將 HevelVIRT 日誌另存為</translation>
     </message>
     <message>
         <source>Go to the next bookmark</source>
@@ -14424,7 +14424,7 @@
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation>這些是包含在應用裝置的虛擬機器和匯入 VirtualBox 機器的建議設定。 您可以透過按兩下項目來變更顯示的許多內容，並使用以下的核取方塊停用其它內容。</translation>
+        <translation>這些是包含在應用裝置的虛擬機器和匯入 HevelVIRT 機器的建議設定。 您可以透過按兩下項目來變更顯示的許多內容，並使用以下的核取方塊停用其它內容。</translation>
     </message>
     <message>
         <source>Import Virtual Appliance</source>
@@ -14560,7 +14560,7 @@
     </message>
     <message>
         <source>Please choose a file to import the virtual appliance from.  VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF).  To continue, select the file to import below.</source>
-        <translation>請選擇要從中匯入虛擬應用裝置的檔案。 VirtualBox 目前支援匯入以開放虛擬化格式 (OVF) 儲存的應用裝置。 若要繼續，請在以下選取要匯入的檔案。</translation>
+        <translation>請選擇要從中匯入虛擬應用裝置的檔案。 HevelVIRT 目前支援匯入以開放虛擬化格式 (OVF) 儲存的應用裝置。 若要繼續，請在以下選取要匯入的檔案。</translation>
     </message>
     <message>
         <source>Selects cloud profile.</source>
@@ -14821,7 +14821,7 @@
     </message>
     <message>
         <source>The ISO file to install the VirtualBox Guest Additions</source>
-        <translation>安裝 VirtualBox Guest Additions 的 ISO 檔案</translation>
+        <translation>安裝 HevelVIRT Guest Additions 的 ISO 檔案</translation>
     </message>
     <message>
         <source>Guest &amp;Additions ISO Image:</source>
@@ -14833,7 +14833,7 @@
     </message>
     <message>
         <source>Install the VirtualBox Guest Additions on the guest OS</source>
-        <translation>在客體 OS 安裝 VirtualBox Guest Additions</translation>
+        <translation>在客體 OS 安裝 HevelVIRT Guest Additions</translation>
     </message>
     <message>
         <source>OS Installation Options</source>
@@ -14865,7 +14865,7 @@
     </message>
     <message>
         <source>VirtualBox can&apos;t install an OS from the selected ISO. OS cannot be determined, the guest OS will need to be installed manually.</source>
-        <translation>VirtualBox 無法從選取的 ISO 安裝作業系統。 無法確定作業系統，需手動安裝客體機作業系統。</translation>
+        <translation>HevelVIRT 無法從選取的 ISO 安裝作業系統。 無法確定作業系統，需手動安裝客體機作業系統。</translation>
     </message>
     <message>
         <source>This OS can&apos;t be installed using Unattended Installation. The installation needs to be done manually.</source>
@@ -14873,7 +14873,7 @@
     </message>
     <message>
         <source>VirtualBox will install the OS using an unattended installation when the VM is created. Supply the required information in the following steps.</source>
-        <translation>VirtualBox 將在建立虛擬機器時使用無人值守安裝方式安裝作業系統。請在以下步驟中提供所需資訊。</translation>
+        <translation>HevelVIRT 將在建立虛擬機器時使用無人值守安裝方式安裝作業系統。請在以下步驟中提供所需資訊。</translation>
     </message>
     <message>
         <source>Virtual machine name cannot be empty</source>
@@ -15016,11 +15016,11 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox - 關於</translation>
+        <translation>HevelVIRT - 關於</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>VirtualBox 圖形使用者介面</translation>
+        <translation>HevelVIRT 圖形使用者介面</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -15031,7 +15031,7 @@
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>VirtualBox 授權</translation>
+        <translation>HevelVIRT 授權</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>

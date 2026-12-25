@@ -4934,7 +4934,7 @@ HRESULT Console::i_initSecretKeyIfOnAllAttachments(void)
         hrc = pStorageCtrl->COMGETTER(Bus)(&enmBus);
         AssertComRC(hrc);
 
-        unsigned uLUN;
+        unsigned uLUN = 0;
         hrc = Console::i_storageBusPortDeviceToLun(enmBus, lPort, lDev, uLUN);
         AssertComRC(hrc);
 
@@ -5053,7 +5053,7 @@ HRESULT Console::i_clearDiskEncryptionKeysOnAllAttachmentsWithKeyId(const Utf8St
             hrc = pStorageCtrl->COMGETTER(Bus)(&enmBus);
             AssertComRC(hrc);
 
-            unsigned uLUN;
+            unsigned uLUN = 0;
             hrc = Console::i_storageBusPortDeviceToLun(enmBus, lPort, lDev, uLUN);
             AssertComRC(hrc);
 
@@ -5176,7 +5176,7 @@ HRESULT Console::i_configureEncryptionForDisk(const com::Utf8Str &strId, unsigne
             hrc = pStorageCtrl->COMGETTER(Bus)(&enmBus);
             AssertComRC(hrc);
 
-            unsigned uLUN;
+            unsigned uLUN = 0;
             hrc = Console::i_storageBusPortDeviceToLun(enmBus, lPort, lDev, uLUN);
             AssertComRCReturnRC(hrc);
 

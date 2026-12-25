@@ -370,7 +370,7 @@ void NativeWindowSubsystem::toggleHostScrenSaver(bool fInhibit, QVector<DBusScre
         QDBusReply<uint> reply;
         if (fInhibit)
         {
-            reply = screenSaverInterface.call("Inhibit", "Oracle VirtualBox", "ScreenSaverInhibit");
+            reply = screenSaverInterface.call("Inhibit", "HevelVIRT", "ScreenSaverInhibit");
             if (reply.isValid())
                 inOutInhibitMethods[i]->m_iCookie = reply.value();
         }

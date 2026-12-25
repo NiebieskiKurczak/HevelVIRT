@@ -26,6 +26,7 @@
  */
 
 /* Qt includes: */
+#include <QFile>
 #include <QGuiApplication>
 #include <QLabel>
 #include <QPainter>
@@ -103,11 +104,11 @@ void VBoxAboutDlg::paintEvent(QPaintEvent *)
 
 void VBoxAboutDlg::sltRetranslateUI()
 {
-    setWindowTitle(tr("VirtualBox - About"));
+    setWindowTitle(tr("HevelVIRT - About"));
 
     if (m_pLabel)
     {
-        const QString strAboutText = tr("VirtualBox Graphical User Interface");
+        const QString strAboutText = tr("HevelVIRT Graphical User Interface");
 #ifdef VBOX_BLEEDING_EDGE
         const QString strVersionText = "EXPERIMENTAL build %1 - " + QString(VBOX_BLEEDING_EDGE);
 #else
@@ -115,7 +116,7 @@ void VBoxAboutDlg::sltRetranslateUI()
 #endif
 #ifdef VBOX_OSE
         m_strAboutText = strAboutText + " " + strVersionText.arg(m_strVersion) + "\n"
-                       + QString("%1 2004-" VBOX_C_YEAR " " VBOX_VENDOR).arg(QChar(0xa9));
+                       + tr("Forked from VirtualBox");
 #else
         m_strAboutText = strAboutText + "\n" + strVersionText.arg(m_strVersion);
 #endif
@@ -124,8 +125,9 @@ void VBoxAboutDlg::sltRetranslateUI()
             m_strAboutText = m_strAboutText + QString(" (Qt%1)").arg(qVersion());
         else
             m_strAboutText = m_strAboutText + QString(" (Qt%1 on %2)").arg(qVersion()).arg(strPlatformName);
-        m_strAboutText = m_strAboutText + "\n" + QString("Copyright %1 %2 %3.")
-                                                         .arg(QChar(0xa9)).arg(VBOX_C_YEAR).arg(VBOX_VENDOR);
+        m_strAboutText = m_strAboutText + "\n"
+                       + QString("Copyright %1 %2 %3.\n").arg(QChar(0xa9)).arg(VBOX_C_YEAR).arg(VBOX_VENDOR)
+                       + QString("Based on VirtualBox, Copyright %1 2004-" VBOX_C_YEAR " Oracle and/or its affiliates.").arg(QChar(0xa9));
         m_pLabel->setText(m_strAboutText);
     }
 }
@@ -200,7 +202,7 @@ void VBoxAboutDlg::prepareLabel()
         if (!strColor.isEmpty())
             palette.setColor(QPalette::WindowText, QColor(strColor).name());
         else
-            palette.setColor(QPalette::WindowText, Qt::white);
+            palette.setColor(QPalette::WindowText, QColor("#2F2A26"));
         m_pLabel->setPalette(palette);
         m_pLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
         m_pLabel->setFont(font());

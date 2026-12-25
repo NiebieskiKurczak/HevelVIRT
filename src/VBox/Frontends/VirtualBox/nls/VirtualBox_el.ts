@@ -45,15 +45,15 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>Παρακαλώ εγκαταστήστε ξανά το VirtualBox.</translation>
+        <translation>Παρακαλώ εγκαταστήστε ξανά το HevelVIRT.</translation>
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - Λάθος στην Εκτέλεση</translation>
+        <translation>HevelVIRT - Λάθος στην Εκτέλεση</translation>
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - Λάθος στο %1</translation>
+        <translation>HevelVIRT - Λάθος στο %1</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -65,7 +65,7 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>Ο οδηγός πυρήνα δεν ταιριάζει με αυτή την έκδοση του VirtualBox. Η εγκατάσταση του VirtualBox προφανώς δεν ήταν επιτυχημένη. Παρακαλούμε απεγκαταστήστε πλήρως και επανεγκαταστήστε το VirtualBox.</translation>
+        <translation>Ο οδηγός πυρήνα δεν ταιριάζει με αυτή την έκδοση του HevelVIRT. Η εγκατάσταση του HevelVIRT προφανώς δεν ήταν επιτυχημένη. Παρακαλούμε απεγκαταστήστε πλήρως και επανεγκαταστήστε το HevelVIRT.</translation>
     </message>
     <message>
         <source>Kernel driver not accessible</source>
@@ -81,15 +81,15 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver is either not loaded or not set up correctly. Please try setting it up again by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.&lt;br/&gt;&lt;br/&gt;If your system has EFI Secure Boot enabled you may also need to sign the kernel modules (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) before you can load them. Please see your Linux system&apos;s documentation for more information.</source>
-        <translation>Ο οδηγός του Λίνουξ πυρήνα του VirtualBox ή δεν φορτώθηκε ή δεν έχει ρυθμιστεί σωστά. Παρακαλώ προσπαθείστε ξανά να τον ρυθμίσετε εκτελώντας&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;ως διαχειριστής.&lt;br/&gt;&lt;br/&gt;Αν το σύστημά σας έχει Ασφαλή Εκκίνηση EFI ενεργοποιημένη ίσως επίσης να επιθυμείτε να υπογράψετε τα αρθρώματα πυρήνα (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) πριν να είστε ικανοί να τα φορτώσετε. Παρακαλώ δείτε την την τεκμηρίωση του Λίνουξ συστήματός σας.</translation>
+        <translation>Ο οδηγός του Λίνουξ πυρήνα του HevelVIRT ή δεν φορτώθηκε ή δεν έχει ρυθμιστεί σωστά. Παρακαλώ προσπαθείστε ξανά να τον ρυθμίσετε εκτελώντας&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;ως διαχειριστής.&lt;br/&gt;&lt;br/&gt;Αν το σύστημά σας έχει Ασφαλή Εκκίνηση EFI ενεργοποιημένη ίσως επίσης να επιθυμείτε να υπογράψετε τα αρθρώματα πυρήνα (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) πριν να είστε ικανοί να τα φορτώσετε. Παρακαλώ δείτε την την τεκμηρίωση του Λίνουξ συστήματός σας.</translation>
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;may correct this. Make sure that you are not mixing builds of VirtualBox from different sources.</source>
-        <translation>Τα αρθρώματα πυρήνα του VirtualBox δεν αντιστοιχούν σε αυτήν την έκδοση του VirtualBox. Η εγκατάσταση του VirtualBox ήταν προφανώς ανεπιτυχής. Εκτελώντας&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;ίσως το διορθώσει αυτό. Εξασφαλείστε οτι δεν αναμιγνύετε εκδόσεις του VisrtualBox από διαφορετικές πηγές.</translation>
+        <translation>Τα αρθρώματα πυρήνα του HevelVIRT δεν αντιστοιχούν σε αυτήν την έκδοση του HevelVIRT. Η εγκατάσταση του HevelVIRT ήταν προφανώς ανεπιτυχής. Εκτελώντας&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;ίσως το διορθώσει αυτό. Εξασφαλείστε οτι δεν αναμιγνύετε εκδόσεις του VisrtualBox από διαφορετικές πηγές.</translation>
     </message>
     <message>
         <source>This VirtualBox application was built for a different CPU architecture (&lt;b&gt;%1&lt;/b&gt;) than the host (&lt;b&gt;%2&lt;/b&gt;). Please reinstall.</source>
-        <translation>Αυτή η εφαρμογή του VirtualBox έχει δημιουργηθεί για διαφορετική αρχιτεκτονική επεξεργαστή (&lt;b&gt;%1&lt;/b&gt;) αντί αυτής του οικοδεσπότη (&lt;b&gt;%2&lt;/b&gt;). Παρακαλώ επαναεγκαταστήστε.</translation>
+        <translation>Αυτή η εφαρμογή του HevelVIRT έχει δημιουργηθεί για διαφορετική αρχιτεκτονική επεξεργαστή (&lt;b&gt;%1&lt;/b&gt;) αντί αυτής του οικοδεσπότη (&lt;b&gt;%2&lt;/b&gt;). Παρακαλώ επαναεγκαταστήστε.</translation>
     </message>
     <message>
         <source>Mismatching CPU Architecture</source>
@@ -309,7 +309,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Bug Tracker...</source>
-        <translation>Ιχνηλάτης Σφαλμάτων VirtualBox...</translation>
+        <translation>Ιχνηλάτης Σφαλμάτων HevelVIRT...</translation>
     </message>
     <message>
         <source>&amp;Cloud Profile Manager</source>
@@ -377,7 +377,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Forums...</source>
-        <translation>Συζητήσεις VirtualBox...</translation>
+        <translation>Συζητήσεις HevelVIRT...</translation>
     </message>
     <message>
         <source>S&amp;how</source>
@@ -441,7 +441,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>Ανοίξτε τον πλοηγό και πηγαίνετε στον ιστότοπο του προϊόντος VirtualBox</translation>
+        <translation>Ανοίξτε τον πλοηγό και πηγαίνετε στον ιστότοπο του προϊόντος HevelVIRT</translation>
     </message>
     <message>
         <source>Suspend the execution of the virtual machine</source>
@@ -541,7 +541,7 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation>Έλεγχος για καινούρια έκδοση VirtualBox</translation>
+        <translation>Έλεγχος για καινούρια έκδοση HevelVIRT</translation>
     </message>
     <message>
         <source>Open panel with file manager options</source>
@@ -617,7 +617,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation>Εξαγωγή μίας ή περισότερων εικονικών μηχανών του VirtualBox σαν συσκευή</translation>
+        <translation>Εξαγωγή μίας ή περισότερων εικονικών μηχανών του HevelVIRT σαν συσκευή</translation>
     </message>
     <message>
         <source>Take a snapshot of the virtual machine</source>
@@ -773,7 +773,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product bug tracker</source>
-        <translation>Ανοίξτε τον πλοηγό και πηγαίνετε στον ιχνηλάτη σφαλμάτων του προϊόντος VirtualBox</translation>
+        <translation>Ανοίξτε τον πλοηγό και πηγαίνετε στον ιχνηλάτη σφαλμάτων του προϊόντος HevelVIRT</translation>
     </message>
     <message>
         <source>Switch between normal and scaled mode</source>
@@ -989,7 +989,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product forums</source>
-        <translation>Ανοίξτε τον πλοηγό και πηγαίνετε στις συζητήσεις του προϊόντος VirtualBox</translation>
+        <translation>Ανοίξτε τον πλοηγό και πηγαίνετε στις συζητήσεις του προϊόντος HevelVIRT</translation>
     </message>
     <message>
         <source>Close application</source>
@@ -1067,7 +1067,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation>Ιστότοπος VirtualBox...</translation>
+        <translation>Ιστότοπος HevelVIRT...</translation>
     </message>
     <message>
         <source>Session</source>
@@ -1199,7 +1199,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation>Εισαγωγή μίας συσκευής στο VirtualBox</translation>
+        <translation>Εισαγωγή μίας συσκευής στο HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Create...</source>
@@ -1223,7 +1223,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>VirtualBox</translation>
+        <translation>HevelVIRT</translation>
     </message>
     <message>
         <source>Select All</source>
@@ -1275,7 +1275,7 @@
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation>Πληροφορίες για το VirtualBox...</translation>
+        <translation>Πληροφορίες για το HevelVIRT...</translation>
     </message>
     <message>
         <source>Snapshot Pane</source>
@@ -1323,7 +1323,7 @@
     </message>
     <message>
         <source>Create alias files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Δημιουργήστε μία συντόμευση του αρχείου ορισμού της Εικονικής Μηχανής VirtualBox στην επιφάνεια εργασίας</translation>
+        <translation>Δημιουργήστε μία συντόμευση του αρχείου ορισμού της Εικονικής Μηχανής HevelVIRT στην επιφάνεια εργασίας</translation>
     </message>
     <message>
         <source>&amp;Insert Guest Additions CD image...</source>
@@ -1335,7 +1335,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Finder</source>
-        <translation>Δείξε το αρχείο ορισμού της εικονικής μηχανής VirtualBox στον Finder</translation>
+        <translation>Δείξε το αρχείο ορισμού της εικονικής μηχανής HevelVIRT στον Finder</translation>
     </message>
     <message>
         <source>Cl&amp;one...</source>
@@ -1391,7 +1391,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Explorer</source>
-        <translation>Δείξε το αρχείο ορισμού της εικονικής μηχανής VirtualBox στον Explorer</translation>
+        <translation>Δείξε το αρχείο ορισμού της εικονικής μηχανής HevelVIRT στον Explorer</translation>
     </message>
     <message>
         <source>&amp;Headless Start</source>
@@ -1455,7 +1455,7 @@
     </message>
     <message>
         <source>Create shortcut files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Δημιουργήστε μία συντόμευση του αρχείου ορισμού της Εικονικής Μηχανής VirtualBox στην επιφάνεια εργασίας σας</translation>
+        <translation>Δημιουργήστε μία συντόμευση του αρχείου ορισμού της Εικονικής Μηχανής HevelVIRT στην επιφάνεια εργασίας σας</translation>
     </message>
     <message>
         <source>Open pane with bookmarking options</source>
@@ -1475,7 +1475,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in the File Manager</source>
-        <translation>Δείξε το αρχείο ορισμού της εικονικής μηχανής VirtualBox στον Διαχειριστή Αρχείων</translation>
+        <translation>Δείξε το αρχείο ορισμού της εικονικής μηχανής HevelVIRT στον Διαχειριστή Αρχείων</translation>
     </message>
     <message>
         <source>Go one level up to parent folder</source>
@@ -1519,7 +1519,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox user manual</source>
-        <translation type="vanished">Ανοίξτε τον πλοηγό και πηγαίνετε στο εγχειρίδιο χρήσης του VirtualBox</translation>
+        <translation type="vanished">Ανοίξτε τον πλοηγό και πηγαίνετε στο εγχειρίδιο χρήσης του HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Preferences...</source>
@@ -2259,7 +2259,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox user guide</source>
-        <translation>Άνοιγμα πλοηγού και μετάβαση στον οδηγό χρήσης του VirtualBox</translation>
+        <translation>Άνοιγμα πλοηγού και μετάβαση στον οδηγό χρήσης του HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Preferences</source>
@@ -2645,7 +2645,7 @@
     <message>
         <source>VirtualBox - Preferences</source>
         <comment>global preferences dialog name</comment>
-        <translation>VirtualBox - Προτιμήσεις</translation>
+        <translation>HevelVIRT - Προτιμήσεις</translation>
     </message>
 </context>
 <context>
@@ -2937,7 +2937,7 @@
     <name>UIAudioControllerEditor</name>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="vanished">Επιλέγετε τον τύπο της εικονικής κάρτας ήχου. Αναλόγως με την τιμή, το VirtualBox θα παρέχει διαφορετική κάρτα ήχου στην εικονική μηχανή.</translation>
+        <translation type="vanished">Επιλέγετε τον τύπο της εικονικής κάρτας ήχου. Αναλόγως με την τιμή, το HevelVIRT θα παρέχει διαφορετική κάρτα ήχου στην εικονική μηχανή.</translation>
     </message>
     <message>
         <source>Audio &amp;Controller:</source>
@@ -2949,7 +2949,7 @@
     </message>
     <message>
         <source>Virtual sound card type. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation>Τύπος εικονικής κάρτας ήχου. Αναλόγως με αυτή την τιμή, το VirtualBox θα παρέχει διαφορετικό υλικό ήχου στην εικονική μηχανή.</translation>
+        <translation>Τύπος εικονικής κάρτας ήχου. Αναλόγως με αυτή την τιμή, το HevelVIRT θα παρέχει διαφορετικό υλικό ήχου στην εικονική μηχανή.</translation>
     </message>
 </context>
 <context>
@@ -4688,7 +4688,7 @@
     </message>
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
-        <translation type="vanished">VDI (Εικόνα Δίσκου VirtualBox)</translation>
+        <translation type="vanished">VDI (Εικόνα Δίσκου HevelVIRT)</translation>
     </message>
     <message>
         <source>Deleting Snapshot</source>
@@ -5947,7 +5947,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation>VDI (Εικόνα Δίσκου VirtualBox)</translation>
+        <translation>VDI (Εικόνα Δίσκου HevelVIRT)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -7285,14 +7285,14 @@
     </message>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>Πακέτο Επέκτασης VirtualBox</translation>
+        <translation>Πακέτο Επέκτασης HevelVIRT</translation>
     </message>
 </context>
 <context>
     <name>UIDownloaderGuestAdditions</name>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation>Προσθήκες Επισκέπτη VirtualBox</translation>
+        <translation>Προσθήκες Επισκέπτη HevelVIRT</translation>
     </message>
     <message>
         <source>Select folder to save Guest Additions image to</source>
@@ -7303,7 +7303,7 @@
     <name>UIDownloaderUserManual</name>
     <message>
         <source>VirtualBox User Manual</source>
-        <translation type="vanished">Εγχειρίδιο Χρήσης VirtualBox</translation>
+        <translation type="vanished">Εγχειρίδιο Χρήσης HevelVIRT</translation>
     </message>
     <message>
         <source>Select folder to save User Manual to</source>
@@ -7311,7 +7311,7 @@
     </message>
     <message>
         <source>VirtualBox User Guide</source>
-        <translation>Οδηγός Χρήσης VirtualBox</translation>
+        <translation>Οδηγός Χρήσης HevelVIRT</translation>
     </message>
     <message>
         <source>Select folder to save User Guide to</source>
@@ -8202,7 +8202,7 @@
     </message>
     <message>
         <source>Oracle VM VirtualBox User Manual</source>
-        <translation type="vanished">Εγχειρίδιο Χρήσης ΕΜ Oracle VirtualBox</translation>
+        <translation type="vanished">Εγχειρίδιο Χρήσης ΕΜ HevelVIRT</translation>
     </message>
     <message>
         <source>Return to Start Page</source>
@@ -8417,11 +8417,11 @@
     <name>UIHomePane</name>
     <message>
         <source>&lt;h3&gt;Get started with VirtualBox&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;Configure VirtualBox Manager to work with your computer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;Create a new virtual machine (VM)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#open#&gt;Open a saved VirtualBox VM&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;Import a VM from open virtualization or cloud formats&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Refer to the &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;VirtualBox documentation&lt;/a&gt; or press %1 for help.&lt;/p&gt;&lt;p&gt;Visit &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; to download test builds, access the source code, and more.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Ξεκινήστε με το VirtualBox&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;Ρύθμιση Διαχειριστή VirtualBox για εργασία τον υπολογιστή σας&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;Δημιουργήστε μία νέα εικονική μηχανή (ΕΜ)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#open#&gt;Ανοίξτε μία αποθηκευμένη ΕΜ του VirtualBox&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;Εισάγετε μία ΕΜ σε open virtualization ή cloud διαμορφώσεις&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Πλοηγηθείτε στο &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;Τεκμηρίωση VirtualBox&lt;/a&gt; ή επιλέξτε %1 για βοήθεια.&lt;/p&gt;&lt;p&gt;Επισκεφθείτε &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; για λήψη δοκιμαστικών εκδόσεων, πρόσβαση στον πηγαίο κώδικα, και άλλα.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Ξεκινήστε με το HevelVIRT&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;Ρύθμιση Διαχειριστή HevelVIRT για εργασία τον υπολογιστή σας&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;Δημιουργήστε μία νέα εικονική μηχανή (ΕΜ)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#open#&gt;Ανοίξτε μία αποθηκευμένη ΕΜ του HevelVIRT&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;Εισάγετε μία ΕΜ σε open virtualization ή cloud διαμορφώσεις&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Πλοηγηθείτε στο &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;Τεκμηρίωση HevelVIRT&lt;/a&gt; ή επιλέξτε %1 για βοήθεια.&lt;/p&gt;&lt;p&gt;Επισκεφθείτε &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; για λήψη δοκιμαστικών εκδόσεων, πρόσβαση στον πηγαίο κώδικα, και άλλα.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;h3&gt;Please choose Experience Mode!&lt;/h3&gt;By default, the VirtualBox GUI is hiding some options, tools and wizards. &lt;p&gt;The &lt;b&gt;Basic Mode&lt;/b&gt; is intended for those users who are not interested in advanced functionality and prefer a simpler, cleaner interface.&lt;/p&gt;&lt;p&gt;The &lt;b&gt;Expert Mode&lt;/b&gt; is intended for experienced users who wish to utilize all VirtualBox functionality.&lt;/p&gt;&lt;p&gt;You can choose whether you are a beginner or experienced user by selecting required option at the right. This choice can always be changed in Global Preferences or Machine Settings windows.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Παρακαλώ επιλέξτε Λειτουργία για Προχωρημένους!&lt;/h3&gt;Εξ&apos;ορισμού, το Περιβάλλον Χρήστη του VirtualBox κρύβει κάποιες ιδιότητες, εργαλεία και οδηγούς. &lt;p&gt;Η &lt;b&gt;Βασική Λειτουργία&lt;/b&gt; στοχεύει αυτούς τους χρήστες που δεν ενδιαφέρονται για μία προχωρημένη λειτουργικότητα και προτιμούν ένα ευκολότερο, πιο καθαρό διαδραστικό περιβάλλον .&lt;/p&gt;&lt;p&gt;Η &lt;b&gt;Λειτουργία για Προχωρημένους&lt;/b&gt; στοχεύει έμπειρους χρήστες που επιθυμούν να προσαρμόσουν στο μέγιστο όλη τη λειτουργικότητα του VirtualBox.&lt;/p&gt;&lt;p&gt;Μπορείτε να επιλέξετε αν είστε αρχάριος ή έμπειρος χρήστης επιλέγοντας την απαιτούμενη ρύθμιση στα δεξιά. Αυτή η ρύθμιση μπορεί πάντα να αλλάξει στις Γενικές Ρυθμίσεις ή στα παράθυρα Ρυθμίσεων Μηχανής.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Παρακαλώ επιλέξτε Λειτουργία για Προχωρημένους!&lt;/h3&gt;Εξ&apos;ορισμού, το Περιβάλλον Χρήστη του HevelVIRT κρύβει κάποιες ιδιότητες, εργαλεία και οδηγούς. &lt;p&gt;Η &lt;b&gt;Βασική Λειτουργία&lt;/b&gt; στοχεύει αυτούς τους χρήστες που δεν ενδιαφέρονται για μία προχωρημένη λειτουργικότητα και προτιμούν ένα ευκολότερο, πιο καθαρό διαδραστικό περιβάλλον .&lt;/p&gt;&lt;p&gt;Η &lt;b&gt;Λειτουργία για Προχωρημένους&lt;/b&gt; στοχεύει έμπειρους χρήστες που επιθυμούν να προσαρμόσουν στο μέγιστο όλη τη λειτουργικότητα του HevelVIRT.&lt;/p&gt;&lt;p&gt;Μπορείτε να επιλέξετε αν είστε αρχάριος ή έμπειρος χρήστης επιλέγοντας την απαιτούμενη ρύθμιση στα δεξιά. Αυτή η ρύθμιση μπορεί πάντα να αλλάξει στις Γενικές Ρυθμίσεις ή στα παράθυρα Ρυθμίσεων Μηχανής.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Basic Mode</source>
@@ -9300,7 +9300,7 @@
     </message>
     <message>
         <source>Remote Display is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site as otherwise your VM will be started with Remote Display disabled.</source>
-        <translation>Η απομακρυσμένη οθόνη είναι ενεργοποιημένη για την εικονική μηχανή. Ωστόσο, αυτό απαιτεί να έχει εγκατασταθεί το &lt;i&gt;%1&lt;/i&gt;. Παρακαλούμε εγκαταστήστε το Πακέτο Επέκτασης από τον ιστότοπο του VirtualBox γιατί διαφορετικά η ΕΜ θα ξεκινήσει με την απομακρυσμένη οθόνη απενεργοποιημένη.</translation>
+        <translation>Η απομακρυσμένη οθόνη είναι ενεργοποιημένη για την εικονική μηχανή. Ωστόσο, αυτό απαιτεί να έχει εγκατασταθεί το &lt;i&gt;%1&lt;/i&gt;. Παρακαλούμε εγκαταστήστε το Πακέτο Επέκτασης από τον ιστότοπο του HevelVIRT γιατί διαφορετικά η ΕΜ θα ξεκινήσει με την απομακρυσμένη οθόνη απενεργοποιημένη.</translation>
     </message>
     <message>
         <source>The virtual machine is configured to use 3D acceleration. This will work only if you pick a different graphics controller (%1). Either disable 3D acceleration or switch to required graphics controller type. The latter will be done automatically if you confirm your changes.</source>
@@ -9331,7 +9331,7 @@
     </message>
     <message>
         <source>You are trying to enable disk encryption for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site.</source>
-        <translation>Προσπαθείτε να ενεργοποιήσετε την κρυπτογραφήση δίσκου για αυτή την εικονική μηχανή. Ωστόσο, αυτό απαιτεί να έχει εγκατασταθεί το &lt;i&gt;%1&lt;/i&gt;. Παρακαλούμε εγκαταστήστε το Πακέτο Επέκτασης από τον ιστότοπο του VirtualBox.</translation>
+        <translation>Προσπαθείτε να ενεργοποιήσετε την κρυπτογραφήση δίσκου για αυτή την εικονική μηχανή. Ωστόσο, αυτό απαιτεί να έχει εγκατασταθεί το &lt;i&gt;%1&lt;/i&gt;. Παρακαλούμε εγκαταστήστε το Πακέτο Επέκτασης από τον ιστότοπο του HevelVIRT.</translation>
     </message>
     <message>
         <source>D&amp;escription</source>
@@ -10318,7 +10318,7 @@
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the &apos;vboxusers&apos; group.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">Το VirtualBox δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB. Μπορείτε να το αλλάξετε προσθέτοντας τον χρήστη στην ομάδα &apos;vboxusers&apos;. Δείτε το εγχειρίδιο για λεπτομερέστερη εξήγηση</translation>
+        <translation type="vanished">Το HevelVIRT δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB. Μπορείτε να το αλλάξετε προσθέτοντας τον χρήστη στην ομάδα &apos;vboxusers&apos;. Δείτε το εγχειρίδιο για λεπτομερέστερη εξήγηση</translation>
     </message>
     <message>
         <source>Keep</source>
@@ -10355,7 +10355,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Το εγχειρίδιο χρήσης του VirtualBox κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Το εγχειρίδιο χρήσης του HevelVIRT κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>The following files already exist:&lt;br /&gt;&lt;br /&gt;%1&lt;br /&gt;&lt;br /&gt;Are you sure you want to replace them? Replacing them will overwrite their contents.</source>
@@ -10383,7 +10383,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Δεν μπόρεσε να φορτωθεί το αρχείο γλώσσας &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;Η γλώσσα θα επανέρθει προσωρινά στα Αγγλικά (εγγενής). Παρακαλώ πηγαίντε στις &lt;b&gt;Ρυθμίσεις&lt;/b&gt; που μπορείτε να επιλέξετε από τη γραμμή επιλογών του Διαχειριστή VirtualBox, και να επιλέξετε μία από τις υπάρχουσες γλώσσες στη σελίδα &lt;b&gt;Γλώσσα&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Δεν μπόρεσε να φορτωθεί το αρχείο γλώσσας &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;Η γλώσσα θα επανέρθει προσωρινά στα Αγγλικά (εγγενής). Παρακαλώ πηγαίντε στις &lt;b&gt;Ρυθμίσεις&lt;/b&gt; που μπορείτε να επιλέξετε από τη γραμμή επιλογών του Διαχειριστή HevelVIRT, και να επιλέξετε μία από τις υπάρχουσες γλώσσες στη σελίδα &lt;b&gt;Γλώσσα&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>The current port forwarding rules are not valid. Rule names should be unique.</source>
@@ -10415,11 +10415,11 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;but the SHA-256 checksum verification failed.&lt;/p&gt;&lt;p&gt;Please do the download, installation and verification manually.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του VirtualBox&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε επιτυχώς ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;αλλά ο έλεγχος για την επιβεβαίωση του SHA-256 απέτυχε.&lt;/p&gt;&lt;p&gt;Παρακαλούμε κατεβάστε, εγκαταστήστε και επιβεβαιώστε μη αυτόματα.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του HevelVIRT&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε επιτυχώς ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;αλλά ο έλεγχος για την επιβεβαίωση του SHA-256 απέτυχε.&lt;/p&gt;&lt;p&gt;Παρακαλούμε κατεβάστε, εγκαταστήστε και επιβεβαιώστε μη αυτόματα.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>You are running an EXPERIMENTAL build of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Τρέχετε μία ΠΕΙΡΑΜΑΤΙΚΗ έκδοση του VirtualBox. Αυτή η έκδοση δεν είναι κατάλληλη για χρήση σε συστήματα παραγωγής.</translation>
+        <translation>Τρέχετε μία ΠΕΙΡΑΜΑΤΙΚΗ έκδοση του HevelVIRT. Αυτή η έκδοση δεν είναι κατάλληλη για χρήση σε συστήματα παραγωγής.</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%2&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%3&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to install this extension pack?&lt;/p&gt;</source>
@@ -10456,7 +10456,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Cannot start the VirtualBox Manager due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Αδύνατη η εκκίνηση του Διαχειριστή VirtualBox εξαιτίας τοπικών περιορισμών.&lt;/p&gt;&lt;p&gt;Η εφαρμογή θα τερματιστεί τώρα.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Αδύνατη η εκκίνηση του Διαχειριστή HevelVIRT εξαιτίας τοπικών περιορισμών.&lt;/p&gt;&lt;p&gt;Η εφαρμογή θα τερματιστεί τώρα.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to discard the saved state of the following virtual machines?&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;&lt;p&gt;This operation is equivalent to resetting or powering off the machine without doing a proper shutdown of the guest OS.&lt;/p&gt;</source>
@@ -10476,7 +10476,7 @@
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution has been stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt; and the image file &lt;tt&gt;VBox.png&lt;/tt&gt;, which you can find in the &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; directory, as well as a description of what you were doing when this error happened. Note that you can also access the above files by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; if you want to power off the machine or press &lt;b&gt;Ignore&lt;/b&gt; if you want to leave it as is for debugging. Please note that debugging requires special knowledge and tools, so it is recommended to press &lt;b&gt;OK&lt;/b&gt; now.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ένα κρίσιμο λάθος προέκυψε κατά τη διάρκεια λειτουργίας της εικονικής μηχανής και η εκτέλεση της μηχανής έχει σταματήσει.&lt;/p&gt;&lt;p&gt;Για βοήθεια, παρακαλώ δείτε στην Κοινότητα σχετικά &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ή στο συμβόλαιο υποστήριξης. Παρακαλώ παρέχετε τα περιοχόμενα του αρχείου καταγραφής &lt;tt&gt;VBox.log&lt;/tt&gt; και την εικόνα &lt;tt&gt;VBox.png&lt;/tt&gt;, που μπορείτε να βρείτε στο φάκελο &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;, καθώς και μία περιγραφή για το τι κάνατε όταν συνέβη το λάθος. Σημειώστε οτι μπορείτε να έχετε πρόσβαση στα παραπάνω αρχεία επιλέγοντας &lt;b&gt;Εμφάνιση καταγραφής&lt;/b&gt; από την επιλογή &lt;b&gt;Μηχανή&lt;/b&gt; του κυρίως παραθύρου του VirtualBox.&lt;/p&gt;&lt;p&gt;Πατήστε &lt;b&gt;Εντάξει&lt;/b&gt; αν θέλετε να σβήσετε τη μηχανή ή πατήστε &lt;b&gt;Αγνοήστε&lt;/b&gt; αν θέλετε να την αφήσετε ως έχει για αποσφαλμάτωση. Σημειώστε οτι η αποσφαλμάτωση χρειάζεται ειδικές γνώσεις και εργαλεία, γι αυτό και συνιστάται να πατήσετε &lt;b&gt;Εντάξει&lt;/b&gt; τώρα.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ένα κρίσιμο λάθος προέκυψε κατά τη διάρκεια λειτουργίας της εικονικής μηχανής και η εκτέλεση της μηχανής έχει σταματήσει.&lt;/p&gt;&lt;p&gt;Για βοήθεια, παρακαλώ δείτε στην Κοινότητα σχετικά &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ή στο συμβόλαιο υποστήριξης. Παρακαλώ παρέχετε τα περιοχόμενα του αρχείου καταγραφής &lt;tt&gt;VBox.log&lt;/tt&gt; και την εικόνα &lt;tt&gt;VBox.png&lt;/tt&gt;, που μπορείτε να βρείτε στο φάκελο &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;, καθώς και μία περιγραφή για το τι κάνατε όταν συνέβη το λάθος. Σημειώστε οτι μπορείτε να έχετε πρόσβαση στα παραπάνω αρχεία επιλέγοντας &lt;b&gt;Εμφάνιση καταγραφής&lt;/b&gt; από την επιλογή &lt;b&gt;Μηχανή&lt;/b&gt; του κυρίως παραθύρου του HevelVIRT.&lt;/p&gt;&lt;p&gt;Πατήστε &lt;b&gt;Εντάξει&lt;/b&gt; αν θέλετε να σβήσετε τη μηχανή ή πατήστε &lt;b&gt;Αγνοήστε&lt;/b&gt; αν θέλετε να την αφήσετε ως έχει για αποσφαλμάτωση. Σημειώστε οτι η αποσφαλμάτωση χρειάζεται ειδικές γνώσεις και εργαλεία, γι αυτό και συνιστάται να πατήσετε &lt;b&gt;Εντάξει&lt;/b&gt; τώρα.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to detach the optical drive (&lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;) from the slot &lt;i&gt;%2&lt;/i&gt; of the machine &lt;b&gt;%3&lt;/b&gt;.</source>
@@ -10524,7 +10524,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to register this disk image file and insert it into the virtual optical drive?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του VirtualBox&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε επιτυχώς ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Θέλετε να καταχωρήσετε αυτό το αρχείο εικόνας δίσκου και να το εισάγετε στον εικονικό οπτικό οδηγό;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του HevelVIRT&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε επιτυχώς ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Θέλετε να καταχωρήσετε αυτό το αρχείο εικόνας δίσκου και να το εισάγετε στον εικονικό οπτικό οδηγό;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to connect the network adapter cable of the virtual machine &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -10532,7 +10532,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Δεν βρέθηκε αρχείο γλώσσας για τη γλώσσα &lt;b&gt;%1&lt;/b&gt; στο φάκελο &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Η γλώσσα θα επανέρθει προσωρινά στην προεπιλεγμένη γλώσσα του συστήματος. Παρακαλώ πηγαίντε στις &lt;b&gt;Ρυθμίσεις&lt;/b&gt; που μπορείτε να επιλέξετε από τη γραμμή επιλογών του Διαχειριστή VirtualBox, και να επιλέξετε μία από τις υπάρχουσες γλώσσες στη σελίδα &lt;b&gt;Γλώσσα&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Δεν βρέθηκε αρχείο γλώσσας για τη γλώσσα &lt;b&gt;%1&lt;/b&gt; στο φάκελο &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Η γλώσσα θα επανέρθει προσωρινά στην προεπιλεγμένη γλώσσα του συστήματος. Παρακαλώ πηγαίντε στις &lt;b&gt;Ρυθμίσεις&lt;/b&gt; που μπορείτε να επιλέξετε από τη γραμμή επιλογών του Διαχειριστή HevelVIRT, και να επιλέξετε μία από τις υπάρχουσες γλώσσες στη σελίδα &lt;b&gt;Γλώσσα&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You are trying to move group &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; to group &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;&lt;/nobr&gt; which already have another item with the same name.&lt;/p&gt;&lt;p&gt;Would you like to automatically rename it?&lt;/p&gt;</source>
@@ -10564,7 +10564,7 @@
     </message>
     <message>
         <source>VirtualBox - Warning</source>
-        <translation type="vanished">VirtualBox - Προειδοποίηση</translation>
+        <translation type="vanished">HevelVIRT - Προειδοποίηση</translation>
     </message>
     <message>
         <source>Failed to detach the webcam &lt;b&gt;%1&lt;/b&gt; from the virtual machine &lt;b&gt;%2&lt;/b&gt;.</source>
@@ -10592,7 +10592,7 @@
     </message>
     <message>
         <source>VirtualBox - Question</source>
-        <translation type="vanished">VirtualBox - Ερώτηση</translation>
+        <translation type="vanished">HevelVIRT - Ερώτηση</translation>
     </message>
     <message>
         <source>Failed to attach the USB device &lt;b&gt;%1&lt;/b&gt; to the virtual machine &lt;b&gt;%2&lt;/b&gt;.</source>
@@ -10640,11 +10640,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Είστε σίγουροι οτι θέλετε να κατεβάσετε το &lt;b&gt;Εγχειρίδιο χρήσης του VirtualBox&lt;/b&gt; από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (μεγέθους %2 bytes);&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Είστε σίγουροι οτι θέλετε να κατεβάσετε το &lt;b&gt;Εγχειρίδιο χρήσης του HevelVIRT&lt;/b&gt; από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (μεγέθους %2 bytes);&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution should be stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt;, which you can find in the virtual machine log directory, as well as a description of what you were doing when this error happened. Note that you can also access the above file by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to power off the machine.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ένα σημαντικό λάθος προέκυψε κατά τη διάρκεια λειτουργίας της εικονικής μηχανής και η εκτέλεση της μηχανής θα πρέπει να έχει σταματήσει.&lt;/p&gt;&lt;p&gt;Για βοήθεια, παρακαλώ δείτε στην Κοινότητα σχετικά &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ή στο συμβόλαιο υποστήριξης. Παρακαλώ παρέχετε τα περιοχόμενα του αρχείου καταγραφής &lt;tt&gt;VBox.log&lt;/tt&gt;, που μπορείτε να βρείτε στο φάκελο καταγραφής της εικονικής μηχανής, καθώς και μία περιγραφή για το τι κάνατε όταν συνέβη το λάθος. Σημειώστε οτι μπορείτε να έχετε πρόσβαση στο παραπάνω αρχείο επιλέγοντας &lt;b&gt;Εμφάνιση καταγραφής&lt;/b&gt; από την επιλογή &lt;b&gt;Μηχανή&lt;/b&gt; του κυρίως παραθύρου του VirtualBox.&lt;/p&gt;&lt;p&gt;Πατήστε &lt;b&gt;Εντάξει&lt;/b&gt; για να σβήσετε τη μηχανή.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ένα σημαντικό λάθος προέκυψε κατά τη διάρκεια λειτουργίας της εικονικής μηχανής και η εκτέλεση της μηχανής θα πρέπει να έχει σταματήσει.&lt;/p&gt;&lt;p&gt;Για βοήθεια, παρακαλώ δείτε στην Κοινότητα σχετικά &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ή στο συμβόλαιο υποστήριξης. Παρακαλώ παρέχετε τα περιοχόμενα του αρχείου καταγραφής &lt;tt&gt;VBox.log&lt;/tt&gt;, που μπορείτε να βρείτε στο φάκελο καταγραφής της εικονικής μηχανής, καθώς και μία περιγραφή για το τι κάνατε όταν συνέβη το λάθος. Σημειώστε οτι μπορείτε να έχετε πρόσβαση στο παραπάνω αρχείο επιλέγοντας &lt;b&gt;Εμφάνιση καταγραφής&lt;/b&gt; από την επιλογή &lt;b&gt;Μηχανή&lt;/b&gt; του κυρίως παραθύρου του HevelVIRT.&lt;/p&gt;&lt;p&gt;Πατήστε &lt;b&gt;Εντάξει&lt;/b&gt; για να σβήσετε τη μηχανή.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Switch</source>
@@ -10652,7 +10652,7 @@
     </message>
     <message>
         <source>VirtualBox - Information</source>
-        <translation type="vanished">VirtualBox - Πληροφορίες</translation>
+        <translation type="vanished">HevelVIRT - Πληροφορίες</translation>
     </message>
     <message>
         <source>&lt;p&gt;The host key is currently defined as &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;</source>
@@ -10660,7 +10660,7 @@
     </message>
     <message>
         <source>Failed to set the global VirtualBox extra data for key &lt;i&gt;%1&lt;/i&gt; to value &lt;i&gt;{%2}&lt;/i&gt;.</source>
-        <translation>Αποτυχία ορισμού των επιπλέον καθολικών δεδομένων του VirtualBox για το κλειδί &lt;i&gt;%1&lt;/i&gt; στην τιμή &lt;i&gt;{%2}&lt;/i&gt;.</translation>
+        <translation>Αποτυχία ορισμού των επιπλέον καθολικών δεδομένων του HevelVIRT για το κλειδί &lt;i&gt;%1&lt;/i&gt; στην τιμή &lt;i&gt;{%2}&lt;/i&gt;.</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to delete the optical drive?&lt;/p&gt;&lt;p&gt;You will not be able to insert any optical disks or ISO images or install the Guest Additions without it!&lt;/p&gt;</source>
@@ -10685,7 +10685,7 @@
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
-        <translation type="vanished">VirtualBox - Κριτικό λάθος</translation>
+        <translation type="vanished">HevelVIRT - Κριτικό λάθος</translation>
     </message>
     <message>
         <source>Failed to detach the hard disk (&lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;) from the slot &lt;i&gt;%2&lt;/i&gt; of the machine &lt;b&gt;%3&lt;/b&gt;.</source>
@@ -10722,7 +10722,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Do you want to import cloud profiles from external files?&lt;/p&gt;&lt;p&gt;VirtualBox cloud profiles will be overwritten and their data will be lost.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Θέλετε να εισαγάγετε προφίλ σύννεφου από εξωτερικά αρχεία;&lt;/p&gt;&lt;p&gt;Τα προφίλ σύννεφου VirtualBox θα αντικατασταθούν και τα δεδομένα θα χαθούν.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Θέλετε να εισαγάγετε προφίλ σύννεφου από εξωτερικά αρχεία;&lt;/p&gt;&lt;p&gt;Τα προφίλ σύννεφου HevelVIRT θα αντικατασταθούν και τα δεδομένα θα χαθούν.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to import cloud profiles.</source>
@@ -10738,7 +10738,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions do not appear to be available on this virtual machine, and shared folders cannot be used without them. To use shared folders inside the virtual machine, please install the Guest Additions if they are not installed, or re-install them if they are not working correctly, by selecting &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu. If they are installed but the machine is not yet fully started then shared folders will be available once it is.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Οι Προσθήκες Επισκέπτη του VirtualBox δεν φαίνεται να είναι διαθέσιμες σε αυτή την εικονική μηχανή, και οι κοινόχρηστοι φάκελοι δεν μπορούν να χρησιμοποιηθούν χωρίς αυτές. Για να χρησιμοποιήσετε κοινόχρηστους φακέλους στην εικονική μηχανή παρακαλώ εγκαταστείστε τις Προσθήκες Επισκέπτη αν δεν είναι εγκατεστημένες, ή επανεγκαταστείστε τες αν δεν λειτουργούν σωστά, επιλέγοντας &lt;b&gt;Εισάγετε τον δίσκο με τις Προσθήκες Επισκέπτη&lt;/b&gt; από το κατάλογο επιλογών &lt;b&gt;Συσκευές&lt;/b&gt;. Αν είναι εγκατεστημένες αλλά η μηχανή δεν έχει ξεκινήσει πλήρως τότε οι κοινόχρηστοι φάκελοι θα είναι διαθέσιμοι όταν γίνει αυτό.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Οι Προσθήκες Επισκέπτη του HevelVIRT δεν φαίνεται να είναι διαθέσιμες σε αυτή την εικονική μηχανή, και οι κοινόχρηστοι φάκελοι δεν μπορούν να χρησιμοποιηθούν χωρίς αυτές. Για να χρησιμοποιήσετε κοινόχρηστους φακέλους στην εικονική μηχανή παρακαλώ εγκαταστείστε τις Προσθήκες Επισκέπτη αν δεν είναι εγκατεστημένες, ή επανεγκαταστείστε τες αν δεν λειτουργούν σωστά, επιλέγοντας &lt;b&gt;Εισάγετε τον δίσκο με τις Προσθήκες Επισκέπτη&lt;/b&gt; από το κατάλογο επιλογών &lt;b&gt;Συσκευές&lt;/b&gt;. Αν είναι εγκατεστημένες αλλά η μηχανή δεν έχει ξεκινήσει πλήρως τότε οι κοινόχρηστοι φάκελοι θα είναι διαθέσιμοι όταν γίνει αυτό.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -10754,7 +10754,7 @@
     </message>
     <message>
         <source>Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.</source>
-        <translation>Τα Πακέτα Επέκτασης συμπληρώνουν τη λειτουργικότητα του VirtualBox και μπορεί να περιέχουν λογισμικό επιπέδου συστήματος, που μπορεί να είναι πιθανόν επικίνδυνο για το σύστημά σας. Παρακαλώ κοιτάξτε ξανά την περιγραφή και προχωρείστε μόνο αν έχετε πάρει το πακέτο από πηγή που εμπιστεύεστε.</translation>
+        <translation>Τα Πακέτα Επέκτασης συμπληρώνουν τη λειτουργικότητα του HevelVIRT και μπορεί να περιέχουν λογισμικό επιπέδου συστήματος, που μπορεί να είναι πιθανόν επικίνδυνο για το σύστημά σας. Παρακαλώ κοιτάξτε ξανά την περιγραφή και προχωρείστε μόνο αν έχετε πάρει το πακέτο από πηγή που εμπιστεύεστε.</translation>
     </message>
     <message>
         <source>Failed to attach the hard disk (&lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;) to the slot &lt;i&gt;%2&lt;/i&gt; of the machine &lt;b&gt;%3&lt;/b&gt;.</source>
@@ -10762,7 +10762,7 @@
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Τρέχετε μία προ-έκδοση του VirtualBox. Αυτή η έκδοση δεν είναι κατάλληλη για χρήση σε συστήματα παραγωγής.</translation>
+        <translation>Τρέχετε μία προ-έκδοση του HevelVIRT. Αυτή η έκδοση δεν είναι κατάλληλη για χρήση σε συστήματα παραγωγής.</translation>
     </message>
     <message>
         <source>Unable to find the host network interface &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -10795,15 +10795,15 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file.&lt;/p&gt;&lt;p&gt;Do you wish to download this disk image file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Αδυναμία εύρεσης του αρχείου εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του VirtualBox&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Θέλετε να κατεβάσετε αυτό το αρχείο εικόνας δίσκου από το δίκτυο;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Αδυναμία εύρεσης του αρχείου εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του HevelVIRT&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Θέλετε να κατεβάσετε αυτό το αρχείο εικόνας δίσκου από το δίκτυο;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>Αποτυχία ορισμού γενικών ιδιοτήτων του VirtualBox.</translation>
+        <translation>Αποτυχία ορισμού γενικών ιδιοτήτων του HevelVIRT.</translation>
     </message>
     <message>
         <source>&lt;b&gt;%1&lt;/b&gt; is an option for the VirtualBox VM runner (VirtualBoxVM) application, not the VirtualBox Manager.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; είναι μία επιλογή για το πρόγραμμα που τρέχει τις ΕΜ (VirtualBoxVM), όχι για τον Διαχειριστή VirtualBox.</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; είναι μία επιλογή για το πρόγραμμα που τρέχει τις ΕΜ (VirtualBoxVM), όχι για τον Διαχειριστή HevelVIRT.</translation>
     </message>
     <message>
         <source>Failed to assign cloud profile parameter.</source>
@@ -10815,7 +10815,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM because the VirtualBox global configuration directory &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; is not accessible. Please check the permissions of this directory and of its parent directory.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Αποτυχία αρχικοποίησης COM επειδή ο φάκελος γενικών ρυθμίσεων του VirtualBox &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; δεν είναι προσβάσιμος. Παρακαλώ ελέγξτε την προσβασιμότητα του φακέλου καθώς και του φακέλου στον οποίο ανήκει.&lt;/p&gt;&lt;p&gt;Η εφαρμογή θα τερματιστεί τώρα.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Αποτυχία αρχικοποίησης COM επειδή ο φάκελος γενικών ρυθμίσεων του HevelVIRT &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; δεν είναι προσβάσιμος. Παρακαλώ ελέγξτε την προσβασιμότητα του φακέλου καθώς και του φακέλου στον οποίο ανήκει.&lt;/p&gt;&lt;p&gt;Η εφαρμογή θα τερματιστεί τώρα.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to disable the audio adapter output for the virtual machine &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -10858,7 +10858,7 @@
     </message>
     <message>
         <source>&lt;tr&gt;&lt;td&gt;Usage: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Starts the VirtualBox virtual machine with the given name or unique identifier (UUID).&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Χρήση: VirtualBoxVM --startvm &amp;lt;όνομα|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ξεκινάει την μηχανή VirtualBox με το συγκεκριμένο όνομα ή το μοναδικό αναγνωριστικό (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td&gt;Χρήση: VirtualBoxVM --startvm &amp;lt;όνομα|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ξεκινάει την μηχανή HevelVIRT με το συγκεκριμένο όνομα ή το μοναδικό αναγνωριστικό (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
         <source>Failed to save cloud profiles.</source>
@@ -10874,7 +10874,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to remove the VirtualBox extension pack &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Are you sure you want to proceed?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Είστε έτοιμοι να απεγκαταστήσετε το πακέτο επέκτασης VirtualBox &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Είστε σίγουροι οτι θέλετε να συνεχίσετε;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Είστε έτοιμοι να απεγκαταστήσετε το πακέτο επέκτασης HevelVIRT &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Είστε σίγουροι οτι θέλετε να συνεχίσετε;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>There is no virtual machine named &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -10890,7 +10890,7 @@
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by allowing your user to access the &apos;usbfs&apos; folder and files.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">Το VirtualBox δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB. Μπορείτε να το αλλάξετε επιτρέποντας στον χρήστη την πρόσβαση στους φακέλους και αρχεία &apos;usbfs&apos;. Δείτε το εγχειρίδιο για λεπτομερέστερη εξήγηση</translation>
+        <translation type="vanished">Το HevelVIRT δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB. Μπορείτε να το αλλάξετε επιτρέποντας στον χρήστη την πρόσβαση στους φακέλους και αρχεία &apos;usbfs&apos;. Δείτε το εγχειρίδιο για λεπτομερέστερη εξήγηση</translation>
     </message>
     <message>
         <source>Capture</source>
@@ -10898,11 +10898,11 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Το εγχειρίδιο χρήσης του VirtualBox κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; αλλά δεν μπορεί να αποθηκευτεί τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Παρακαλώ επιλέξτε μια άλλη τοποθεσία για αυτό το αρχείο.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Το εγχειρίδιο χρήσης του HevelVIRT κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; αλλά δεν μπορεί να αποθηκευτεί τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Παρακαλώ επιλέξτε μια άλλη τοποθεσία για αυτό το αρχείο.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Μία νέα έκδοση του VirtualBox είναι διαθέσιμη! Η έκδοση &lt;b&gt;%1&lt;/b&gt; είναι διαθέσιμη στο &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Μπορείτε να κατεβάσετε αυτή την έκδοση χρησιμοποιώντας το δεσμό:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Μία νέα έκδοση του HevelVIRT είναι διαθέσιμη! Η έκδοση &lt;b&gt;%1&lt;/b&gt; είναι διαθέσιμη στο &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Μπορείτε να κατεβάσετε αυτή την έκδοση χρησιμοποιώντας το δεσμό:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Do you really want to power off the following virtual machines?&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;&lt;p&gt;This will cause any unsaved data in applications running inside it to be lost.&lt;/p&gt;</source>
@@ -10914,7 +10914,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Είστε σίγουροι οτι θέλετε να κατεβάσετε το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του VirtualBox&lt;/b&gt; από το &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (μεγέθους %2 bytes);&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Είστε σίγουροι οτι θέλετε να κατεβάσετε το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του HevelVIRT&lt;/b&gt; από το &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (μεγέθους %2 bytes);&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The changes you requested require this disk to be released from the machines it is attached to.&lt;/p&gt;&lt;p&gt;Are you sure you want to release the disk image file &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;?&lt;/p&gt;&lt;p&gt;This will detach it from the following virtual machine(s): &lt;b&gt;%2&lt;/b&gt;.&lt;/p&gt;</source>
@@ -10934,7 +10934,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this file from the Internet?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Αδυναμία εύρεσης του &lt;b&gt;Εγχειρίδιου Χρήσης του VirtualBox&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Θέλετε να κατεβάσετε αυτό το αρχείο από το δίκτυο;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Αδυναμία εύρεσης του &lt;b&gt;Εγχειρίδιου Χρήσης του HevelVIRT&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Θέλετε να κατεβάσετε αυτό το αρχείο από το δίκτυο;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to restore the snapshot &lt;b&gt;%1&lt;/b&gt; of the virtual machine &lt;b&gt;%2&lt;/b&gt;.</source>
@@ -10978,7 +10978,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to install a VirtualBox extension pack. Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Πρόκειται να εγκαταστήσετε ένα Πακέτο Επέκτασης του VirtualBox. Τα Πακέτα Επέκτασης συμπληρώνουν τη λειτουργικότητα του VirtualBox και μπορεί να περιέχουν λογισμικό επιπέδου συστήματος, που μπορεί να είναι πιθανόν επικίνδυνο για το σύστημά σας. Παρακαλώ κοιτάξτε ξανά την περιγραφή και προχωρείστε μόνο αν έχετε πάρει το πακέτο από πηγή που εμπιστεύεστε.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Όνομα:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Έκδοση:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Περιγραφή:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Πρόκειται να εγκαταστήσετε ένα Πακέτο Επέκτασης του HevelVIRT. Τα Πακέτα Επέκτασης συμπληρώνουν τη λειτουργικότητα του HevelVIRT και μπορεί να περιέχουν λογισμικό επιπέδου συστήματος, που μπορεί να είναι πιθανόν επικίνδυνο για το σύστημά σας. Παρακαλώ κοιτάξτε ξανά την περιγραφή και προχωρείστε μόνο αν έχετε πάρει το πακέτο από πηγή που εμπιστεύεστε.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Όνομα:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Έκδοση:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Περιγραφή:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to attach the floppy drive (&lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;) to the slot &lt;i&gt;%2&lt;/i&gt; of the machine &lt;b&gt;%3&lt;/b&gt;.</source>
@@ -11030,7 +11030,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Απέτυχε η εκκίνηση του COM ή η εύρεση του διακομιστή COM του VirtualBox. Το πιο πιθανό είναι οτι ο διακομιστής του VirtualBox είτε δεν τρέχει ή απέτυχε να ξεκινήσει.&lt;/p&gt;&lt;p&gt;Η εφαρμογή θα τερματιστεί τώρα.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Απέτυχε η εκκίνηση του COM ή η εύρεση του διακομιστή COM του HevelVIRT. Το πιο πιθανό είναι οτι ο διακομιστής του HevelVIRT είτε δεν τρέχει ή απέτυχε να ξεκινήσει.&lt;/p&gt;&lt;p&gt;Η εφαρμογή θα τερματιστεί τώρα.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to acquire the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -11046,7 +11046,7 @@
     </message>
     <message>
         <source>VirtualBox - Error</source>
-        <translation type="vanished">VirtualBox - Λάθος</translation>
+        <translation type="vanished">HevelVIRT - Λάθος</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not change the guest screen to this host screen due to insufficient guest video memory.&lt;/p&gt;&lt;p&gt;You should configure the virtual machine to have at least &lt;b&gt;%1&lt;/b&gt; of video memory.&lt;/p&gt;</source>
@@ -11062,7 +11062,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot will cause the state information saved in it to be lost, and storage data spread over several image files that VirtualBox has created together with the snapshot will be merged into one file. This can be a lengthy process, and the information in the snapshot cannot be recovered.&lt;/p&gt;&lt;/p&gt;Are you sure you want to delete the selected snapshot &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Διαγράφοντας το στιγμιότυπο θα έχει ως αποτέλεσμα να χαθούν οι πληροφορίες που είναι αποθηκευμένες στο στιγμιοτύπο, και οι πληροφορίες του μέσου που είναι μοιρασμένες σε διαφορετικά αρχεία εικόνας που το VirtualBox έχει δημιουργήσει μαζί με το στιγμιότυπο θα συγχωνευθούν σε ένα αρχείο. Αυτό μπορεί να είναι μία μακροχρόνια διαδικασία, και οι πληροφορίες στα στιγμιότυπα δεν μπορούν να ανακτηθούν.&lt;/p&gt;&lt;/p&gt;Είστε σίγουροι οτι θέλετε να διαγράψετε το επιλεγμένο στιγμιότυπο &lt;b&gt;%1&lt;/b&gt;;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Διαγράφοντας το στιγμιότυπο θα έχει ως αποτέλεσμα να χαθούν οι πληροφορίες που είναι αποθηκευμένες στο στιγμιοτύπο, και οι πληροφορίες του μέσου που είναι μοιρασμένες σε διαφορετικά αρχεία εικόνας που το HevelVIRT έχει δημιουργήσει μαζί με το στιγμιότυπο θα συγχωνευθούν σε ένα αρχείο. Αυτό μπορεί να είναι μία μακροχρόνια διαδικασία, και οι πληροφορίες στα στιγμιότυπα δεν μπορούν να ανακτηθούν.&lt;/p&gt;&lt;/p&gt;Είστε σίγουροι οτι θέλετε να διαγράψετε το επιλεγμένο στιγμιότυπο &lt;b&gt;%1&lt;/b&gt;;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Keep changes</source>
@@ -11178,7 +11178,7 @@
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>Τρέχετε ήδη την πιο πρόσφατη έκδοση του VirtualBox.</translation>
+        <translation>Τρέχετε ήδη την πιο πρόσφατη έκδοση του HevelVIRT.</translation>
     </message>
     <message>
         <source>Failed to resume the execution of the virtual machine &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -11190,7 +11190,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του VirtualBox&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; αλλά δεν μπορεί να αποθηκευτεί τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Παρακαλώ επιλέξτε μία άλλη τοποθεσία για αυτό το αρχείο.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του HevelVIRT&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; αλλά δεν μπορεί να αποθηκευτεί τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Παρακαλώ επιλέξτε μία άλλη τοποθεσία για αυτό το αρχείο.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to remove the virtual machine &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -11224,27 +11224,27 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Πληροφορίες</translation>
+        <translation>HevelVIRT - Πληροφορίες</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Ερώτηση</translation>
+        <translation>HevelVIRT - Ερώτηση</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Προειδοποίηση</translation>
+        <translation>HevelVIRT - Προειδοποίηση</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Λάθος</translation>
+        <translation>HevelVIRT - Λάθος</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Κριτικό λάθος</translation>
+        <translation>HevelVIRT - Κριτικό λάθος</translation>
     </message>
     <message>
         <source>&lt;p&gt;You must specify a machine to start, using the command line.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
@@ -11721,11 +11721,11 @@
     </message>
     <message>
         <source>VirtualBox failure ...</source>
-        <translation>Αποτυχία VirtualBox ...</translation>
+        <translation>Αποτυχία HevelVIRT ...</translation>
     </message>
     <message>
         <source>Failed to acquire VirtualBox parameter.</source>
-        <translation>Αποτυχία απόκτησης παραμέτρου VirtualBox.</translation>
+        <translation>Αποτυχία απόκτησης παραμέτρου HevelVIRT.</translation>
     </message>
     <message>
         <source>Appliance failure ...</source>
@@ -12237,7 +12237,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to continue with Guest Additions installation?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του VirtualBox&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε επιτυχώς τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Επιθυμείτε να συνεχίσετε με την εγκατάσταση Προσθηκών Επισκέπτη;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Το αρχείο εικόνας δίσκου &lt;b&gt;Προσθήκες Επισκέπτη του HevelVIRT&lt;/b&gt; κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε επιτυχώς τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Επιθυμείτε να συνεχίσετε με την εγκατάσταση Προσθηκών Επισκέπτη;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Continue</source>
@@ -12246,15 +12246,15 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox User Guide&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Αδυναμία εύρεσης του &lt;b&gt;Οδηγός Χρήσης VirtualBox&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Επιθυμείτε να κατεβάσετε αυτό το αρχείο από το Διαδίκτυο;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Αδυναμία εύρεσης του &lt;b&gt;Οδηγός Χρήσης HevelVIRT&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Επιθυμείτε να κατεβάσετε αυτό το αρχείο από το Διαδίκτυο;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox User Guide&lt;/b&gt; from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Είστε σίγουροι οτι θέλετε να κατεβάσετε το &lt;b&gt;Οδηγός Χρήσης VirtualBox&lt;/b&gt; από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (μεγέθους %2 bytes);&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Είστε σίγουροι οτι θέλετε να κατεβάσετε το &lt;b&gt;Οδηγός Χρήσης HevelVIRT&lt;/b&gt; από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (μεγέθους %2 bytes);&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Guide has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ο Οδηγός Χρήσης VirtualBox κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; αλλά δεν μπορεί να αποθηκευτεί τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Παρακαλώ επιλέξτε άλλη τοποθεσία για αυτό το αρχείο.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ο Οδηγός Χρήσης HevelVIRT κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; αλλά δεν μπορεί να αποθηκευτεί τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Παρακαλώ επιλέξτε άλλη τοποθεσία για αυτό το αρχείο.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have &lt;b&gt;clicked the mouse&lt;/b&gt; inside the Virtual Machine display or pressed the &lt;b&gt;host key combo&lt;/b&gt;. This will cause the Virtual Machine to &lt;b&gt;capture&lt;/b&gt; the host mouse pointer (only if the mouse pointer integration is not currently supported by the guest OS) and the keyboard, which will make them unavailable to other applications running on your host machine.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;host key combo&lt;/b&gt; at any time to &lt;b&gt;uncapture&lt;/b&gt; the keyboard and mouse (if it is captured) and return them to normal operation. The currently assigned host key combo is shown on the status bar at the bottom of the Virtual Machine window, next to the&amp;nbsp;&lt;img src=:/hostkey_16px.png/&gt;&amp;nbsp;icon. This icon, together with the mouse icon placed nearby, indicate the current keyboard and mouse capture state.&lt;/p&gt;</source>
@@ -12282,11 +12282,11 @@
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the &apos;vboxusers&apos; group.  Please see the user guide for a more detailed explanation</source>
-        <translation>Το VirtualBox δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB.  Μπορείτε να το αλλάξετε αυτό προσθέτοντας τον χρήστη σας στην ομάδα &apos;vboxusers&apos;. Παρακαλώ δείτε τον οδηγό χρήστη για λεπτομερέστερη εξήγηση</translation>
+        <translation>Το HevelVIRT δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB.  Μπορείτε να το αλλάξετε αυτό προσθέτοντας τον χρήστη σας στην ομάδα &apos;vboxusers&apos;. Παρακαλώ δείτε τον οδηγό χρήστη για λεπτομερέστερη εξήγηση</translation>
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by allowing your user to access the &apos;usbfs&apos; folder and files.  Please see the user guide for a more detailed explanation</source>
-        <translation>Το VirtualBox δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB.  Μπορείτε να το αλλάξετε αυτό επιτρέποντας στον χρήστη σας την πρόσβαση στους φακέλους και αρχεία &apos;usbfs&apos;.  Παρακαλώ δείτε τον οδηγό χρήστη για λεπτομερέστερη εξήγηση</translation>
+        <translation>Το HevelVIRT δεν έχει αυτή τη στιγμή πρόσβαση στις συσκευές USB.  Μπορείτε να το αλλάξετε αυτό επιτρέποντας στον χρήστη σας την πρόσβαση στους φακέλους και αρχεία &apos;usbfs&apos;.  Παρακαλώ δείτε τον οδηγό χρήστη για λεπτομερέστερη εξήγηση</translation>
     </message>
     <message>
         <source>Don&apos;t show again</source>
@@ -12302,7 +12302,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Guide has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ο Οδηγός Χρήσης VirtualBox κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ο Οδηγός Χρήσης HevelVIRT κατέβηκε επιτυχώς από &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; και αποθηκεύτηκε τοπικά ως &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have the &lt;b&gt;Auto capture keyboard&lt;/b&gt; option turned on. This will cause the Virtual Machine to automatically &lt;b&gt;capture&lt;/b&gt; the keyboard every time the VM window is activated and make it unavailable to other applications running on your host machine: when the keyboard is captured, all keystrokes (including system ones like Alt-Tab) will be directed to the VM.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;host key combo&lt;/b&gt; at any time to &lt;b&gt;uncapture&lt;/b&gt; the keyboard and mouse (if it is captured) and return them to normal operation. The currently assigned host key combo is shown on the status bar at the bottom of the Virtual Machine window. This icon, together with the mouse icon placed nearby, indicate the current keyboard and mouse capture state.&lt;/p&gt;</source>
@@ -13026,7 +13026,7 @@
     </message>
     <message>
         <source>Holds the type of the virtual network adapter. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation type="vanished">Δείχνει τον τύπο εικονικής κάρτας δικτύου. Εξαρτώμενο από αυτή την τιμή, το VirtualBox θα παρέχει διαφορετικό υλικό δικτύου στην εικονική μηχανή.</translation>
+        <translation type="vanished">Δείχνει τον τύπο εικονικής κάρτας δικτύου. Εξαρτώμενο από αυτή την τιμή, το HevelVIRT θα παρέχει διαφορετικό υλικό δικτύου στην εικονική μηχανή.</translation>
     </message>
     <message>
         <source>Holds the promiscuous mode policy of the network adapter when attached to an internal network, host only network or a bridge.</source>
@@ -13042,7 +13042,7 @@
     </message>
     <message>
         <source>Virtual network adapter type. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation>Τύπος εικονικής κάρτας δικτύου. Σύμφωνα με αυτή την τιμή, το VirtualBox θα παρέχει διαφορετικό υλικό δικτύου στην εικονική μηχανή.</translation>
+        <translation>Τύπος εικονικής κάρτας δικτύου. Σύμφωνα με αυτή την τιμή, το HevelVIRT θα παρέχει διαφορετικό υλικό δικτύου στην εικονική μηχανή.</translation>
     </message>
     <message>
         <source>&amp;Promiscuous Mode</source>
@@ -14175,7 +14175,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Όταν επιλεγεί, το VirtualBox θα χρησιμοποιήσει απευθείας τη σύνδεση Internet για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων.</translation>
+        <translation type="vanished">Όταν επιλεγεί, το HevelVIRT θα χρησιμοποιήσει απευθείας τη σύνδεση Internet για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων.</translation>
     </message>
     <message>
         <source>Holds the proxy URL. The format is: &lt;table cellspacing=0 style=&apos;white-space:pre&apos;&gt;&lt;tr&gt;&lt;td&gt;[{type}://][{userid}[:{password}]@]{server}[:{port}]&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;http://username:password@proxy.host.com:port&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</source>
@@ -14183,7 +14183,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Όταν επιλεγεί, το VirtualBox θα προσπαθήσει να εντοπίσει αυτόματα τις ρυθμίσεις διαμεσολάβησης του οικοδεσπότη για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων.</translation>
+        <translation type="vanished">Όταν επιλεγεί, το HevelVIRT θα προσπαθήσει να εντοπίσει αυτόματα τις ρυθμίσεις διαμεσολάβησης του οικοδεσπότη για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων.</translation>
     </message>
     <message>
         <source>&amp;Auto-detect Host Proxy Settings</source>
@@ -14195,19 +14195,19 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Όταν επιλεγεί, το VirtualBox θα χρησιμοποιήσει τις παρεχόμενες ρυθμίσεις διαμεσολάβησης του οικοδεσπότη για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων.</translation>
+        <translation type="vanished">Όταν επιλεγεί, το HevelVIRT θα χρησιμοποιήσει τις παρεχόμενες ρυθμίσεις διαμεσολάβησης του οικοδεσπότη για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων.</translation>
     </message>
     <message>
         <source>VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>Το VirtualBox θα προσπαθήσει να εντοπίσει αυτόματα τις ρυθμίσεις διαμεσολάβησης του οικοδεσπότη για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων</translation>
+        <translation>Το HevelVIRT θα προσπαθήσει να εντοπίσει αυτόματα τις ρυθμίσεις διαμεσολάβησης του οικοδεσπότη για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη ή τον έλεγχο ενημερώσεων</translation>
     </message>
     <message>
         <source>VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>Το VirtualBox θα χρησιμοποιήσει απευθείας σύνδεση στο Διαδίκτυο για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη από το δίκτυο ή τον έλεγχο ενημερώσεων</translation>
+        <translation>Το HevelVIRT θα χρησιμοποιήσει απευθείας σύνδεση στο Διαδίκτυο για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη από το δίκτυο ή τον έλεγχο ενημερώσεων</translation>
     </message>
     <message>
         <source>VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>Το VirtualBox θα χρησιμοποιήσει τις παρεχόμενες ρυθμίσεις διαμεσολάβησης για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη από το δίκτυο ή τον έλεγχο ενημερώσεων</translation>
+        <translation>Το HevelVIRT θα χρησιμοποιήσει τις παρεχόμενες ρυθμίσεις διαμεσολάβησης για ενέργειες όπως το κατέβασμα των Προσθηκών Επισκέπτη από το δίκτυο ή τον έλεγχο ενημερώσεων</translation>
     </message>
     <message>
         <source>&amp;URL</source>
@@ -14258,7 +14258,7 @@
     </message>
     <message>
         <source>Holds the filename VirtualBox uses to save the recorded content.</source>
-        <translation type="vanished">Δείχνει το όνομα του αρχείου στο οποίο το VirtualBox σώζει τα περιεχόμενα της μαγνητοσκόπησης.</translation>
+        <translation type="vanished">Δείχνει το όνομα του αρχείου στο οποίο το HevelVIRT σώζει τα περιεχόμενα της μαγνητοσκόπησης.</translation>
     </message>
     <message>
         <source>&amp;Video Quality:</source>
@@ -14274,7 +14274,7 @@
     </message>
     <message>
         <source>When checked, VirtualBox will record the virtual machine session as a video file.</source>
-        <translation type="vanished">Όταν επιλεγεί, το VirtualBox θα καταγράφει τη συνεδρία της εικονικής μηχανής σε ένα αρχείο μαγνητοσκόπησης.</translation>
+        <translation type="vanished">Όταν επιλεγεί, το HevelVIRT θα καταγράφει τη συνεδρία της εικονικής μηχανής σε ένα αρχείο μαγνητοσκόπησης.</translation>
     </message>
     <message>
         <source>User Defined</source>
@@ -14349,7 +14349,7 @@
     </message>
     <message>
         <source>VirtualBox will record the virtual machine session as a video file</source>
-        <translation>Το VirtualBox θα καταγράφει τη συνεδρία της εικονικής μηχανής σε ένα αρχείο μαγνητοσκόπησης</translation>
+        <translation>Το HevelVIRT θα καταγράφει τη συνεδρία της εικονικής μηχανής σε ένα αρχείο μαγνητοσκόπησης</translation>
     </message>
     <message>
         <source>Recording &amp;Mode</source>
@@ -14365,7 +14365,7 @@
     </message>
     <message>
         <source>The filename VirtualBox uses to save the recorded content</source>
-        <translation>Το όνομα του αρχείου στο οποίο το VirtualBox αποθηκεύει τα περιεχόμενα της μαγνητοσκόπησης</translation>
+        <translation>Το όνομα του αρχείου στο οποίο το HevelVIRT αποθηκεύει τα περιεχόμενα της μαγνητοσκόπησης</translation>
     </message>
     <message>
         <source>Frame Si&amp;ze</source>
@@ -14660,7 +14660,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="vanished">VirtualBox - %1</translation>
+        <translation type="vanished">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Interface</source>
@@ -14985,7 +14985,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation>Διαχειριστής VirtualBox</translation>
+        <translation>Διαχειριστής HevelVIRT</translation>
     </message>
     <message>
         <source>Shortcut</source>
@@ -16797,7 +16797,7 @@
     <name>UIUpdateSettingsEditor</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="vanished">Όταν επιλεγεί, η εφαρμογή θα συνδέεται περιοδικά στην ιστοσελίδα του VirtualBox και θα ελέγχει αν υπάρχει καινούρια έκδοση του VirtualBox.</translation>
+        <translation type="vanished">Όταν επιλεγεί, η εφαρμογή θα συνδέεται περιοδικά στην ιστοσελίδα του HevelVIRT και θα ελέγχει αν υπάρχει καινούρια έκδοση του HevelVIRT.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -16833,15 +16833,15 @@
     </message>
     <message>
         <source>When chosen, you will be notified about stable updates to VirtualBox.</source>
-        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για ενημερώσεις σταθερών εκδόσεων του VirtualBox.</translation>
+        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για ενημερώσεις σταθερών εκδόσεων του HevelVIRT.</translation>
     </message>
     <message>
         <source>When chosen, you will be notified about all new VirtualBox releases.</source>
-        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για ενημερώσεις όλων των νέων εκδόσεων του VirtualBox.</translation>
+        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για ενημερώσεις όλων των νέων εκδόσεων του HevelVIRT.</translation>
     </message>
     <message>
         <source>When chosen, you will be notified about all new VirtualBox releases and pre-release versions of VirtualBox.</source>
-        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για όλες τις ενημερώσεις εκδόσεων και προ-εκδόσεων του VirtualBox.</translation>
+        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για όλες τις ενημερώσεις εκδόσεων και προ-εκδόσεων του HevelVIRT.</translation>
     </message>
     <message>
         <source>All New Releases, &amp;Pre-Releases and Testing Builds</source>
@@ -16849,27 +16849,27 @@
     </message>
     <message>
         <source>When chosen, you will be notified about all new VirtualBox releases, pre-release versions and testing builds of VirtualBox.</source>
-        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για όλες τις νέες εκδόσεις, προ-εκδόσεις και εκδόσεις δοκιμών του VirtualBox.</translation>
+        <translation type="vanished">Όταν επιλεγεί, θα ενημερωθείτε για όλες τις νέες εκδόσεις, προ-εκδόσεις και εκδόσεις δοκιμών του HevelVIRT.</translation>
     </message>
     <message>
         <source>Notify about stable updates to VirtualBox</source>
-        <translation>Ενημέρωση για ενημερώσεις σταθερών εκδόσεων του VirtualBox</translation>
+        <translation>Ενημέρωση για ενημερώσεις σταθερών εκδόσεων του HevelVIRT</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases</source>
-        <translation>Ενημέρωση για όλες τις νέες εκδόσεις του VirtualBox</translation>
+        <translation>Ενημέρωση για όλες τις νέες εκδόσεις του HevelVIRT</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases and pre-release versions of VirtualBox</source>
-        <translation>Ενημέρωση για όλες τις νέες εκδόσεις και προ-εκδόσεις του VirtualBox</translation>
+        <translation>Ενημέρωση για όλες τις νέες εκδόσεις και προ-εκδόσεις του HevelVIRT</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases, pre-release versions and testing builds of VirtualBox.</source>
-        <translation>Ενημέρωση για όλες τις νέες εκδόσεις, προ-εκδόσεις και δοκιμαστικές εκδόσεις του VirtualBox</translation>
+        <translation>Ενημέρωση για όλες τις νέες εκδόσεις, προ-εκδόσεις και δοκιμαστικές εκδόσεις του HevelVIRT</translation>
     </message>
     <message>
         <source>Periodically connect to the VirtualBox website and check whether a new VirtualBox version is available</source>
-        <translation>Περιοδική σύνδεση στην ιστοσελίδα του VirtualBox και έλεγχος για καινούρια έκδοση του VirtualBox</translation>
+        <translation>Περιοδική σύνδεση στην ιστοσελίδα του HevelVIRT και έλεγχος για καινούρια έκδοση του HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Once per</source>
@@ -17145,7 +17145,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Close the virtual machine windows but keep the virtual machine running.&lt;/p&gt;&lt;p&gt;You can use the VirtualBox Manager to return to running the virtual machine in a window.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Κλείστε τα παράθυρα της εικονικής μηχανής αλλά διατηρείστε τη σε λειτουργία.&lt;/p&gt;&lt;p&gt;Μπορείτε να χρησιμοποιήσετε τον Διαχειριστή του VirtualBox για να επαναφέρετε το παράθυρο της εικονικής μηχανής.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Κλείστε τα παράθυρα της εικονικής μηχανής αλλά διατηρείστε τη σε λειτουργία.&lt;/p&gt;&lt;p&gt;Μπορείτε να χρησιμοποιήσετε τον Διαχειριστή του HevelVIRT για να επαναφέρετε το παράθυρο της εικονικής μηχανής.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Turns off the virtual machine.&lt;/p&gt;&lt;p&gt;Note that this action will stop machine execution immediately so that the guest operating system running inside it will not be able to perform a clean shutdown procedure which may result in &lt;i&gt;data loss&lt;/i&gt; inside the virtual machine. Selecting this action is recommended only if the virtual machine does not respond to the &lt;b&gt;Send the shutdown signal&lt;/b&gt; action.&lt;/p&gt;</source>
@@ -17578,7 +17578,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation>Αποθηκεύστε την καταγραφή VirtualBox ως</translation>
+        <translation>Αποθηκεύστε την καταγραφή HevelVIRT ως</translation>
     </message>
     <message>
         <source>Add the filter term to the set of filter terms</source>
@@ -18133,7 +18133,7 @@
     <name>UIWelcomePane</name>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of application window contains global tools and lists all virtual machines and virtual machine groups on your computer. You can import, add and create new VMs using corresponding toolbar buttons. You can popup a tools of currently selected element using corresponding element button.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for more information and latest news.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;h3&gt;Καλώς ήρθατε στο VirtualBox!&lt;/h3&gt;&lt;p&gt;Το αριστερό τμήμα του παραθύρου περιέχει τα εργαλεία συστήματος και ένα κατάλογο με όλες τις εικονικές μηχανές και τις ομάδες εικονικών μηχανών στον υπολογιστή σας. Μπορείτε να εμφανίσετε τα εργαλεία του επιλεγμένου στοιχείου χρησιμοποιώντας το αντίστοιχο κουμπί στοιχείων.&lt;/p&gt;&lt;p&gt;Μπορείτε να πατήσετε το πλήκτρο &lt;b&gt;%1&lt;/b&gt; για άμεση βοήθεια, ή επισκεφτείτε το &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; για τις τελευταίες πληροφορίες και νέα.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;h3&gt;Καλώς ήρθατε στο HevelVIRT!&lt;/h3&gt;&lt;p&gt;Το αριστερό τμήμα του παραθύρου περιέχει τα εργαλεία συστήματος και ένα κατάλογο με όλες τις εικονικές μηχανές και τις ομάδες εικονικών μηχανών στον υπολογιστή σας. Μπορείτε να εμφανίσετε τα εργαλεία του επιλεγμένου στοιχείου χρησιμοποιώντας το αντίστοιχο κουμπί στοιχείων.&lt;/p&gt;&lt;p&gt;Μπορείτε να πατήσετε το πλήκτρο &lt;b&gt;%1&lt;/b&gt; για άμεση βοήθεια, ή επισκεφτείτε το &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; για τις τελευταίες πληροφορίες και νέα.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -18732,7 +18732,7 @@
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation>Αυτές είναι οι εικονικές μηχανές που περιέχονται στη συσκευή και οι προτεινόμενες ρυθμίσεις των εισαγώμενων μηχανών VirtualBox. Μπορείτε να αλλάξετε πολλές από τις ιδιότητες κάνοντας διπλό-κλικ στα στοιχεία και να απενεργοποιήσετε άλλες χρησιμοποιόντας τα πλαίσια ελέγχου παρακάτω.</translation>
+        <translation>Αυτές είναι οι εικονικές μηχανές που περιέχονται στη συσκευή και οι προτεινόμενες ρυθμίσεις των εισαγώμενων μηχανών HevelVIRT. Μπορείτε να αλλάξετε πολλές από τις ιδιότητες κάνοντας διπλό-κλικ στα στοιχεία και να απενεργοποιήσετε άλλες χρησιμοποιόντας τα πλαίσια ελέγχου παρακάτω.</translation>
     </message>
     <message>
         <source>Please choose a virtual appliance file to import</source>
@@ -18860,7 +18860,7 @@
     </message>
     <message>
         <source>Please choose a file to import the virtual appliance from.  VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF).  To continue, select the file to import below.</source>
-        <translation>Παρακαλώ επιλέξτε ένα αρχείο για εισαγωγή εικονικής συσκευής από αυτό.  Το VirtualBox προς το παρόν υποστηρίζει εισαγωγή συσκευών αποθηκευμένων σε Σύστημα Αρχείων Ανοικτής Εικονοποίησης (OVF).  Για συνέχιση, επιλέξτε ένα αρχείο για εισαγωγή παρακάτω.</translation>
+        <translation>Παρακαλώ επιλέξτε ένα αρχείο για εισαγωγή εικονικής συσκευής από αυτό.  Το HevelVIRT προς το παρόν υποστηρίζει εισαγωγή συσκευών αποθηκευμένων σε Σύστημα Αρχείων Ανοικτής Εικονοποίησης (OVF).  Για συνέχιση, επιλέξτε ένα αρχείο για εισαγωγή παρακάτω.</translation>
     </message>
     <message>
         <source>&amp;Source:</source>
@@ -19153,7 +19153,7 @@
     </message>
     <message>
         <source>Please choose a descriptive name and destination folder for the new virtual machine. The name you choose will be used throughout VirtualBox to identify this machine. Additionally, you can select an ISO image which may be used to install the guest operating system.</source>
-        <translation type="vanished">Παρακαλώ επιλέξτε ένα περιγραφικό όνομα και προορισμό φακέλου για τη νέα εικονική μηχανή. Το όνομα που επιλέγετε θα χρησιμοποιείται από το VirtualBox για αναγνώριση αυτής της μηχανής. Επιπλέον, μπορείτε να επιλέξετε μία εικόνα ISO η οποία μπορεί να χρησιμοποιηθεί για την εγκατάσταση του λειτουργικού συστήματος του επισκέπτη.</translation>
+        <translation type="vanished">Παρακαλώ επιλέξτε ένα περιγραφικό όνομα και προορισμό φακέλου για τη νέα εικονική μηχανή. Το όνομα που επιλέγετε θα χρησιμοποιείται από το HevelVIRT για αναγνώριση αυτής της μηχανής. Επιπλέον, μπορείτε να επιλέξετε μία εικόνα ISO η οποία μπορεί να χρησιμοποιηθεί για την εγκατάσταση του λειτουργικού συστήματος του επισκέπτη.</translation>
     </message>
     <message>
         <source>&amp;Skip Unattended Installation</source>
@@ -19405,7 +19405,7 @@
     </message>
     <message>
         <source>The ISO file to install the VirtualBox Guest Additions</source>
-        <translation>Το αρχείο ISO για την εγκατάσταση των Προσθηκών Επισκέπτη του VirtualBox</translation>
+        <translation>Το αρχείο ISO για την εγκατάσταση των Προσθηκών Επισκέπτη του HevelVIRT</translation>
     </message>
     <message>
         <source>Guest &amp;Additions ISO Image:</source>
@@ -19417,7 +19417,7 @@
     </message>
     <message>
         <source>Install the VirtualBox Guest Additions on the guest OS</source>
-        <translation>Εγκατάσταση των Προσθηκών Επισκέπτη του VirtualBox στο ΛΣ του επισκέπτη</translation>
+        <translation>Εγκατάσταση των Προσθηκών Επισκέπτη του HevelVIRT στο ΛΣ του επισκέπτη</translation>
     </message>
     <message>
         <source>OS Installation Options</source>
@@ -19453,7 +19453,7 @@
     </message>
     <message>
         <source>VirtualBox can&apos;t install an OS from the selected ISO. OS cannot be determined, the guest OS will need to be installed manually.</source>
-        <translation>Το VirtualBox δεν μπορεί να εγκαταστήσει ένα ΛΣ από το επιλεγμένο ISO. Το ΛΣ δεν μπορεί να προσδιοριστεί, το ΛΣ επισκέπτη θα χρειαστεί να  εγκατασταθεί χειροποίητα.</translation>
+        <translation>Το HevelVIRT δεν μπορεί να εγκαταστήσει ένα ΛΣ από το επιλεγμένο ISO. Το ΛΣ δεν μπορεί να προσδιοριστεί, το ΛΣ επισκέπτη θα χρειαστεί να  εγκατασταθεί χειροποίητα.</translation>
     </message>
     <message>
         <source>This OS can&apos;t be installed using Unattended Installation. The installation needs to be done manually.</source>
@@ -19461,7 +19461,7 @@
     </message>
     <message>
         <source>VirtualBox will install the OS using an unattended installation when the VM is created. Supply the required information in the following steps.</source>
-        <translation>Το VirtualBox θα εγκαταστήσει το ΛΣ χρησιμοποιώντας μία μη-καθοδηγούμενη εγκατάσταση όταν η ΕΜ δημιουργείται. Δώστε τις απαιτούμενες πληροφορίες στα επόμενα βήματα.</translation>
+        <translation>Το HevelVIRT θα εγκαταστήσει το ΛΣ χρησιμοποιώντας μία μη-καθοδηγούμενη εγκατάσταση όταν η ΕΜ δημιουργείται. Δώστε τις απαιτούμενες πληροφορίες στα επόμενα βήματα.</translation>
     </message>
     <message>
         <source>Virtual machine name cannot be empty</source>
@@ -19612,7 +19612,7 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>Γραφικό Περιβάλλον VirtualBox</translation>
+        <translation>Γραφικό Περιβάλλον HevelVIRT</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -19620,7 +19620,7 @@
     </message>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox - Πληροφορίες</translation>
+        <translation>HevelVIRT - Πληροφορίες</translation>
     </message>
 </context>
 <context>
@@ -19631,7 +19631,7 @@
     </message>
     <message>
         <source>VirtualBox License</source>
-        <translation>Άδεια VirtualBox</translation>
+        <translation>Άδεια HevelVIRT</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>

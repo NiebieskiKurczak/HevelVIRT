@@ -1856,7 +1856,8 @@ class LibraryCheck(CheckBase):
             _, sPathBin = getPackageVar(sPkgName, PkgMgrVar.BINDIR);
             _, sPathInc = getPackageVar(sPkgName, PkgMgrVar.INCDIR);
             if isinstance(sPathInc, list):
-                sPathInc = sPathInc[0]; # Only use the first include path.
+                sPathIncRoot = next((p for p in sPathInc if isFile(os.path.join(p, 'QtCore', 'QtGlobal'))), None);
+                sPathInc = sPathIncRoot if sPathIncRoot else sPathInc[0];
             _, sPathLib = getPackageVar(sPkgName, PkgMgrVar.LIBDIR);
 
         if isDir(sPathBin):

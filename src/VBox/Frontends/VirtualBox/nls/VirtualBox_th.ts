@@ -4626,7 +4626,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation type="unfinished">VDI (VirtualBox Disk Image)</translation>
+        <translation type="unfinished">VDI (HevelVIRT Disk Image)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -21824,7 +21824,7 @@
     </message>
     <message>
         <source>Please choose a descriptive name for the new virtual machine and select the type of operating system you intend to install on it. The name you choose will be used throughout VirtualBox to identify this machine.</source>
-        <translation type="vanished">กรุณาเลือกชื่อที่สื่อความหมายถึงเวอร์ชวลแมชชีนของคุณ และเลือกชนิดของระบบปฏิบัติการที่คุณต้องการใช้ ชื่อที่คุณเลือกจะถูกใช้อ้างอิงถึงเวอร์ชวลแมชชีนของคุณในโปรแกรม VirtualBox</translation>
+        <translation type="vanished">กรุณาเลือกชื่อที่สื่อความหมายถึงเวอร์ชวลแมชชีนของคุณ และเลือกชนิดของระบบปฏิบัติการที่คุณต้องการใช้ ชื่อที่คุณเลือกจะถูกใช้อ้างอิงถึงเวอร์ชวลแมชชีนของคุณในโปรแกรม HevelVIRT</translation>
     </message>
     <message>
         <source>Memory size</source>
@@ -23434,7 +23434,7 @@
     </message>
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
-        <translation type="vanished">VDI (VirtualBox Disk Image)</translation>
+        <translation type="vanished">VDI (HevelVIRT Disk Image)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -23868,7 +23868,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation type="obsolete">VDI (VirtualBox Disk Image)</translation>
+        <translation type="obsolete">VDI (HevelVIRT Disk Image)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>

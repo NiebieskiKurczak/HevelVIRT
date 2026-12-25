@@ -793,8 +793,8 @@ protected:
     /** Handles translation event. */
     virtual void retranslateUi() RT_OVERRIDE
     {
-        setName(QApplication::translate("UIActionPool", "&VirtualBox Web Site..."));
-        setStatusTip(QApplication::translate("UIActionPool", "Open the browser and go to the VirtualBox product web site"));
+        setName(QApplication::translate("UIActionPool", "&Upstream VirtualBox Web Site..."));
+        setStatusTip(QApplication::translate("UIActionPool", "Open the browser and go to the upstream VirtualBox web site"));
     }
 };
 
@@ -840,8 +840,8 @@ protected:
     /** Handles translation event. */
     virtual void retranslateUi() RT_OVERRIDE
     {
-        setName(QApplication::translate("UIActionPool", "&VirtualBox Bug Tracker..."));
-        setStatusTip(QApplication::translate("UIActionPool", "Open the browser and go to the VirtualBox product bug tracker"));
+        setName(QApplication::translate("UIActionPool", "&Upstream VirtualBox Bug Tracker..."));
+        setStatusTip(QApplication::translate("UIActionPool", "Open the browser and go to the upstream VirtualBox bug tracker"));
     }
 };
 
@@ -887,8 +887,8 @@ protected:
     /** Handles translation event. */
     virtual void retranslateUi() RT_OVERRIDE
     {
-        setName(QApplication::translate("UIActionPool", "&VirtualBox Forums..."));
-        setStatusTip(QApplication::translate("UIActionPool", "Open the browser and go to the VirtualBox product forums"));
+        setName(QApplication::translate("UIActionPool", "&Upstream VirtualBox Forums..."));
+        setStatusTip(QApplication::translate("UIActionPool", "Open the browser and go to the upstream VirtualBox forums"));
     }
 };
 
@@ -3846,8 +3846,7 @@ void UIActionPool::updateMenuHelp()
     fSeparator = addAction(pMenu, action(UIActionIndex_Simple_BugTracker)) || fSeparator;
     /* 'Forums' action: */
     fSeparator = addAction(pMenu, action(UIActionIndex_Simple_Forums)) || fSeparator;
-    /* 'Oracle' action: */
-    fSeparator = addAction(pMenu, action(UIActionIndex_Simple_Oracle)) || fSeparator;
+    /* 'Oracle' action intentionally hidden in HevelVIRT fork. */
 
 #ifndef VBOX_WS_MAC
     /* Separator? */

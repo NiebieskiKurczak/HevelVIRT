@@ -41,7 +41,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - Ошибка в %1</translation>
+        <translation>HevelVIRT - Ошибка в %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>Попробуйте выполнить повторную установку приложения VirtualBox.</translation>
+        <translation>Попробуйте выполнить повторную установку приложения HevelVIRT.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - Ошибка программы</translation>
+        <translation>HevelVIRT - Ошибка программы</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -73,7 +73,7 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>Модуль ядра VirtualBox не совместим с текущей версией приложения. Возможно установка VirtualBox не была завершена или прошла некорректно. Попробуйте полностью удалить VirtualBox и установить заново.</translation>
+        <translation>Модуль ядра HevelVIRT не совместим с текущей версией приложения. Возможно установка HevelVIRT не была завершена или прошла некорректно. Попробуйте полностью удалить HevelVIRT и установить заново.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.</source>
@@ -81,15 +81,15 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver is either not loaded or not set up correctly. Please try setting it up again by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.&lt;br/&gt;&lt;br/&gt;If your system has EFI Secure Boot enabled you may also need to sign the kernel modules (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) before you can load them. Please see your Linux system&apos;s documentation for more information.</source>
-        <translation>Драйвер Linux ядра VirtualBox не загружен или настроен неверно. Пожалуйста, попытайтесь настроить его заново, выполнив &lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;от имени администратора.&lt;br/&gt;&lt;br/&gt;Если функция EFI Secure Boot вашей системы включена, вам также может понадобиться подписать модули ядра (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) прежде, чем вы сможете их загрузить. Пожалуйста, изучите документацию вашей Linux системы для более подробной информации.</translation>
+        <translation>Драйвер Linux ядра HevelVIRT не загружен или настроен неверно. Пожалуйста, попытайтесь настроить его заново, выполнив &lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;от имени администратора.&lt;br/&gt;&lt;br/&gt;Если функция EFI Secure Boot вашей системы включена, вам также может понадобиться подписать модули ядра (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) прежде, чем вы сможете их загрузить. Пожалуйста, изучите документацию вашей Linux системы для более подробной информации.</translation>
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;may correct this. Make sure that you are not mixing builds of VirtualBox from different sources.</source>
-        <translation>Модуль ядра VirtualBox не совместим с текущей версией приложения. Возможно, установка VirtualBox не была завершена или прошла некорректно. Запуск&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;может помочь исправить данную проблему. Также убедитесь в том, что не используете экземпляры VirtualBox разных источников одновременно.</translation>
+        <translation>Модуль ядра HevelVIRT не совместим с текущей версией приложения. Возможно, установка HevelVIRT не была завершена или прошла некорректно. Запуск&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;может помочь исправить данную проблему. Также убедитесь в том, что не используете экземпляры HevelVIRT разных источников одновременно.</translation>
     </message>
     <message>
         <source>This VirtualBox application was built for a different CPU architecture (&lt;b&gt;%1&lt;/b&gt;) than the host (&lt;b&gt;%2&lt;/b&gt;). Please reinstall.</source>
-        <translation>Приложение VirtualBox построено для иной архитектуры ЦПУ (&lt;b&gt;%1&lt;/b&gt;), нежели архитектура основного ПК (&lt;b&gt;%2&lt;/b&gt;). Пожалуйста переустановите.</translation>
+        <translation>Приложение HevelVIRT построено для иной архитектуры ЦПУ (&lt;b&gt;%1&lt;/b&gt;), нежели архитектура основного ПК (&lt;b&gt;%2&lt;/b&gt;). Пожалуйста переустановите.</translation>
     </message>
     <message>
         <source>Mismatching CPU Architecture</source>
@@ -371,7 +371,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>Открыть браузер и перейти на сайт VirtualBox</translation>
+        <translation>Открыть браузер и перейти на сайт HevelVIRT</translation>
     </message>
     <message>
         <source>Go back to showing all suppressed warnings and messages</source>
@@ -379,7 +379,7 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation>Проверить наличие новой версии VirtualBox</translation>
+        <translation>Проверить наличие новой версии HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
@@ -409,7 +409,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation>Импорт внешних конфигураций виртуальных машин в VirtualBox</translation>
+        <translation>Импорт внешних конфигураций виртуальных машин в HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Export Appliance...</source>
@@ -465,7 +465,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation>&amp;Веб-страница VirtualBox...</translation>
+        <translation>&amp;Веб-страница HevelVIRT...</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -521,7 +521,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>&amp;VirtualBox</translation>
+        <translation>&amp;HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Menu Bar</source>
@@ -902,19 +902,19 @@
     </message>
     <message>
         <source>&amp;VirtualBox Bug Tracker...</source>
-        <translation>Сообщить об ошибке &amp;VirtualBox...</translation>
+        <translation>Сообщить об ошибке &amp;HevelVIRT...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product bug tracker</source>
-        <translation>Открыть браузер и перейти к системе отслеживания ошибок VirtualBox</translation>
+        <translation>Открыть браузер и перейти к системе отслеживания ошибок HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Forums...</source>
-        <translation>Форумы &amp;VirtualBox...</translation>
+        <translation>Форумы &amp;HevelVIRT...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product forums</source>
-        <translation>Открыть браузер и перейти к форумам VirtualBox</translation>
+        <translation>Открыть браузер и перейти к форумам HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Oracle Web Site...</source>
@@ -2029,7 +2029,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox user guide</source>
-        <translation>Открыть браузер и перейти к руководству пользователя VirtualBox</translation>
+        <translation>Открыть браузер и перейти к руководству пользователя HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Preferences</source>
@@ -2395,7 +2395,7 @@
     <message>
         <source>VirtualBox - Preferences</source>
         <comment>global preferences dialog name</comment>
-        <translation>VirtualBox - Настройки</translation>
+        <translation>HevelVIRT - Настройки</translation>
     </message>
 </context>
 <context>
@@ -2662,7 +2662,7 @@
     </message>
     <message>
         <source>Virtual sound card type. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation>Тип виртуальной звуковой карты. В зависимости от выбранного значения, VirtualBox обеспечит виртуальную машину соответствующим звуковым устройством.</translation>
+        <translation>Тип виртуальной звуковой карты. В зависимости от выбранного значения, HevelVIRT обеспечит виртуальную машину соответствующим звуковым устройством.</translation>
     </message>
 </context>
 <context>
@@ -5240,7 +5240,7 @@
     </message>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>Плагин VirtualBox</translation>
+        <translation>Плагин HevelVIRT</translation>
     </message>
 </context>
 <context>
@@ -5258,7 +5258,7 @@
     <name>UIDownloaderUserManual</name>
     <message>
         <source>VirtualBox User Guide</source>
-        <translation>Руководство пользователя VirtualBox</translation>
+        <translation>Руководство пользователя HevelVIRT</translation>
     </message>
     <message>
         <source>Select folder to save User Guide to</source>
@@ -6288,11 +6288,11 @@
     <name>UIHomePane</name>
     <message>
         <source>&lt;h3&gt;Get started with VirtualBox&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;Configure VirtualBox Manager to work with your computer&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;Create a new virtual machine (VM)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#open#&gt;Open a saved VirtualBox VM&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;Import a VM from open virtualization or cloud formats&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Refer to the &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;VirtualBox documentation&lt;/a&gt; or press %1 for help.&lt;/p&gt;&lt;p&gt;Visit &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; to download test builds, access the source code, and more.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Начните работу с VirtualBox&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;Настройте Менеджер VirtualBox для работы на вашем ПК&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;Создайте новую виртуальную машину (ВМ)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#open#&gt;Откройте сохранённую ВМ VirtualBox&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;Импортируйте ВМ в открытом формате виртуализации или облачном формате&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Откройте &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;документацию VirtualBox&lt;/a&gt; или нажмите %1 для справки.&lt;/p&gt;&lt;p&gt;Посетите &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; для загрузки тестовых сборок, доступа к исходному коду и т.д.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Начните работу с HevelVIRT&lt;/h3&gt;&lt;p&gt;&lt;a href=#configure#&gt;Настройте Менеджер HevelVIRT для работы на вашем ПК&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#create#&gt;Создайте новую виртуальную машину (ВМ)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#open#&gt;Откройте сохранённую ВМ HevelVIRT&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=#import#&gt;Импортируйте ВМ в открытом формате виртуализации или облачном формате&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Откройте &lt;a href=https://docs.oracle.com/en/virtualization/virtualbox/index.html&gt;документацию HevelVIRT&lt;/a&gt; или нажмите %1 для справки.&lt;/p&gt;&lt;p&gt;Посетите &lt;a href=https://www.virtualbox.org&gt;virtualbox.org&lt;/a&gt; для загрузки тестовых сборок, доступа к исходному коду и т.д.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;h3&gt;Please choose Experience Mode!&lt;/h3&gt;By default, the VirtualBox GUI is hiding some options, tools and wizards. &lt;p&gt;The &lt;b&gt;Basic Mode&lt;/b&gt; is intended for those users who are not interested in advanced functionality and prefer a simpler, cleaner interface.&lt;/p&gt;&lt;p&gt;The &lt;b&gt;Expert Mode&lt;/b&gt; is intended for experienced users who wish to utilize all VirtualBox functionality.&lt;/p&gt;&lt;p&gt;You can choose whether you are a beginner or experienced user by selecting required option at the right. This choice can always be changed in Global Preferences or Machine Settings windows.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Пожалуйста выберите режим настроек!&lt;/h3&gt;По умолчанию, графический интерфейс VirtualBox скроет некоторые из опций и инструментов. &lt;p&gt;&lt;b&gt;Базовый режим&lt;/b&gt; подходит пользователям не заинтересованным в продвинутом функционале и предпочитающим более простой и понятный интерфейс.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Экспертный режим&lt;/b&gt; подходит опытным пользователям предпочитающим использовать весь функционал VirtualBox.&lt;/p&gt;&lt;p&gt;Вы сможете выставить базовый или экспертный режим, выбрав одну из опций справа. Этот выбор может быть также изменён в глобальных настройках приложения или любой из виртуальных машин.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Пожалуйста выберите режим настроек!&lt;/h3&gt;По умолчанию, графический интерфейс HevelVIRT скроет некоторые из опций и инструментов. &lt;p&gt;&lt;b&gt;Базовый режим&lt;/b&gt; подходит пользователям не заинтересованным в продвинутом функционале и предпочитающим более простой и понятный интерфейс.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Экспертный режим&lt;/b&gt; подходит опытным пользователям предпочитающим использовать весь функционал HevelVIRT.&lt;/p&gt;&lt;p&gt;Вы сможете выставить базовый или экспертный режим, выбрав одну из опций справа. Этот выбор может быть также изменён в глобальных настройках приложения или любой из виртуальных машин.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Basic Mode</source>
@@ -6885,7 +6885,7 @@
     </message>
     <message>
         <source>Remote Display is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site as otherwise your VM will be started with Remote Display disabled.</source>
-        <translation>Эта виртуальная машина настроена на работу в качестве сервера удалённого доступа, для чего требуется установить &lt;b&gt;%1&lt;/b&gt;. Если необходимо, установите данный плагин, предварительно скачав его с сайта VirtualBox, в противном случае сервер удалённого доступа при запуске машины будет недоступен.</translation>
+        <translation>Эта виртуальная машина настроена на работу в качестве сервера удалённого доступа, для чего требуется установить &lt;b&gt;%1&lt;/b&gt;. Если необходимо, установите данный плагин, предварительно скачав его с сайта HevelVIRT, в противном случае сервер удалённого доступа при запуске машины будет недоступен.</translation>
     </message>
     <message>
         <source>The virtual machine is set up to use hardware graphics acceleration and the operating system hint is set to Windows Vista or later. For best performance you should set the machine&apos;s video memory to at least &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -6932,7 +6932,7 @@
     </message>
     <message>
         <source>You are trying to enable disk encryption for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site.</source>
-        <translation>Вы пытаетесь включили шифрование дисков этой виртуальной машины, для чего требуется установить &lt;b&gt;%1&lt;/b&gt;. Пожалуйста, установите данный плагин, предварительно скачав его с сайта VirtualBox.</translation>
+        <translation>Вы пытаетесь включили шифрование дисков этой виртуальной машины, для чего требуется установить &lt;b&gt;%1&lt;/b&gt;. Пожалуйста, установите данный плагин, предварительно скачав его с сайта HevelVIRT.</translation>
     </message>
     <message>
         <source>Disk encryption cipher type not specified.</source>
@@ -7753,27 +7753,27 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Информация</translation>
+        <translation>HevelVIRT - Информация</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Вопрос</translation>
+        <translation>HevelVIRT - Вопрос</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Предупреждение</translation>
+        <translation>HevelVIRT - Предупреждение</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Ошибка</translation>
+        <translation>HevelVIRT - Ошибка</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Критическая ошибка</translation>
+        <translation>HevelVIRT - Критическая ошибка</translation>
     </message>
     <message>
         <source>Do not show this message again</source>
@@ -7786,11 +7786,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Не удалось инициализировать подсистему COM или найти COM-сервер программы VirtualBox. Скорее всего, сервер VirtualBox не был запущен или ему не удалось стартовать без ошибок.&lt;/p&gt;&lt;p&gt;Работа приложения будет завершена.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Не удалось инициализировать подсистему COM или найти COM-сервер программы HevelVIRT. Скорее всего, сервер HevelVIRT не был запущен или ему не удалось стартовать без ошибок.&lt;/p&gt;&lt;p&gt;Работа приложения будет завершена.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>Не удалось задать глобальные настройки VirtualBox.</translation>
+        <translation>Не удалось задать глобальные настройки HevelVIRT.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -7901,7 +7901,7 @@
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>У вас уже установлена последняя версия программы VirtualBox. Повторите проверку обновлений позже.</translation>
+        <translation>У вас уже установлена последняя версия программы HevelVIRT. Повторите проверку обновлений позже.</translation>
     </message>
     <message>
         <source>&lt;p&gt;The Virtual Machine reports that the guest OS supports &lt;b&gt;mouse pointer integration&lt;/b&gt;. This means that you do not need to &lt;i&gt;capture&lt;/i&gt; the mouse pointer to be able to use it in your guest OS -- all mouse actions you perform when the mouse pointer is over the Virtual Machine&apos;s display are directly sent to the guest OS. If the mouse is currently captured, it will be automatically uncaptured.&lt;/p&gt;&lt;p&gt;The mouse icon on the status bar will look like&amp;nbsp;&lt;img src=:/mouse_seamless_16px.png/&gt;&amp;nbsp;to inform you that mouse pointer integration is supported by the guest OS and is currently turned on.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Note&lt;/b&gt;: Some applications may behave incorrectly in mouse pointer integration mode. You can always disable it for the current session (and enable it again) by selecting the corresponding action from the menu bar.&lt;/p&gt;</source>
@@ -7933,7 +7933,7 @@
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Вы запустили предрелизную версию VirtualBox. Данная версия не предназначена для использования в качестве конечного продукта.</translation>
+        <translation>Вы запустили предрелизную версию HevelVIRT. Данная версия не предназначена для использования в качестве конечного продукта.</translation>
     </message>
     <message>
         <source>Close VM</source>
@@ -7965,7 +7965,7 @@
     </message>
     <message>
         <source>You are running an EXPERIMENTAL build of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Вы запустили ЭКСПЕРИМЕНТАЛЬНУЮ версию VirtualBox. Данная версия не предназначена для использования в качестве конечного продукта.</translation>
+        <translation>Вы запустили ЭКСПЕРИМЕНТАЛЬНУЮ версию HevelVIRT. Данная версия не предназначена для использования в качестве конечного продукта.</translation>
     </message>
     <message>
         <source>Restore</source>
@@ -8041,7 +8041,7 @@
     </message>
     <message>
         <source>Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.</source>
-        <translation>Плагины дополняют функциональность VirtualBox и могут представлять собой системные программы потенциально опасные для вашей системы. Пожалуйста ознакомьтесь с описанием данного плагина и продолжайте лишь в том случае, если вы получили плагин из достоверного источника.</translation>
+        <translation>Плагины дополняют функциональность HevelVIRT и могут представлять собой системные программы потенциально опасные для вашей системы. Пожалуйста ознакомьтесь с описанием данного плагина и продолжайте лишь в том случае, если вы получили плагин из достоверного источника.</translation>
     </message>
     <message>
         <source>&amp;Upgrade</source>
@@ -8057,7 +8057,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to remove the VirtualBox extension pack &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Are you sure you want to proceed?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Вы собираетесь удалить VirtualBox плагин &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Вы уверены, что хотите продолжить?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Вы собираетесь удалить HevelVIRT плагин &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Вы уверены, что хотите продолжить?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Could not load the Host USB Proxy Service (VERR_FILE_NOT_FOUND). The service might not be installed on the host computer</source>
@@ -8118,7 +8118,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM because the VirtualBox global configuration directory &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; is not accessible. Please check the permissions of this directory and of its parent directory.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Программе не удалось проинициализировать COM-подсистему поскольку каталог глабальных настроек VirtualBox &lt;b&gt;&lt;nobr&gt;(%1)&lt;/nobr&gt;&lt;/b&gt; не доступен. Пожалуйста проверьте права доступа к этому каталогу.&lt;/p&gt;&lt;p&gt;Работа приложения будет завершена.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Программе не удалось проинициализировать COM-подсистему поскольку каталог глабальных настроек HevelVIRT &lt;b&gt;&lt;nobr&gt;(%1)&lt;/nobr&gt;&lt;/b&gt; не доступен. Пожалуйста проверьте права доступа к этому каталогу.&lt;/p&gt;&lt;p&gt;Работа приложения будет завершена.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Power Off</source>
@@ -8159,15 +8159,15 @@
     </message>
     <message>
         <source>&lt;p&gt;Cannot start the VirtualBox Manager due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Не возможно запустить менеджер VirtualBox из-за локальных ограничений.&lt;/p&gt;&lt;p&gt;Работа приложения будет прекращена.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Не возможно запустить менеджер HevelVIRT из-за локальных ограничений.&lt;/p&gt;&lt;p&gt;Работа приложения будет прекращена.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Не удалось найти файл локализации языка &lt;b&gt;%1&lt;/b&gt; в каталоге &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Будет временно использован системный язык по умолчанию. Перейдите в диалог &lt;b&gt;Настройки&lt;/b&gt;, который можно открыть из меню &lt;b&gt;Файл&lt;/b&gt; менеджера VirtualBox, и выберите один из существующих языков на странице &lt;b&gt;Язык&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Не удалось найти файл локализации языка &lt;b&gt;%1&lt;/b&gt; в каталоге &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Будет временно использован системный язык по умолчанию. Перейдите в диалог &lt;b&gt;Настройки&lt;/b&gt;, который можно открыть из меню &lt;b&gt;Файл&lt;/b&gt; менеджера HevelVIRT, и выберите один из существующих языков на странице &lt;b&gt;Язык&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Не удалось загрузить файл локализации &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Будет временно использован встроенный язык (Английский). Перейдите в диалог &lt;b&gt;Настройки&lt;/b&gt;, который можно открыть из меню &lt;b&gt;Файл&lt;/b&gt; менеджера VirtualBox, и выберите один из существующих языков на странице &lt;b&gt;Язык&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Не удалось загрузить файл локализации &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Будет временно использован встроенный язык (Английский). Перейдите в диалог &lt;b&gt;Настройки&lt;/b&gt;, который можно открыть из меню &lt;b&gt;Файл&lt;/b&gt; менеджера HevelVIRT, и выберите один из существующих языков на странице &lt;b&gt;Язык&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>There is no virtual machine with the identifier &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -8296,7 +8296,7 @@
     </message>
     <message>
         <source>Failed to set the global VirtualBox extra data for key &lt;i&gt;%1&lt;/i&gt; to value &lt;i&gt;{%2}&lt;/i&gt;.</source>
-        <translation>Не удалось задать глобальной внутренней переменной VirtualBox с ключём &lt;i&gt;%1&lt;/i&gt; значение &lt;i&gt;{%2}&lt;/i&gt;.</translation>
+        <translation>Не удалось задать глобальной внутренней переменной HevelVIRT с ключём &lt;i&gt;%1&lt;/i&gt; значение &lt;i&gt;{%2}&lt;/i&gt;.</translation>
     </message>
     <message>
         <source>Failed to set the extra data for key &lt;i&gt;%1&lt;/i&gt; of machine &lt;i&gt;%2&lt;/i&gt; to value &lt;i&gt;{%3}&lt;/i&gt;.</source>
@@ -8340,7 +8340,7 @@
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Выпущена новая версия программы VirtualBox! Версия &lt;b&gt;%1&lt;/b&gt; доступна на сайте &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Вы можете скачать эту версию, используя следующую прямую ссылку: &lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Выпущена новая версия программы HevelVIRT! Версия &lt;b&gt;%1&lt;/b&gt; доступна на сайте &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Вы можете скачать эту версию, используя следующую прямую ссылку: &lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Drag and drop operation from guest to host failed.</source>
@@ -8360,7 +8360,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot will cause the state information saved in it to be lost, and storage data spread over several image files that VirtualBox has created together with the snapshot will be merged into one file. This can be a lengthy process, and the information in the snapshot cannot be recovered.&lt;/p&gt;&lt;/p&gt;Are you sure you want to delete the selected snapshot &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;При удалении снимка информация о состоянии машины, хранящаяся в данном снимке, будет уничтожена, а данные, хранящиеся в файлах, созданных VirtualBox при создании снимка, будут объединены в один файл. Данный процесс может занять некоторое время, а информация хранящаяся в снимке не может быть в последствии восстановлена.&lt;/p&gt;&lt;/p&gt;Вы уверены, что хотите удалить выбранный снимок &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;При удалении снимка информация о состоянии машины, хранящаяся в данном снимке, будет уничтожена, а данные, хранящиеся в файлах, созданных HevelVIRT при создании снимка, будут объединены в один файл. Данный процесс может занять некоторое время, а информация хранящаяся в снимке не может быть в последствии восстановлена.&lt;/p&gt;&lt;/p&gt;Вы уверены, что хотите удалить выбранный снимок &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot %1 will temporarily need more storage space. In the worst case the size of image %2 will grow by %3, however on this filesystem there is only %4 free.&lt;/p&gt;&lt;p&gt;Running out of storage space during the merge operation can result in corruption of the image and the VM configuration, i.e. loss of the VM and its data.&lt;/p&gt;&lt;p&gt;You may continue with deleting the snapshot at your own risk.&lt;/p&gt;</source>
@@ -8408,7 +8408,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to acquire the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Не удалось получить COM-объект VirtualBox.&lt;/p&gt;&lt;p&gt;Работа приложения будет завершена.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Не удалось получить COM-объект HevelVIRT.&lt;/p&gt;&lt;p&gt;Работа приложения будет завершена.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -8461,7 +8461,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to install a VirtualBox extension pack. Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Вы собираетесь установить плагин VirtualBox. Плагины дополняют функциональность VirtualBox и могут представлять собой системные программы потенциально опасные для вашей системы. Пожалуйста ознакомьтесь с описанием данного плагина и продолжайте лишь в том случае, если вы получили плагин из достоверного источника.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Имя:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Версия:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Описание:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Вы собираетесь установить плагин HevelVIRT. Плагины дополняют функциональность HevelVIRT и могут представлять собой системные программы потенциально опасные для вашей системы. Пожалуйста ознакомьтесь с описанием данного плагина и продолжайте лишь в том случае, если вы получили плагин из достоверного источника.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Имя:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Версия:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Описание:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;An older version of the extension pack is already installed, would you like to upgrade? &lt;p&gt;%1&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;New Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Current Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%5&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
@@ -8505,7 +8505,7 @@
     </message>
     <message>
         <source>&lt;b&gt;%1&lt;/b&gt; is an option for the VirtualBox VM runner (VirtualBoxVM) application, not the VirtualBox Manager.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; является опцией исполняемого файла машины VirtualBox (VirtualBoxVM), а не мнеджера VirtualBox.</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; является опцией исполняемого файла машины HevelVIRT (VirtualBoxVM), а не мнеджера HevelVIRT.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You must specify a machine to start, using the command line.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
@@ -8514,7 +8514,7 @@
     </message>
     <message>
         <source>&lt;tr&gt;&lt;td&gt;Usage: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Starts the VirtualBox virtual machine with the given name or unique identifier (UUID).&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Пример: VirtualBoxVM --startvm &amp;lt;имя|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Запускает виртуальную машину VirtualBox с заданным именем или уникальным идентификатором (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td&gt;Пример: VirtualBoxVM --startvm &amp;lt;имя|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Запускает виртуальную машину HevelVIRT с заданным именем или уникальным идентификатором (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The changes you requested require this disk to be released from the machines it is attached to.&lt;/p&gt;&lt;p&gt;Are you sure you want to release the disk image file &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;?&lt;/p&gt;&lt;p&gt;This will detach it from the following virtual machine(s): &lt;b&gt;%2&lt;/b&gt;.&lt;/p&gt;</source>
@@ -8554,7 +8554,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Do you want to import cloud profiles from external files?&lt;/p&gt;&lt;p&gt;VirtualBox cloud profiles will be overwritten and their data will be lost.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Вы хотите импортировать облачные профили из внешних файлов?&lt;/p&gt;&lt;p&gt;Текущие облачные профили VirtualBox будут перезаписаны и их данные будут утеряны.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Вы хотите импортировать облачные профили из внешних файлов?&lt;/p&gt;&lt;p&gt;Текущие облачные профили HevelVIRT будут перезаписаны и их данные будут утеряны.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Import</source>
@@ -8909,11 +8909,11 @@
     </message>
     <message>
         <source>VirtualBox failure ...</source>
-        <translation>Ошибка VirtualBox ...</translation>
+        <translation>Ошибка HevelVIRT ...</translation>
     </message>
     <message>
         <source>Failed to acquire VirtualBox parameter.</source>
-        <translation>Не удалось получить параметр VirtualBox.</translation>
+        <translation>Не удалось получить параметр HevelVIRT.</translation>
     </message>
     <message>
         <source>Appliance failure ...</source>
@@ -9447,23 +9447,23 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox User Guide&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Не удалось найти &lt;b&gt;Руководство Пользователя VirtualBox&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Скачать этот файл из сети Интернет?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Не удалось найти &lt;b&gt;Руководство Пользователя HevelVIRT&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Скачать этот файл из сети Интернет?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox User Guide&lt;/b&gt; from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Вы уверены, что хотите загрузить &lt;b&gt;Руководство пользователя VirtualBox&lt;/b&gt;, находящееся по адресу &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (размер %2 байт)?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Вы уверены, что хотите загрузить &lt;b&gt;Руководство пользователя HevelVIRT&lt;/b&gt;, находящееся по адресу &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (размер %2 байт)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Guide has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Руководство Пользователя VirtualBox было успешно загружено с сетевого адреса &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt;, но не может быть сохранено локально по адресу &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Пожалуйста выберите иное место для этого файла.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Руководство Пользователя HevelVIRT было успешно загружено с сетевого адреса &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt;, но не может быть сохранено локально по адресу &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Пожалуйста выберите иное место для этого файла.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the &apos;vboxusers&apos; group.  Please see the user guide for a more detailed explanation</source>
-        <translation>В данный момент VirtualBox не может использовать устройства USB.  Вы можете это исправить, добавив текущего пользователя в группу &apos;vboxusers&apos;. Для получения более детальных объяснений следуйте указаниям руководства пользователя</translation>
+        <translation>В данный момент HevelVIRT не может использовать устройства USB.  Вы можете это исправить, добавив текущего пользователя в группу &apos;vboxusers&apos;. Для получения более детальных объяснений следуйте указаниям руководства пользователя</translation>
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by allowing your user to access the &apos;usbfs&apos; folder and files.  Please see the user guide for a more detailed explanation</source>
-        <translation>В данный момент VirtualBox не может использовать устройства USB.  Вы можете это исправить, открыв текущему пользователю доступ к файлам и папкам &apos;usbfs&apos;. Для получения более детальных объяснений следуйте указаниям руководства пользователя</translation>
+        <translation>В данный момент HevelVIRT не может использовать устройства USB.  Вы можете это исправить, открыв текущему пользователю доступ к файлам и папкам &apos;usbfs&apos;. Для получения более детальных объяснений следуйте указаниям руководства пользователя</translation>
     </message>
     <message>
         <source>User guide downloaded ...</source>
@@ -9471,7 +9471,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Guide has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Руководство Пользователя VirtualBox было успешно загружено с сетевого адреса &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; и сохранено локально по адресу &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Руководство Пользователя HevelVIRT было успешно загружено с сетевого адреса &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; и сохранено локально по адресу &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Platform failure ...</source>
@@ -9979,7 +9979,7 @@
     </message>
     <message>
         <source>Virtual network adapter on the host system that traffic to and from this network card will go through. You can create and remove adapters using the Network Manager tool in the virtual machine manager window.</source>
-        <translation>Виртуальный сетевой адаптер основной системы, через который пойдёт трафик данной сетевой карты. Вы можете добавлять и удалять виртуальные сетевые адаптеры в окне Менеджера сетей VirtualBox.</translation>
+        <translation>Виртуальный сетевой адаптер основной системы, через который пойдёт трафик данной сетевой карты. Вы можете добавлять и удалять виртуальные сетевые адаптеры в окне Менеджера сетей HevelVIRT.</translation>
     </message>
     <message>
         <source>Driver to be used with this network card</source>
@@ -9987,15 +9987,15 @@
     </message>
     <message>
         <source>Name of the NAT network that this network card will be connected to. You can create and remove networks using the Network Manager tool in the virtual machine manager window.</source>
-        <translation>Имя NAT сети, к которой будет подключена данная сетевая карта. Вы можете создавать и удалять такие сети в окне Менеджера сетей VirtualBox.</translation>
+        <translation>Имя NAT сети, к которой будет подключена данная сетевая карта. Вы можете создавать и удалять такие сети в окне Менеджера сетей HevelVIRT.</translation>
     </message>
     <message>
         <source>(experimental) Name of the cloud network that this network card will be connected to. You can add and remove networks using the Network Manager tool in the virtual machine manager window.</source>
-        <translation>(экспериментально) Имя облачной сети, к которой будет подключена данная сетевая карта. Вы можете создавать и удалять облачные сети в окне Менеджера сетей VirtualBox.</translation>
+        <translation>(экспериментально) Имя облачной сети, к которой будет подключена данная сетевая карта. Вы можете создавать и удалять облачные сети в окне Менеджера сетей HevelVIRT.</translation>
     </message>
     <message>
         <source>Name of the host-only network that this network card will be connected to. You can add and remove networks using the Network Manager tool in the virtual machine manager window.</source>
-        <translation>Имя виртуальной сети, к которой будет подключена данная сетевая карта. Вы можете создавать и удалять такие сети в окне Менеджера сетей VirtualBox.</translation>
+        <translation>Имя виртуальной сети, к которой будет подключена данная сетевая карта. Вы можете создавать и удалять такие сети в окне Менеджера сетей HevelVIRT.</translation>
     </message>
 </context>
 <context>
@@ -10010,7 +10010,7 @@
     </message>
     <message>
         <source>Virtual network adapter type. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation>Тип виртуального сетевого адаптера. В зависимости от выбранного значения, VirtualBox обеспечит виртуальную машину соответствующим сетевым устройством.</translation>
+        <translation>Тип виртуального сетевого адаптера. В зависимости от выбранного значения, HevelVIRT обеспечит виртуальную машину соответствующим сетевым устройством.</translation>
     </message>
     <message>
         <source>&amp;Promiscuous Mode</source>
@@ -11070,15 +11070,15 @@
     </message>
     <message>
         <source>VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>VirtualBox будет пытаться автоматически определить настройки для работы с прокси-сервером в целях проверки обновлений и загрузки Дополнений гостевой ОС</translation>
+        <translation>HevelVIRT будет пытаться автоматически определить настройки для работы с прокси-сервером в целях проверки обновлений и загрузки Дополнений гостевой ОС</translation>
     </message>
     <message>
         <source>VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>VirtualBox будет использовать прямое Интернет соединение в целях проверки обновлений и загрузки Дополнений гостевой ОС</translation>
+        <translation>HevelVIRT будет использовать прямое Интернет соединение в целях проверки обновлений и загрузки Дополнений гостевой ОС</translation>
     </message>
     <message>
         <source>VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates</source>
-        <translation>VirtualBox будет использовать данные настройки для работы с прокси-сервером в целях проверки обновлений и загрузки Дополнений гостевой ОС</translation>
+        <translation>HevelVIRT будет использовать данные настройки для работы с прокси-сервером в целях проверки обновлений и загрузки Дополнений гостевой ОС</translation>
     </message>
     <message>
         <source>&amp;URL</source>
@@ -11132,7 +11132,7 @@
     </message>
     <message>
         <source>VirtualBox will record the virtual machine session as a video file</source>
-        <translation>VirtualBox будет записывать сессию виртуальной машины в видео файл</translation>
+        <translation>HevelVIRT будет записывать сессию виртуальной машины в видео файл</translation>
     </message>
     <message>
         <source>Recording &amp;Mode</source>
@@ -11148,7 +11148,7 @@
     </message>
     <message>
         <source>The filename VirtualBox uses to save the recorded content</source>
-        <translation>Имя файла, используемого VirtualBox для хранения записанного контента</translation>
+        <translation>Имя файла, используемого HevelVIRT для хранения записанного контента</translation>
     </message>
     <message>
         <source>Frame Si&amp;ze</source>
@@ -11503,7 +11503,7 @@
     <name>UIShortcutConfigurationEditor</name>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation>VirtualBox &amp;Менеджер</translation>
+        <translation>HevelVIRT &amp;Менеджер</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -12458,7 +12458,7 @@
     <name>UIToolsView</name>
     <message>
         <source>Contains a list of VirtualBox tools.</source>
-        <translation>Содержит список инструментов VirtualBox.</translation>
+        <translation>Содержит список инструментов HevelVIRT.</translation>
     </message>
 </context>
 <context>
@@ -12944,23 +12944,23 @@
     </message>
     <message>
         <source>Notify about stable updates to VirtualBox</source>
-        <translation>Информировать лишь о стабильных релизных версиях VirtualBox</translation>
+        <translation>Информировать лишь о стабильных релизных версиях HevelVIRT</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases</source>
-        <translation>Информировать о всех релизных версиях VirtualBox</translation>
+        <translation>Информировать о всех релизных версиях HevelVIRT</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases and pre-release versions of VirtualBox</source>
-        <translation>Информировать о всех релизных и пре-релизных версиях VirtualBox</translation>
+        <translation>Информировать о всех релизных и пре-релизных версиях HevelVIRT</translation>
     </message>
     <message>
         <source>Notify about all new VirtualBox releases, pre-release versions and testing builds of VirtualBox.</source>
-        <translation>Информировать о всех релизных, пре-релизных и тестовых версиях VirtualBox</translation>
+        <translation>Информировать о всех релизных, пре-релизных и тестовых версиях HevelVIRT</translation>
     </message>
     <message>
         <source>Periodically connect to the VirtualBox website and check whether a new VirtualBox version is available</source>
-        <translation>Периодически подключаться к веб-сайту VirtualBox и проверять наличие новой версии</translation>
+        <translation>Периодически подключаться к веб-сайту HevelVIRT и проверять наличие новой версии</translation>
     </message>
     <message>
         <source>&amp;Once per</source>
@@ -13204,7 +13204,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Close the virtual machine windows but keep the virtual machine running.&lt;/p&gt;&lt;p&gt;You can use the VirtualBox Manager to return to running the virtual machine in a window.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Закрыть графический интерфейс виртуальной машины, но продолжать её работу в фоновом режиме.&lt;/p&gt;&lt;p&gt;Для возврата к графическому интерфейсу этой машины вы можете использовать VirtualBox Менеджер.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Закрыть графический интерфейс виртуальной машины, но продолжать её работу в фоновом режиме.&lt;/p&gt;&lt;p&gt;Для возврата к графическому интерфейсу этой машины вы можете использовать HevelVIRT Менеджер.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Sends the ACPI power button press event to the virtual machine.&lt;/p&gt;&lt;p&gt;Normally, the guest operating system running inside the virtual machine will detect this event and perform a clean shutdown procedure. This is a recommended way to turn off the virtual machine because all applications running inside it will get a chance to save their data and state.&lt;/p&gt;&lt;p&gt;If the machine doesn&apos;t respond to this action then the guest operating system may be misconfigured or doesn&apos;t understand ACPI power button events at all. In this case you should select the &lt;b&gt;Power off the machine&lt;/b&gt; action to stop virtual machine execution.&lt;/p&gt;</source>
@@ -13633,7 +13633,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation>Сохранить журнал VirtualBox как</translation>
+        <translation>Сохранить журнал HevelVIRT как</translation>
     </message>
     <message>
         <source>Go to the next bookmark</source>
@@ -14599,7 +14599,7 @@
     </message>
     <message>
         <source>Please choose a file to import the virtual appliance from.  VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF).  To continue, select the file to import below.</source>
-        <translation>Пожалуйста, выберите файл для импорта конфигурации.  VirtualBox в данный момент поддерживает импорт конфигураций, сохранённых в Открытом Формате Виртуализации (OVF).  Выберите файл, чтобы продолжить.</translation>
+        <translation>Пожалуйста, выберите файл для импорта конфигурации.  HevelVIRT в данный момент поддерживает импорт конфигураций, сохранённых в Открытом Формате Виртуализации (OVF).  Выберите файл, чтобы продолжить.</translation>
     </message>
     <message>
         <source>Selects cloud profile.</source>
@@ -14872,7 +14872,7 @@
     </message>
     <message>
         <source>Install the VirtualBox Guest Additions on the guest OS</source>
-        <translation>Установить дополнения VirtualBox в гостевую ОС</translation>
+        <translation>Установить дополнения HevelVIRT в гостевую ОС</translation>
     </message>
     <message>
         <source>OS Installation Options</source>
@@ -14908,7 +14908,7 @@
     </message>
     <message>
         <source>VirtualBox can&apos;t install an OS from the selected ISO. OS cannot be determined, the guest OS will need to be installed manually.</source>
-        <translation>VirtualBox не может установить ОС с выбранного ISO. Не удалось опознать ОС, необходимо установить гостевую ОС вручную.</translation>
+        <translation>HevelVIRT не может установить ОС с выбранного ISO. Не удалось опознать ОС, необходимо установить гостевую ОС вручную.</translation>
     </message>
     <message>
         <source>This OS can&apos;t be installed using Unattended Installation. The installation needs to be done manually.</source>
@@ -14916,7 +14916,7 @@
     </message>
     <message>
         <source>VirtualBox will install the OS using an unattended installation when the VM is created. Supply the required information in the following steps.</source>
-        <translation>В момент создания ВМ VirtualBox установит ОС в автоматическом режиме. Предоставьте необходимую информацию далее.</translation>
+        <translation>В момент создания ВМ HevelVIRT установит ОС в автоматическом режиме. Предоставьте необходимую информацию далее.</translation>
     </message>
     <message>
         <source>Virtual machine name cannot be empty</source>
@@ -15055,11 +15055,11 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox - О программе</translation>
+        <translation>HevelVIRT - О программе</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>Графический интерфейс VirtualBox</translation>
+        <translation>Графический интерфейс HevelVIRT</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -15078,7 +15078,7 @@
     </message>
     <message>
         <source>VirtualBox License</source>
-        <translation>Лицензия VirtualBox</translation>
+        <translation>Лицензия HevelVIRT</translation>
     </message>
 </context>
 </TS>

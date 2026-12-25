@@ -41,7 +41,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - შეცდომა %1-ში</translation>
+        <translation>HevelVIRT - შეცდომა %1-ში</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>სცადეთ თავიდან დააყენოთ VirtualBox-ი.</translation>
+        <translation>სცადეთ თავიდან დააყენოთ HevelVIRT-ი.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - გაშვების შეცდომა</translation>
+        <translation>HevelVIRT - გაშვების შეცდომა</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -73,7 +73,7 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>VirtualBox-ის ბირთვის მოდულები არ ემთხვევა VirtualBox-ის ამ ვერსიას. როგორც ჩანს, დაყენება მხოლოდ ნაწილობრივ იყო წარმატებული. სცადეთ სრულად წაშალოთ და თავიდან დააყენოთ VirtualBox-ი.</translation>
+        <translation>HevelVIRT-ის ბირთვის მოდულები არ ემთხვევა HevelVIRT-ის ამ ვერსიას. როგორც ჩანს, დაყენება მხოლოდ ნაწილობრივ იყო წარმატებული. სცადეთ სრულად წაშალოთ და თავიდან დააყენოთ HevelVIRT-ი.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.</source>
@@ -301,7 +301,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>&amp;VirtualBox</translation>
+        <translation>&amp;HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -341,11 +341,11 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation>&amp;VirtualBox-ის ვებსაიტი...</translation>
+        <translation>&amp;HevelVIRT-ის ვებსაიტი...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>ბრაუზერის გახსნა და VirtualBox-ის ვებგვერდზე გადასვლა</translation>
+        <translation>ბრაუზერის გახსნა და HevelVIRT-ის ვებგვერდზე გადასვლა</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Bug Tracker...</source>
@@ -353,7 +353,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product bug tracker</source>
-        <translation>ბრაუზერის გახსნა და VirtualBox-ის შეცდომების გვერდზე გადასვლა</translation>
+        <translation>ბრაუზერის გახსნა და HevelVIRT-ის შეცდომების გვერდზე გადასვლა</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Forums...</source>
@@ -361,7 +361,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product forums</source>
-        <translation>ბრაუზერის გახსნა და VirtualBox-ის ფორუმზე გადასვლა</translation>
+        <translation>ბრაუზერის გახსნა და HevelVIRT-ის ფორუმზე გადასვლა</translation>
     </message>
     <message>
         <source>&amp;Oracle Web Site...</source>
@@ -385,7 +385,7 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation>VirtualBox-ის ახალი ვერსიის შემოწმება</translation>
+        <translation>HevelVIRT-ის ახალი ვერსიის შემოწმება</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
@@ -608,7 +608,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation>VirtualBox-ის ერთი ან მეტი ვირტუალური მანქანის შეკუმშულად გატანა</translation>
+        <translation>HevelVIRT-ის ერთი ან მეტი ვირტუალური მანქანის შეკუმშულად გატანა</translation>
     </message>
     <message>
         <source>E&amp;xtra Data Manager...</source>
@@ -2179,7 +2179,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox user manual</source>
-        <translation type="vanished">ბრაუზერის გახსნა და VirtualBox-ის მომხმარებლის სახელმძღვანელოზე გადასვლა</translation>
+        <translation type="vanished">ბრაუზერის გახსნა და HevelVIRT-ის მომხმარებლის სახელმძღვანელოზე გადასვლა</translation>
     </message>
     <message>
         <source>Remove all inaccessible media</source>
@@ -2215,7 +2215,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox user guide</source>
-        <translation>ბრაუზერის გახსნა და VirtualBox-ის მომხმარებლის სახელმძღვანელოზე გადასვლა</translation>
+        <translation>ბრაუზერის გახსნა და HevelVIRT-ის მომხმარებლის სახელმძღვანელოზე გადასვლა</translation>
     </message>
     <message>
         <source>&amp;Preferences</source>
@@ -2590,12 +2590,12 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
         <comment>global preferences dialog name</comment>
-        <translation>VirtualBox - მორგება</translation>
+        <translation>HevelVIRT - მორგება</translation>
     </message>
 </context>
 <context>
@@ -4641,7 +4641,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation>VDI (VirtualBox-ის დისკის გამოსახულება)</translation>
+        <translation>VDI (HevelVIRT-ის დისკის გამოსახულება)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -6103,7 +6103,7 @@
     <name>UIDownloaderExtensionPack</name>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>VirtualBox-ის გაფართოების პაკეტი</translation>
+        <translation>HevelVIRT-ის გაფართოების პაკეტი</translation>
     </message>
     <message>
         <source>Select folder to save %1 to</source>
@@ -6114,7 +6114,7 @@
     <name>UIDownloaderGuestAdditions</name>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation>VirtualBox-ის სტუმრის დამატებები</translation>
+        <translation>HevelVIRT-ის სტუმრის დამატებები</translation>
     </message>
     <message>
         <source>Select folder to save Guest Additions image to</source>
@@ -6133,7 +6133,7 @@
     </message>
     <message>
         <source>VirtualBox User Guide</source>
-        <translation>VirtualBox-ის მომხმარებლის სახელმძღვანელო</translation>
+        <translation>HevelVIRT-ის მომხმარებლის სახელმძღვანელო</translation>
     </message>
     <message>
         <source>Select folder to save User Guide to</source>
@@ -6996,7 +6996,7 @@
     <name>UIHelpBrowserWidget</name>
     <message>
         <source>Oracle VM VirtualBox User Manual</source>
-        <translation type="vanished">Oracle VM VirtualBox -ის მომხმარებლის სახელმძღვანელო</translation>
+        <translation type="vanished">Oracle VM HevelVIRT -ის მომხმარებლის სახელმძღვანელო</translation>
     </message>
     <message>
         <source>Copy Selected Text</source>
@@ -8937,31 +8937,31 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - ინფორმაცია</translation>
+        <translation>HevelVIRT - ინფორმაცია</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - კითხვა</translation>
+        <translation>HevelVIRT - კითხვა</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - გაფრთხილება</translation>
+        <translation>HevelVIRT - გაფრთხილება</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - შეცდომა</translation>
+        <translation>HevelVIRT - შეცდომა</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - კრიტიკული შეცდომა</translation>
+        <translation>HevelVIRT - კრიტიკული შეცდომა</translation>
     </message>
     <message>
         <source>&lt;b&gt;%1&lt;/b&gt; is an option for the VirtualBox VM runner (VirtualBoxVM) application, not the VirtualBox Manager.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; პარამეტრია VirtualBox-ის ვმ-ის გამშვებისთვის (VirtualBoxVM) და არა VirtualBox Manager-სთვის.</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; პარამეტრია HevelVIRT-ის ვმ-ის გამშვებისთვის (VirtualBoxVM) და არა HevelVIRT Manager-სთვის.</translation>
     </message>
     <message>
         <source>You seem to have the USBFS filesystem mounted at /sys/bus/usb/drivers. We strongly recommend that you change this, as it is a severe mis-configuration of your system which could cause USB devices to fail in unexpected ways.</source>
@@ -8978,7 +8978,7 @@
     </message>
     <message>
         <source>&lt;tr&gt;&lt;td&gt;Usage: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Starts the VirtualBox virtual machine with the given name or unique identifier (UUID).&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;გამოყენება: VirtualBoxVM --startvm &amp;lt;სახელი|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;VirtualBox-ის მითითებული სახელის ან UUID-ის მქონე ვირტუალური მანქანის გაშვება.&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td&gt;გამოყენება: VirtualBoxVM --startvm &amp;lt;სახელი|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;HevelVIRT-ის მითითებული სახელის ან UUID-ის მქონე ვირტუალური მანქანის გაშვება.&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
@@ -9191,7 +9191,7 @@
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>VirtualBox-ის გლობალური თვისებების დაყენების შეცდომა.</translation>
+        <translation>HevelVIRT-ის გლობალური თვისებების დაყენების შეცდომა.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -9550,7 +9550,7 @@
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>თქვენ უკვე გაქვთ გაშვებული VirtualBox-ის უკანასკნელი ვერსია.</translation>
+        <translation>თქვენ უკვე გაქვთ გაშვებული HevelVIRT-ის უკანასკნელი ვერსია.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have version %1 of the &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; installed.&lt;/p&gt;&lt;p&gt;You should download and install version %3 of this extension pack from Oracle!&lt;/p&gt;</source>
@@ -10141,11 +10141,11 @@
     </message>
     <message>
         <source>VirtualBox failure ...</source>
-        <translation>VirtualBox -ის ავარია ...</translation>
+        <translation>HevelVIRT -ის ავარია ...</translation>
     </message>
     <message>
         <source>Failed to acquire VirtualBox parameter.</source>
-        <translation>VirtualBox-ის პარამეტრების მიღების შეცდომა.</translation>
+        <translation>HevelVIRT-ის პარამეტრების მიღების შეცდომა.</translation>
     </message>
     <message>
         <source>Appliance failure ...</source>
@@ -12606,7 +12606,7 @@
     </message>
     <message>
         <source>The filename VirtualBox uses to save the recorded content</source>
-        <translation>ფაილის სახელი, რომელსაც VirtualBox იყენებს ჩაწერილი შემცველობის შესანახად</translation>
+        <translation>ფაილის სახელი, რომელსაც HevelVIRT იყენებს ჩაწერილი შემცველობის შესანახად</translation>
     </message>
     <message>
         <source>Frame Si&amp;ze</source>
@@ -12873,7 +12873,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="vanished">VirtualBox - %1</translation>
+        <translation type="vanished">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Interface</source>
@@ -13146,7 +13146,7 @@
     <name>UIShortcutConfigurationEditor</name>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation>&amp;VirtualBox-ის მმართველი</translation>
+        <translation>&amp;HevelVIRT-ის მმართველი</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -14264,7 +14264,7 @@
     <name>UIToolsView</name>
     <message>
         <source>Contains a list of VirtualBox tools.</source>
-        <translation>შეიცავს VirtualBox-ის ხელსაწყოების სიას.</translation>
+        <translation>შეიცავს HevelVIRT-ის ხელსაწყოების სიას.</translation>
     </message>
 </context>
 <context>
@@ -15583,7 +15583,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation>VirtualBox-ის ჟურნალის შენახვა, როგორც</translation>
+        <translation>HevelVIRT-ის ჟურნალის შენახვა, როგორც</translation>
     </message>
     <message>
         <source>Go to the next bookmark</source>
@@ -17209,7 +17209,7 @@
     </message>
     <message>
         <source>The ISO file to install the VirtualBox Guest Additions</source>
-        <translation>ISO ფაილი VirtualBox-ის სტუმრის დამატებების დასაყენებლად</translation>
+        <translation>ISO ფაილი HevelVIRT-ის სტუმრის დამატებების დასაყენებლად</translation>
     </message>
     <message>
         <source>Guest &amp;Additions ISO Image:</source>
@@ -17221,7 +17221,7 @@
     </message>
     <message>
         <source>Install the VirtualBox Guest Additions on the guest OS</source>
-        <translation>VirtualBox-ის სტუმრის დამატებების დაყენება სტუმარ ოპერაციულ სისტემაზე</translation>
+        <translation>HevelVIRT-ის სტუმრის დამატებების დაყენება სტუმარ ოპერაციულ სისტემაზე</translation>
     </message>
     <message>
         <source>OS Installation Options</source>
@@ -17417,11 +17417,11 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox-ის შესახებ</translation>
+        <translation>HevelVIRT-ის შესახებ</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>VirtualBox-ის მომხმარებლის გრაფიკული ინტერფეისი</translation>
+        <translation>HevelVIRT-ის მომხმარებლის გრაფიკული ინტერფეისი</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -17432,7 +17432,7 @@
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>VirtualBox-ის ლიცენზია</translation>
+        <translation>HevelVIRT-ის ლიცენზია</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>

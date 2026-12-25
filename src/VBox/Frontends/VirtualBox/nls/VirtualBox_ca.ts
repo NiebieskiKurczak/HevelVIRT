@@ -41,7 +41,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - Error en %1</translation>
+        <translation>HevelVIRT - Error en %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>Proveu d&apos;instal·lar el VirtualBox de nou.</translation>
+        <translation>Proveu d&apos;instal·lar el HevelVIRT de nou.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - Error d&apos;execució</translation>
+        <translation>HevelVIRT - Error d&apos;execució</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -73,7 +73,7 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>Els mòduls del nucli del VirtualBox no coincideixen amb aquesta versió del VirtualBox. La instal·lació no s&apos;ha completat. Proveu desinstal·lant i tornant a instal·lar el VirtualBox.</translation>
+        <translation>Els mòduls del nucli del HevelVIRT no coincideixen amb aquesta versió del HevelVIRT. La instal·lació no s&apos;ha completat. Proveu desinstal·lant i tornant a instal·lar el HevelVIRT.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.</source>
@@ -81,11 +81,11 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver is either not loaded or not set up correctly. Please try setting it up again by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.&lt;br/&gt;&lt;br/&gt;If your system has EFI Secure Boot enabled you may also need to sign the kernel modules (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) before you can load them. Please see your Linux system&apos;s documentation for more information.</source>
-        <translation>El controlador del nucli Linux del VirtualBox no s&apos;ha llegit o no s&apos;ha configurat correctament. Si us plau, assageu de reconfigurar-lo executant&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;com a root.&lt;br/&gt;&lt;br/&gt;Si el vostre sistema té activada l&apos;arrencada segura EFI, potser caldrà que signeu els mòduls del nucli (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) abans de poder-los llegir. Si us plau, llegiu-vos la documentació del vostre sistema Linux per a més informació.</translation>
+        <translation>El controlador del nucli Linux del HevelVIRT no s&apos;ha llegit o no s&apos;ha configurat correctament. Si us plau, assageu de reconfigurar-lo executant&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;com a root.&lt;br/&gt;&lt;br/&gt;Si el vostre sistema té activada l&apos;arrencada segura EFI, potser caldrà que signeu els mòduls del nucli (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) abans de poder-los llegir. Si us plau, llegiu-vos la documentació del vostre sistema Linux per a més informació.</translation>
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;may correct this. Make sure that you are not mixing builds of VirtualBox from different sources.</source>
-        <translation>El controlador dels mòduls del nucli del VirtualBox no coincideix amb aquesta versió del VirtualBox. La instal·lació del VirtualBox sembla que ha fallat. Executant&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;potser ho esmena. Assegureu-vos de no barrejar versions diferents del VirtualBox, provinents de fonts diferents.</translation>
+        <translation>El controlador dels mòduls del nucli del HevelVIRT no coincideix amb aquesta versió del HevelVIRT. La instal·lació del HevelVIRT sembla que ha fallat. Executant&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;potser ho esmena. Assegureu-vos de no barrejar versions diferents del HevelVIRT, provinents de fonts diferents.</translation>
     </message>
     <message>
         <source>This VirtualBox application was built for a different CPU architecture (&lt;b&gt;%1&lt;/b&gt;) than the host (&lt;b&gt;%2&lt;/b&gt;). Please reinstall.</source>
@@ -309,7 +309,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>&amp;VirtualBox</translation>
+        <translation>&amp;HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -349,19 +349,19 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation>Lloc web del &amp;VirtualBox...</translation>
+        <translation>Lloc web del &amp;HevelVIRT...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>Obre el navegador i vés al lloc web del producte VirtualBox</translation>
+        <translation>Obre el navegador i vés al lloc web del producte HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Bug Tracker...</source>
-        <translation>Seguiment d&apos;errors del &amp;VirtualBox...</translation>
+        <translation>Seguiment d&apos;errors del &amp;HevelVIRT...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product bug tracker</source>
-        <translation>Obre el navegador i va al web de seguiments d&apos;errors del VirtualBox</translation>
+        <translation>Obre el navegador i va al web de seguiments d&apos;errors del HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Forums...</source>
@@ -401,11 +401,11 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation>Comprova si hi ha una nova versió del VirtualBox</translation>
+        <translation>Comprova si hi ha una nova versió del HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation>&amp;Quant al VirtualBox...</translation>
+        <translation>&amp;Quant al HevelVIRT...</translation>
     </message>
     <message>
         <source>Display a window with product information</source>
@@ -640,7 +640,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation>Importa una aplicació virtual al VirtualBox</translation>
+        <translation>Importa una aplicació virtual al HevelVIRT</translation>
     </message>
     <message>
         <source>Export</source>
@@ -652,7 +652,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation>Exporta una aplicació virtual d&apos;una màquina virtual del VirtualBox</translation>
+        <translation>Exporta una aplicació virtual d&apos;una màquina virtual del HevelVIRT</translation>
     </message>
     <message>
         <source>E&amp;xtra Data Manager...</source>
@@ -856,7 +856,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Finder</source>
-        <translation>Mostra els fitxers de definició de la màquina VirtualBox al Finder</translation>
+        <translation>Mostra els fitxers de definició de la màquina HevelVIRT al Finder</translation>
     </message>
     <message>
         <source>S&amp;how in Explorer</source>
@@ -864,7 +864,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Explorer</source>
-        <translation>Mostra els fitxers de definició de la màquina VirtualBox a l&apos;Explorer</translation>
+        <translation>Mostra els fitxers de definició de la màquina HevelVIRT a l&apos;Explorer</translation>
     </message>
     <message>
         <source>S&amp;how in File Manager</source>
@@ -872,7 +872,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in the File Manager</source>
-        <translation>Mostra els fitxers de definició de la màquina VirtualBox al gestor de fitxers</translation>
+        <translation>Mostra els fitxers de definició de la màquina HevelVIRT al gestor de fitxers</translation>
     </message>
     <message>
         <source>Cr&amp;eate Alias on Desktop</source>
@@ -880,7 +880,7 @@
     </message>
     <message>
         <source>Create alias files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Crea fitxers d&apos;àlies per als fitxers de definició de màquina del VirtualBox a l&apos;escriptori</translation>
+        <translation>Crea fitxers d&apos;àlies per als fitxers de definició de màquina del HevelVIRT a l&apos;escriptori</translation>
     </message>
     <message>
         <source>Cr&amp;eate Shortcut on Desktop</source>
@@ -888,7 +888,7 @@
     </message>
     <message>
         <source>Create shortcut files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Crea fitxers de drecera a la definició de màquina del VirtualBox a l&apos;escriptori</translation>
+        <translation>Crea fitxers de drecera a la definició de màquina del HevelVIRT a l&apos;escriptori</translation>
     </message>
     <message>
         <source>&amp;Close</source>
@@ -2593,7 +2593,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
@@ -2941,7 +2941,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="obsolete">Selecciona el tipus de la targeta de so virtual. Segons aquest valor, el VirtualBox proveirà diferents dispositius de maquinari de so per al sistema client.</translation>
+        <translation type="obsolete">Selecciona el tipus de la targeta de so virtual. Segons aquest valor, el HevelVIRT proveirà diferents dispositius de maquinari de so per al sistema client.</translation>
     </message>
     <message>
         <source>Audio &amp;Controller</source>
@@ -4897,7 +4897,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation>VDI (VirtualBox Disk Image)</translation>
+        <translation>VDI (HevelVIRT Disk Image)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -6629,7 +6629,7 @@
     <name>UIDownloaderAdditions</name>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation type="vanished">VirtualBox Guest Additions</translation>
+        <translation type="vanished">HevelVIRT Guest Additions</translation>
     </message>
     <message>
         <source>Select folder to save Guest Additions image to</source>
@@ -6640,7 +6640,7 @@
     <name>UIDownloaderExtensionPack</name>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>Paquet d&apos;extensions del VirtualBox</translation>
+        <translation>Paquet d&apos;extensions del HevelVIRT</translation>
     </message>
     <message>
         <source>Select folder to save %1 to</source>
@@ -6651,7 +6651,7 @@
     <name>UIDownloaderGuestAdditions</name>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation type="unfinished">VirtualBox Guest Additions</translation>
+        <translation type="unfinished">HevelVIRT Guest Additions</translation>
     </message>
     <message>
         <source>Select folder to save Guest Additions image to</source>
@@ -6662,7 +6662,7 @@
     <name>UIDownloaderUserManual</name>
     <message>
         <source>VirtualBox User Manual</source>
-        <translation type="vanished">Manual de l&apos;usuari del VirtualBox</translation>
+        <translation type="vanished">Manual de l&apos;usuari del HevelVIRT</translation>
     </message>
     <message>
         <source>Select folder to save User Manual to</source>
@@ -7484,7 +7484,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Quan estigui seleccionat, el VirtualBox provarà de detectar automàticament els paràmetres del servidor intermediari de l&apos;amfitrió per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="obsolete">Quan estigui seleccionat, el HevelVIRT provarà de detectar automàticament els paràmetres del servidor intermediari de l&apos;amfitrió per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;Direct Connection to the Internet</source>
@@ -7492,7 +7492,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Quan estigui seleccionat, el VirtualBox utilitzarà la connexió a Internet directa per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="obsolete">Quan estigui seleccionat, el HevelVIRT utilitzarà la connexió a Internet directa per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;Manual Proxy Configuration</source>
@@ -7500,7 +7500,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Quan estigui seleccionat, el VirtualBox utilitzarà els paràmetres de servidor intermediari proveïts per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="obsolete">Quan estigui seleccionat, el HevelVIRT utilitzarà els paràmetres de servidor intermediari proveïts per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;URL:</source>
@@ -7687,7 +7687,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation type="vanished">Gestor del &amp;VirtualBox</translation>
+        <translation type="vanished">Gestor del &amp;HevelVIRT</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -7875,7 +7875,7 @@
     <name>UIGlobalSettingsProxy</name>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Quan estigui seleccionat, el VirtualBox provarà de detectar automàticament els paràmetres del servidor intermediari de l&apos;amfitrió per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="vanished">Quan estigui seleccionat, el HevelVIRT provarà de detectar automàticament els paràmetres del servidor intermediari de l&apos;amfitrió per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;Auto-detect Host Proxy Settings</source>
@@ -7883,7 +7883,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Quan estigui seleccionat, el VirtualBox utilitzarà la connexió a Internet directa per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="vanished">Quan estigui seleccionat, el HevelVIRT utilitzarà la connexió a Internet directa per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;Direct Connection to the Internet</source>
@@ -7891,7 +7891,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Quan estigui seleccionat, el VirtualBox utilitzarà els paràmetres de servidor intermediari proveïts per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="vanished">Quan estigui seleccionat, el HevelVIRT utilitzarà els paràmetres de servidor intermediari proveïts per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;Manual Proxy Configuration</source>
@@ -7922,7 +7922,7 @@
     <name>UIGlobalSettingsUpdate</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="vanished">Quan estigui marcat, l&apos;aplicació es connectarà periòdicament al web del VirtualBox per a comprovar si hi ha noves versions disponibles.</translation>
+        <translation type="vanished">Quan estigui marcat, l&apos;aplicació es connectarà periòdicament al web del HevelVIRT per a comprovar si hi ha noves versions disponibles.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -7942,7 +7942,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Choose this if you only wish to be notified about stable updates to VirtualBox.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Trieu això si voleu ser notificats sobre actualitzacions estables del VirtualBox.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Trieu això si voleu ser notificats sobre actualitzacions estables del HevelVIRT.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Stable Release Versions</source>
@@ -7950,7 +7950,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Choose this if you wish to be notified about all new VirtualBox releases.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Trieu això si voleu ser informats de noves versions publicades del VirtualBox.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Trieu això si voleu ser informats de noves versions publicades del HevelVIRT.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;All New Releases</source>
@@ -7958,7 +7958,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Choose this to be notified about all new VirtualBox releases and pre-release versions of VirtualBox.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Trieu això si voleu ser notificats de les noves versions i versions en desenvolupament del VirtualBox.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Trieu això si voleu ser notificats de les noves versions i versions en desenvolupament del HevelVIRT.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>All New Releases and &amp;Pre-Releases</source>
@@ -9540,7 +9540,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="vanished">Selecciona el tipus de la targeta de so virtual. Segons aquest valor, el VirtualBox proveirà diferents dispositius de maquinari de so per al sistema client.</translation>
+        <translation type="vanished">Selecciona el tipus de la targeta de so virtual. Segons aquest valor, el HevelVIRT proveirà diferents dispositius de maquinari de so per al sistema client.</translation>
     </message>
     <message>
         <source>Selects the audio output driver. The &lt;b&gt;Null Audio Driver&lt;/b&gt; makes the guest see an audio card, however every access to it will be ignored.</source>
@@ -9635,7 +9635,7 @@
     </message>
     <message>
         <source>When checked, VirtualBox will record the virtual machine session as a video file.</source>
-        <translation type="vanished">Quan estigui marcat, el VirtualBox enregistrarà la sessió a la màquina virtual en un fitxer de vídeo.</translation>
+        <translation type="vanished">Quan estigui marcat, el HevelVIRT enregistrarà la sessió a la màquina virtual en un fitxer de vídeo.</translation>
     </message>
     <message>
         <source>File &amp;Path:</source>
@@ -9687,7 +9687,7 @@
     </message>
     <message>
         <source>Holds the filename VirtualBox uses to save the recorded content.</source>
-        <translation type="vanished">Conté el nom de fitxer que el VirtualBox utilitza per a desar el contingut enregistrat.</translation>
+        <translation type="vanished">Conté el nom de fitxer que el HevelVIRT utilitza per a desar el contingut enregistrat.</translation>
     </message>
     <message>
         <source>Selects the resolution (frame size) of the recorded video.</source>
@@ -9739,7 +9739,7 @@
     </message>
     <message>
         <source>Remote Display is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site as otherwise your VM will be started with Remote Display disabled.</source>
-        <translation>La pantalla remota està habilitada en aquest moment per a aquesta màquina virtual. Així i tot, això requereix que &lt;i&gt;%1&lt;/i&gt; estigui instal·lat. Instal·leu l&apos;«Extension Pack» des del lloc web de baixades del VirtualBox, si no, la màquina virtual s&apos;iniciarà amb la pantalla remota deshabilitada.</translation>
+        <translation>La pantalla remota està habilitada en aquest moment per a aquesta màquina virtual. Així i tot, això requereix que &lt;i&gt;%1&lt;/i&gt; estigui instal·lat. Instal·leu l&apos;«Extension Pack» des del lloc web de baixades del HevelVIRT, si no, la màquina virtual s&apos;iniciarà amb la pantalla remota deshabilitada.</translation>
     </message>
     <message>
         <source>The VRDE server port value is not currently specified.</source>
@@ -9917,7 +9917,7 @@
     </message>
     <message>
         <source>You are trying to enable disk encryption for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site.</source>
-        <translation>Esteu intentant activar el xifrat de disc per a aquesta màquina virtual. Tanmateix, això requereix que s&apos;instal·li &lt;i&gt;%1&lt;/i&gt;. Instal·leu el paquet d&apos;extensió del lloc de baixades del VirtualBox.</translation>
+        <translation>Esteu intentant activar el xifrat de disc per a aquesta màquina virtual. Tanmateix, això requereix que s&apos;instal·li &lt;i&gt;%1&lt;/i&gt;. Instal·leu el paquet d&apos;extensió del lloc de baixades del HevelVIRT.</translation>
     </message>
     <message>
         <source>Disk encryption cipher type not specified.</source>
@@ -9992,7 +9992,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual network adapter. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation type="vanished">Selecciona el tipus d&apos;adaptador de xarxa virtual. Segons el valor, el VirtualBox proveirà diferent maquinari de xarxa per a la màquina virtual.</translation>
+        <translation type="vanished">Selecciona el tipus d&apos;adaptador de xarxa virtual. Segons el valor, el HevelVIRT proveirà diferent maquinari de xarxa per a la màquina virtual.</translation>
     </message>
     <message>
         <source>&amp;Attached to:</source>
@@ -10895,7 +10895,7 @@
     </message>
     <message>
         <source>USB 2.0/3.0 is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site or disable USB 2.0/3.0 to be able to start the machine.</source>
-        <translation type="vanished">S&apos;ha habilitat USB 2.0/3.0 per a aquesta màquina virtual. Així i tot, això requereix que &lt;i&gt;%1&lt;/1&gt; estigui instal·lat. Instal·leu el paquet d&apos;extensió des del lloc web de baixades del VirtualBox o inhabiliteu USB 2.0/3.0 per a poder iniciar la màquina.</translation>
+        <translation type="vanished">S&apos;ha habilitat USB 2.0/3.0 per a aquesta màquina virtual. Així i tot, això requereix que &lt;i&gt;%1&lt;/1&gt; estigui instal·lat. Instal·leu el paquet d&apos;extensió des del lloc web de baixades del HevelVIRT o inhabiliteu USB 2.0/3.0 per a poder iniciar la màquina.</translation>
     </message>
     <message>
         <source>Add Empty Filter</source>
@@ -11891,27 +11891,27 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Informació</translation>
+        <translation>HevelVIRT - Informació</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Pregunta</translation>
+        <translation>HevelVIRT - Pregunta</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Avís</translation>
+        <translation>HevelVIRT - Avís</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Error</translation>
+        <translation>HevelVIRT - Error</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Error crític</translation>
+        <translation>HevelVIRT - Error crític</translation>
     </message>
     <message>
         <source>Unknown option &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -11919,7 +11919,7 @@
     </message>
     <message>
         <source>&lt;b&gt;%1&lt;/b&gt; is an option for the VirtualBox VM runner (VirtualBoxVM) application, not the VirtualBox Manager.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; és una opció per a l&apos;aplicació que executa les MV de VirtualBox (VirtualBoxVM), no el gestor de VirtualBox.</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; és una opció per a l&apos;aplicació que executa les MV de HevelVIRT (VirtualBoxVM), no el gestor de HevelVIRT.</translation>
     </message>
     <message>
         <source>You seem to have the USBFS filesystem mounted at /sys/bus/usb/drivers. We strongly recommend that you change this, as it is a severe mis-configuration of your system which could cause USB devices to fail in unexpected ways.</source>
@@ -11927,7 +11927,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Cannot start the VirtualBox Manager due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;No s&apos;ha pogut iniciar el gestor del VirtualBox a causa de restriccions locals.&lt;/p&gt;&lt;p&gt;Es tancarà l&apos;aplicació.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;No s&apos;ha pogut iniciar el gestor del HevelVIRT a causa de restriccions locals.&lt;/p&gt;&lt;p&gt;Es tancarà l&apos;aplicació.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You must specify a machine to start, using the command line.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
@@ -11936,23 +11936,23 @@
     </message>
     <message>
         <source>&lt;tr&gt;&lt;td&gt;Usage: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Starts the VirtualBox virtual machine with the given name or unique identifier (UUID).&lt;/td&gt;&lt;/tr&gt;</source>
-        <translation>&lt;tr&gt;&lt;td&gt;Ús: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Inicia la màquina virtual VirtualBox amb el nom donat o identificador únic (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
+        <translation>&lt;tr&gt;&lt;td&gt;Ús: VirtualBoxVM --startvm &amp;lt;name|UUID&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Inicia la màquina virtual HevelVIRT amb el nom donat o identificador únic (UUID).&lt;/td&gt;&lt;/tr&gt;</translation>
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Esteu fent servir una versió en desenvolupament del VirtualBox. Aquesta versió no és recomanable per a entorns de producció.</translation>
+        <translation>Esteu fent servir una versió en desenvolupament del HevelVIRT. Aquesta versió no és recomanable per a entorns de producció.</translation>
     </message>
     <message>
         <source>You are running an EXPERIMENTAL build of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Esteu executant una versió EXPERIMENTAL del VirtualBox. Aquesta versió no és recomanable per a entorns de producció.</translation>
+        <translation>Esteu executant una versió EXPERIMENTAL del HevelVIRT. Aquesta versió no és recomanable per a entorns de producció.</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM because the VirtualBox global configuration directory &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; is not accessible. Please check the permissions of this directory and of its parent directory.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ha fallat la inicialització del COM perquè el directori de configuració global del VirtualBox &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; no és accessible. Comproveu els permisos d&apos;aquest directori i dels seus directoris superiors.&lt;/p&gt;&lt;p&gt;Ara es tancarà l&apos;aplicació.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ha fallat la inicialització del COM perquè el directori de configuració global del HevelVIRT &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; no és accessible. Comproveu els permisos d&apos;aquest directori i dels seus directoris superiors.&lt;/p&gt;&lt;p&gt;Ara es tancarà l&apos;aplicació.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;No s&apos;ha pogut inicialitzar COM o no s&apos;ha pogut trobar el servidor VirtualBox COM. Probablement el servidor VirtualBox no s&apos;està executant o no s&apos;ha iniciat.&lt;/p&gt;&lt;p&gt;Ara es tancarà l&apos;aplicació.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;No s&apos;ha pogut inicialitzar COM o no s&apos;ha pogut trobar el servidor HevelVIRT COM. Probablement el servidor HevelVIRT no s&apos;està executant o no s&apos;ha iniciat.&lt;/p&gt;&lt;p&gt;Ara es tancarà l&apos;aplicació.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBoxClient COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -11968,11 +11968,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;No s&apos;ha pogut trobar el fitxer de llengua per a la llengua &lt;b&gt;%1&lt;/b&gt; al directori &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;La llengua es reiniciarà temporalment a la llengua per defecte del sistema. Aneu a la finestra de &lt;b&gt;Preferències&lt;/b&gt; que podeu obrir des del menú &lt;b&gt;Fitxer&lt;/b&gt; de la finestra del gestor del VirtualBox i seleccioneu una de les llengües existents a la pàgina &lt;b&gt;Llengües&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;No s&apos;ha pogut trobar el fitxer de llengua per a la llengua &lt;b&gt;%1&lt;/b&gt; al directori &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;La llengua es reiniciarà temporalment a la llengua per defecte del sistema. Aneu a la finestra de &lt;b&gt;Preferències&lt;/b&gt; que podeu obrir des del menú &lt;b&gt;Fitxer&lt;/b&gt; de la finestra del gestor del HevelVIRT i seleccioneu una de les llengües existents a la pàgina &lt;b&gt;Llengües&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;No s&apos;ha pogut trobar el fitxer de llengua per a la llengua &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;La llengua es reiniciarà temporalment l&apos;anglès (per defecte). Aneu a la finestra de &lt;b&gt;Preferències&lt;/b&gt; que podeu obrir des del menú &lt;b&gt;Fitxer&lt;/b&gt; de la finestra del gestor del VirtualBox i seleccioneu una de les llengües existents a la pàgina &lt;b&gt;Llengües&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;No s&apos;ha pogut trobar el fitxer de llengua per a la llengua &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;La llengua es reiniciarà temporalment l&apos;anglès (per defecte). Aneu a la finestra de &lt;b&gt;Preferències&lt;/b&gt; que podeu obrir des del menú &lt;b&gt;Fitxer&lt;/b&gt; de la finestra del gestor del HevelVIRT i seleccioneu una de les llengües existents a la pàgina &lt;b&gt;Llengües&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>There is no virtual machine named &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -12000,7 +12000,7 @@
     </message>
     <message>
         <source>Failed to set the global VirtualBox extra data for key &lt;i&gt;%1&lt;/i&gt; to value &lt;i&gt;{%2}&lt;/i&gt;.</source>
-        <translation>No s&apos;ha pogut establir la dada extra global del VirtualBox per a la clau &lt;i&gt;%1&lt;/i&gt; al valor &lt;i&gt;{%2}&lt;/i&gt;.</translation>
+        <translation>No s&apos;ha pogut establir la dada extra global del HevelVIRT per a la clau &lt;i&gt;%1&lt;/i&gt; al valor &lt;i&gt;{%2}&lt;/i&gt;.</translation>
     </message>
     <message>
         <source>Failed to set the extra data for key &lt;i&gt;%1&lt;/i&gt; of machine &lt;i&gt;%2&lt;/i&gt; to value &lt;i&gt;{%3}&lt;/i&gt;.</source>
@@ -12217,7 +12217,7 @@
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>No s&apos;han pogut establir les propietats globals del VirtualBox.</translation>
+        <translation>No s&apos;han pogut establir les propietats globals del HevelVIRT.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -12506,7 +12506,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Do you want to import cloud profiles from external files?&lt;/p&gt;&lt;p&gt;VirtualBox cloud profiles will be overwritten and their data will be lost.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Voleu importar perfils al núvol des de fitxers externs?&lt;/p&gt;&lt;p&gt;Els perfils al núvol de VirtualBox se sobreescriuran i es perdran les seves dades.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Voleu importar perfils al núvol des de fitxers externs?&lt;/p&gt;&lt;p&gt;Els perfils al núvol de HevelVIRT se sobreescriuran i es perdran les seves dades.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Import</source>
@@ -12641,11 +12641,11 @@
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution has been stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt; and the image file &lt;tt&gt;VBox.png&lt;/tt&gt;, which you can find in the &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; directory, as well as a description of what you were doing when this error happened. Note that you can also access the above files by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; if you want to power off the machine or press &lt;b&gt;Ignore&lt;/b&gt; if you want to leave it as is for debugging. Please note that debugging requires special knowledge and tools, so it is recommended to press &lt;b&gt;OK&lt;/b&gt; now.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;S&apos;ha produït un error crític mentre s&apos;executava la màquina virtual, que s&apos;ha aturat.&lt;/p&gt;&lt;p&gt;Per obtenir ajuda, visiteu la secció Community a  &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; o al vostre contracte de suport. Afegiu el contingut del fitxer de registre &lt;tt&gt;VBox.log&lt;/tt&gt; i el fitxer d&apos;imatge &lt;tt&gt;VBox.png&lt;/tt&gt;,que podreu trobar al directori &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;, i una descripció sobre allò que estàveu fent al moment al qual es va produir l&apos;error. Podeu accedir als fitxers especificats mitjançant &lt;b&gt;Mostra el registre&lt;/b&gt; des del menú de la &lt;b&gt;Màquina&lt;/b&gt; a la finestra principal del VirtualBox.&lt;/p&gt;&lt;p&gt;Premeu &lt;b&gt;D&apos;acord&lt;/b&gt; si voleu aturar la màquina o &lt;b&gt;Ignora&lt;/b&gt; si voleu deixar-la en procés de depuració. Tingueu en compte que el procés de depuració requereix coneixements avançats i eines especials, per tant és recomanable prémer &lt;b&gt;D&apos;acord&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;S&apos;ha produït un error crític mentre s&apos;executava la màquina virtual, que s&apos;ha aturat.&lt;/p&gt;&lt;p&gt;Per obtenir ajuda, visiteu la secció Community a  &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; o al vostre contracte de suport. Afegiu el contingut del fitxer de registre &lt;tt&gt;VBox.log&lt;/tt&gt; i el fitxer d&apos;imatge &lt;tt&gt;VBox.png&lt;/tt&gt;,que podreu trobar al directori &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;, i una descripció sobre allò que estàveu fent al moment al qual es va produir l&apos;error. Podeu accedir als fitxers especificats mitjançant &lt;b&gt;Mostra el registre&lt;/b&gt; des del menú de la &lt;b&gt;Màquina&lt;/b&gt; a la finestra principal del HevelVIRT.&lt;/p&gt;&lt;p&gt;Premeu &lt;b&gt;D&apos;acord&lt;/b&gt; si voleu aturar la màquina o &lt;b&gt;Ignora&lt;/b&gt; si voleu deixar-la en procés de depuració. Tingueu en compte que el procés de depuració requereix coneixements avançats i eines especials, per tant és recomanable prémer &lt;b&gt;D&apos;acord&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution should be stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt;, which you can find in the virtual machine log directory, as well as a description of what you were doing when this error happened. Note that you can also access the above file by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to power off the machine.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;S&apos;ha produït un error crític quan s&apos;executava la màquina virtual i s&apos;hauria d&apos;aturar.&lt;/p&gt;&lt;p&gt;Per obtenir ajuda, vegeu la secció Community a &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; o contacteu amb el vostre servei d&apos;ajuda. Heu de proveir els continguts del fitxer de registre &lt;tt&gt;VBox.log&lt;/tt&gt; que podeu trobar al directori de registre log de la vostra màquina, així com la descripció del que estàveu fent quan s&apos;ha produït aquest error. Tingueu en compte que també podeu accedir al fitxer mencionat fent clic sobre &lt;b&gt;Mostra el registre&lt;/b&gt; des del menú &lt;b&gt;Màquina&lt;/b&gt; de la finestra principal del VirtualBox.&lt;/p&gt;&lt;p&gt;Premeu &lt;b&gt;D&apos;acord&lt;/b&gt; per aturar la màquina.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;S&apos;ha produït un error crític quan s&apos;executava la màquina virtual i s&apos;hauria d&apos;aturar.&lt;/p&gt;&lt;p&gt;Per obtenir ajuda, vegeu la secció Community a &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; o contacteu amb el vostre servei d&apos;ajuda. Heu de proveir els continguts del fitxer de registre &lt;tt&gt;VBox.log&lt;/tt&gt; que podeu trobar al directori de registre log de la vostra màquina, així com la descripció del que estàveu fent quan s&apos;ha produït aquest error. Tingueu en compte que també podeu accedir al fitxer mencionat fent clic sobre &lt;b&gt;Mostra el registre&lt;/b&gt; des del menú &lt;b&gt;Màquina&lt;/b&gt; de la finestra principal del HevelVIRT.&lt;/p&gt;&lt;p&gt;Premeu &lt;b&gt;D&apos;acord&lt;/b&gt; per aturar la màquina.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;VT-x/AMD-V hardware acceleration has been enabled, but is not operational. Your 64-bit guest will fail to detect a 64-bit CPU and will not be able to boot.&lt;/p&gt;&lt;p&gt;Please ensure that you have enabled VT-x/AMD-V properly in the BIOS of your host computer.&lt;/p&gt;</source>
@@ -12731,11 +12731,11 @@
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation>&lt;b&gt;S&apos;ha publicat una nova versió del VirtualBox! La versió &lt;b&gt;%1&lt;/b&gt; és disponible a &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Podeu baixar-la directament des d&apos;aquest enllaç: &lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;S&apos;ha publicat una nova versió del HevelVIRT! La versió &lt;b&gt;%1&lt;/b&gt; és disponible a &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Podeu baixar-la directament des d&apos;aquest enllaç: &lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>Ja teniu instal·lada la darrera versió del VirtualBox. Proveu més tard.</translation>
+        <translation>Ja teniu instal·lada la darrera versió del HevelVIRT. Proveu més tard.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have version %1 of the &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; installed.&lt;/p&gt;&lt;p&gt;You should download and install version %3 of this extension pack from Oracle!&lt;/p&gt;</source>
@@ -12743,7 +12743,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file.&lt;/p&gt;&lt;p&gt;Do you wish to download this disk image file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;No s&apos;ha pogut trobar el fitxer d&apos;imatge de les VirtualBox Guest Additions.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Voleu baixar la imatge de cd des de la xarxa?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;No s&apos;ha pogut trobar el fitxer d&apos;imatge de les HevelVIRT Guest Additions.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Voleu baixar la imatge de cd des de la xarxa?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Download</source>
@@ -12751,15 +12751,15 @@
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Segur que voleu baixar la imatge del VirtualBox Guest Additions des de  &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (mida %2 bytes)?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Segur que voleu baixar la imatge del HevelVIRT Guest Additions des de  &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (mida %2 bytes)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;S&apos;ha baixat el manual d&apos;usuari del VirtualBox des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; però no s&apos;ha pogut desar localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Trieu una altra ubicació per al fitxer.&lt;/p&gt; {1&quot;?} {1&lt;?} {2&lt;?}</translation>
+        <translation>&lt;p&gt;S&apos;ha baixat el manual d&apos;usuari del HevelVIRT des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; però no s&apos;ha pogut desar localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Trieu una altra ubicació per al fitxer.&lt;/p&gt; {1&quot;?} {1&lt;?} {2&lt;?}</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to register this disk image file and insert it into the virtual optical drive?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;S&apos;ha baixat la imatge de disc de les &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i s&apos;ha desat localment com &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Voleu registrar aquest fitxer d&apos;imatge de disc i inserir-lo a la unitat òptica virtual?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;S&apos;ha baixat la imatge de disc de les &lt;b&gt;HevelVIRT Guest Additions&lt;/b&gt; de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i s&apos;ha desat localment com &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Voleu registrar aquest fitxer d&apos;imatge de disc i inserir-lo a la unitat òptica virtual?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Insert</source>
@@ -12768,7 +12768,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;but the SHA-256 checksum verification failed.&lt;/p&gt;&lt;p&gt;Please do the download, installation and verification manually.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;El disc imatge de les &lt;b&gt;Guest Additions de VirtualBox&lt;/b&gt; s&apos;ha baixat des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i s&apos;ha desat localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;però la verificació SHA-256 ha fallat.&lt;/p&gt;&lt;p&gt; Si us plau, feu la baixada, la instal·lació, i la verificació manualment.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;El disc imatge de les &lt;b&gt;Guest Additions de HevelVIRT&lt;/b&gt; s&apos;ha baixat des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i s&apos;ha desat localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;però la verificació SHA-256 ha fallat.&lt;/p&gt;&lt;p&gt; Si us plau, feu la baixada, la instal·lació, i la verificació manualment.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to update Guest Additions. The Guest Additions disk image file will be inserted for user installation.</source>
@@ -12776,19 +12776,19 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this file from the Internet?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;No s&apos;ha pogut trobar el manual d&apos;usuari del VirtualBox &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Voleu baixar aquest fitxer des d&apos;Internet?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;No s&apos;ha pogut trobar el manual d&apos;usuari del HevelVIRT &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Voleu baixar aquest fitxer des d&apos;Internet?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Segur que voleu baixar el manual d&apos;usuari del VirtualBox des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (mida %2 bytes)?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Segur que voleu baixar el manual d&apos;usuari del HevelVIRT des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (mida %2 bytes)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;S&apos;ha baixat el manual d&apos;usuari del VirtualBox des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; però no s&apos;ha pogut desar localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Trieu una altra ubicació per al fitxer.&lt;/p&gt; {1&quot;?} {1&lt;?} {2&lt;?}</translation>
+        <translation type="vanished">&lt;p&gt;S&apos;ha baixat el manual d&apos;usuari del HevelVIRT des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; però no s&apos;ha pogut desar localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Trieu una altra ubicació per al fitxer.&lt;/p&gt; {1&quot;?} {1&lt;?} {2&lt;?}</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;S&apos;ha baixat el manual d&apos;usuari del VirtualBox des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i s&apos;ha desat localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt; {1&quot;?} {1&lt;?} {2&lt;?}</translation>
+        <translation type="vanished">&lt;p&gt;S&apos;ha baixat el manual d&apos;usuari del HevelVIRT des de &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; i s&apos;ha desat localment com a &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt; {1&quot;?} {1&lt;?} {2&lt;?}</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have an old version (%1) of the &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt; installed.&lt;/p&gt;&lt;p&gt;Do you wish to download latest one from the Internet?&lt;/p&gt;</source>
@@ -12830,11 +12830,11 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to install a VirtualBox extension pack. Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Esteu a punt d&apos;instal·lar un paquet d&apos;extensió de VirtualBox. Els paquets d&apos;extensió complementen la funcionalitat de VirtualBox i poden contenir programari de nivell del sistema que podria ser potencialment perjudicial per al vostre sistema. Reviseu la descripció següent i només procediu si heu obtingut el paquet d&apos;extensió d&apos;una font de confiança.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Nom:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Versió:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Descripció:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Esteu a punt d&apos;instal·lar un paquet d&apos;extensió de HevelVIRT. Els paquets d&apos;extensió complementen la funcionalitat de HevelVIRT i poden contenir programari de nivell del sistema que podria ser potencialment perjudicial per al vostre sistema. Reviseu la descripció següent i només procediu si heu obtingut el paquet d&apos;extensió d&apos;una font de confiança.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Nom:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Versió:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Descripció:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.</source>
-        <translation>Els paquets d&apos;extensió complementen les funcionalitats del VirtualBox i poden incloure programari a nivell de sistema que podria danyar el vostre sistema. Comproveu la descripció següent i procediu només si heu obtingut el paquet d&apos;extensió des d&apos;un lloc de confiança.</translation>
+        <translation>Els paquets d&apos;extensió complementen les funcionalitats del HevelVIRT i poden incloure programari a nivell de sistema que podria danyar el vostre sistema. Comproveu la descripció següent i procediu només si heu obtingut el paquet d&apos;extensió des d&apos;un lloc de confiança.</translation>
     </message>
     <message>
         <source>&lt;p&gt;An older version of the extension pack is already installed, would you like to upgrade? &lt;p&gt;%1&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;New Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Current Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%5&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
@@ -12862,7 +12862,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to remove the VirtualBox extension pack &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Are you sure you want to proceed?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ara s&apos;eliminarà el paquet d&apos;extensió del VirtualBox &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Segur que voleu procedir?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ara s&apos;eliminarà el paquet d&apos;extensió del HevelVIRT &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Segur que voleu procedir?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Remove</source>
@@ -12914,11 +12914,11 @@
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the &apos;vboxusers&apos; group.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">El VirtualBox no té permisos per a accedir als dispositius USB. Podeu canviar això afegint el vostre usuari al grup «vboxusers». Vegeu el manual de l&apos;usuari per a una explicació més detallada</translation>
+        <translation type="vanished">El HevelVIRT no té permisos per a accedir als dispositius USB. Podeu canviar això afegint el vostre usuari al grup «vboxusers». Vegeu el manual de l&apos;usuari per a una explicació més detallada</translation>
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by allowing your user to access the &apos;usbfs&apos; folder and files.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">El VirtualBox no té permisos per a accedir als dispositius USB. Podeu canviar això permetent accedir al vostre usuari a la carpeta i fitxers «usbfs». Vegeu el manual de l&apos;usuari per a una explicació més detallada</translation>
+        <translation type="vanished">El HevelVIRT no té permisos per a accedir als dispositius USB. Podeu canviar això permetent accedir al vostre usuari a la carpeta i fitxers «usbfs». Vegeu el manual de l&apos;usuari per a una explicació més detallada</translation>
     </message>
     <message>
         <source>The USB Proxy Service has not yet been ported to this host</source>
@@ -13007,7 +13007,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions do not appear to be available on this virtual machine, and shared folders cannot be used without them. To use shared folders inside the virtual machine, please install the Guest Additions if they are not installed, or re-install them if they are not working correctly, by selecting &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu. If they are installed but the machine is not yet fully started then shared folders will be available once it is.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Sembla que les Guest Additions del VirtualBox no estan disponibles en aquesta màquina i les carpetes compartides no es poden fer servir sense elles. Per a fer servir carpetes compartides a la màquina virtual, instal·leu les Guest Additions si no es troben instal·lades o torneu a instal·lar-les si no estan funcionant correctament seleccionant &lt;b&gt;Instal·leu les Guest Additions&lt;/b&gt; al menú &lt;b&gt;Màquina&lt;/b&gt;. Si estan instal·lades, però la màquina no s&apos;ha iniciat completament, aleshores estaran disponibles una vegada estigui iniciada.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Sembla que les Guest Additions del HevelVIRT no estan disponibles en aquesta màquina i les carpetes compartides no es poden fer servir sense elles. Per a fer servir carpetes compartides a la màquina virtual, instal·leu les Guest Additions si no es troben instal·lades o torneu a instal·lar-les si no estan funcionant correctament seleccionant &lt;b&gt;Instal·leu les Guest Additions&lt;/b&gt; al menú &lt;b&gt;Màquina&lt;/b&gt;. Si estan instal·lades, però la màquina no s&apos;ha iniciat completament, aleshores estaran disponibles una vegada estigui iniciada.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to enable the audio adapter output for the virtual machine &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -15843,7 +15843,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Quan estigui seleccionat, el VirtualBox provarà de detectar automàticament els paràmetres del servidor intermediari de l&apos;amfitrió per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="obsolete">Quan estigui seleccionat, el HevelVIRT provarà de detectar automàticament els paràmetres del servidor intermediari de l&apos;amfitrió per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;Direct Connection to the Internet</source>
@@ -15851,7 +15851,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Quan estigui seleccionat, el VirtualBox utilitzarà la connexió a Internet directa per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="obsolete">Quan estigui seleccionat, el HevelVIRT utilitzarà la connexió a Internet directa per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;Manual Proxy Configuration</source>
@@ -15859,7 +15859,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Quan estigui seleccionat, el VirtualBox utilitzarà els paràmetres de servidor intermediari proveïts per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
+        <translation type="obsolete">Quan estigui seleccionat, el HevelVIRT utilitzarà els paràmetres de servidor intermediari proveïts per a tasques com la baixada de les Guest Additions des de la xarxa o la comprovació d&apos;actualitzacions.</translation>
     </message>
     <message>
         <source>&amp;URL:</source>
@@ -15898,7 +15898,7 @@
     </message>
     <message>
         <source>When checked, VirtualBox will record the virtual machine session as a video file.</source>
-        <translation type="obsolete">Quan estigui marcat, el VirtualBox enregistrarà la sessió a la màquina virtual en un fitxer de vídeo.</translation>
+        <translation type="obsolete">Quan estigui marcat, el HevelVIRT enregistrarà la sessió a la màquina virtual en un fitxer de vídeo.</translation>
     </message>
     <message>
         <source>Recording &amp;Mode:</source>
@@ -15910,7 +15910,7 @@
     </message>
     <message>
         <source>Holds the filename VirtualBox uses to save the recorded content.</source>
-        <translation type="obsolete">Conté el nom de fitxer que el VirtualBox utilitza per a desar el contingut enregistrat.</translation>
+        <translation type="obsolete">Conté el nom de fitxer que el HevelVIRT utilitza per a desar el contingut enregistrat.</translation>
     </message>
     <message>
         <source>User Defined</source>
@@ -16263,7 +16263,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="vanished">VirtualBox - %1</translation>
+        <translation type="vanished">HevelVIRT - %1</translation>
     </message>
 </context>
 <context>
@@ -16556,7 +16556,7 @@
     <name>UIShortcutConfigurationEditor</name>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation type="unfinished">Gestor del &amp;VirtualBox</translation>
+        <translation type="unfinished">Gestor del &amp;HevelVIRT</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -17751,7 +17751,7 @@
     <name>UIToolsView</name>
     <message>
         <source>Contains a list of VirtualBox tools</source>
-        <translation type="vanished">Conté una llista d&apos;eines del VirtualBox</translation>
+        <translation type="vanished">Conté una llista d&apos;eines del HevelVIRT</translation>
     </message>
     <message>
         <source>Contains a list of VirtualBox tools.</source>
@@ -18374,7 +18374,7 @@
     <name>UIUpdateSettingsEditor</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="obsolete">Quan estigui marcat, l&apos;aplicació es connectarà periòdicament al web del VirtualBox per a comprovar si hi ha noves versions disponibles.</translation>
+        <translation type="obsolete">Quan estigui marcat, l&apos;aplicació es connectarà periòdicament al web del HevelVIRT per a comprovar si hi ha noves versions disponibles.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -18445,7 +18445,7 @@
     <name>UIUpdateStepVirtualBox</name>
     <message>
         <source>Checking for a new VirtualBox version...</source>
-        <translation type="vanished">S&apos;està comprovant si hi ha una versió nova del VirtualBox...</translation>
+        <translation type="vanished">S&apos;està comprovant si hi ha una versió nova del HevelVIRT...</translation>
     </message>
 </context>
 <context>
@@ -18649,7 +18649,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Close the virtual machine windows but keep the virtual machine running.&lt;/p&gt;&lt;p&gt;You can use the VirtualBox Manager to return to running the virtual machine in a window.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Tanca les finestres de la màquina virtual però mantén-la en execució.&lt;/p&gt;&lt;p&gt;Podeu utilitzar el gestor del VirtualBox per a tornar a la finestra de la màquina virtual en execució.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Tanca les finestres de la màquina virtual però mantén-la en execució.&lt;/p&gt;&lt;p&gt;Podeu utilitzar el gestor del HevelVIRT per a tornar a la finestra de la màquina virtual en execució.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Save the machine state</source>
@@ -19160,7 +19160,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation>Desa el registre del VirtualBox com a</translation>
+        <translation>Desa el registre del HevelVIRT com a</translation>
     </message>
     <message>
         <source>&lt;p&gt;&lt;b&gt;No machine&lt;/b&gt; is currently selected or the selected machine is not valid. Please select a Virtual Machine to see its logs</source>
@@ -19747,7 +19747,7 @@
     <name>UIWelcomePane</name>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of application window contains global tools and lists all virtual machines and virtual machine groups on your computer. You can import, add and create new VMs using corresponding toolbar buttons. You can popup a tools of currently selected element using corresponding element button.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for more information and latest news.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;h3&gt;Us donem la benvinguda al VirtualBox.&lt;/h3&gt;&lt;p&gt;El costat esquerre de la finestra de l&apos;aplicació conté eines globals i enumera totes les màquines virtuals i grups de màquines que hi ha a l&apos;ordinador. Podeu importar, afegir i crear MV noves mitjançant els botons corresponents. Hi ha eines rellevants a cada element al menú emergent.&lt;/p&gt;&lt;p&gt;Utilitzeu la tecla &lt;b&gt;%1&lt;/b&gt; per a obtenir ajuda a l&apos;instant, o bé visiteu &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; per a més informació i les darreres notícies.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;h3&gt;Us donem la benvinguda al HevelVIRT.&lt;/h3&gt;&lt;p&gt;El costat esquerre de la finestra de l&apos;aplicació conté eines globals i enumera totes les màquines virtuals i grups de màquines que hi ha a l&apos;ordinador. Podeu importar, afegir i crear MV noves mitjançant els botons corresponents. Hi ha eines rellevants a cada element al menú emergent.&lt;/p&gt;&lt;p&gt;Utilitzeu la tecla &lt;b&gt;%1&lt;/b&gt; per a obtenir ajuda a l&apos;instant, o bé visiteu &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; per a més informació i les darreres notícies.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -20481,7 +20481,7 @@
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation>Aquestes són les màquines virtuals que conté l&apos;aplicació i els paràmetres suggerits per a les màquines importades al VirtualBox. Podeu canviar moltes de les propietats mostrades fent doble clic sobre els elements o desactivar-ne altres fent clic sobre les caselles de selecció.</translation>
+        <translation>Aquestes són les màquines virtuals que conté l&apos;aplicació i els paràmetres suggerits per a les màquines importades al HevelVIRT. Podeu canviar moltes de les propietats mostrades fent doble clic sobre els elements o desactivar-ne altres fent clic sobre les caselles de selecció.</translation>
     </message>
     <message>
         <source>Import Virtual Appliance</source>
@@ -20557,7 +20557,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Please choose a file to import the virtual appliance from.  VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF).  To continue, select the file to import below.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Si us plau, trieu un fitxer per a importar-ne l&apos;aplicació virtual.  VirtualBox suporta la importació d&apos;aplicacions desades en el format Open Virtualization (OVF).  Per a continuar, seleccioneu el fitxer de sota per a importar-lo.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Si us plau, trieu un fitxer per a importar-ne l&apos;aplicació virtual.  HevelVIRT suporta la importació d&apos;aplicacions desades en el format Open Virtualization (OVF).  Per a continuar, seleccioneu el fitxer de sota per a importar-lo.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>These are the the suggested settings of the cloud VM import procedure, they are influencing the resulting local VM instance. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
@@ -20996,7 +20996,7 @@
     </message>
     <message>
         <source>Please choose a descriptive name and destination folder for the new virtual machine and select the type of operating system you intend to install on it. The name you choose will be used throughout VirtualBox to identify this machine.</source>
-        <translation type="vanished">Trieu un nom descriptiu i carpeta de destinació per a la nova màquina virtual i seleccioneu el tipus de sistema operatiu que voleu instal·lar-hi. El nom que trieu s&apos;utilitzarà a tot arreu del VirtualBox per a identificar aquesta màquina.</translation>
+        <translation type="vanished">Trieu un nom descriptiu i carpeta de destinació per a la nova màquina virtual i seleccioneu el tipus de sistema operatiu que voleu instal·lar-hi. El nom que trieu s&apos;utilitzarà a tot arreu del HevelVIRT per a identificar aquesta màquina.</translation>
     </message>
     <message>
         <source>&amp;Install in Background</source>
@@ -21345,11 +21345,11 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>Quant al VirtualBox</translation>
+        <translation>Quant al HevelVIRT</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>Interfície gràfica d&apos;usuari del VirtualBox</translation>
+        <translation>Interfície gràfica d&apos;usuari del HevelVIRT</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -21360,7 +21360,7 @@
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>Llicència del VirtualBox</translation>
+        <translation>Llicència del HevelVIRT</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>

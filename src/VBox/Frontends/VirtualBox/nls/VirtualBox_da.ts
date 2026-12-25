@@ -41,7 +41,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - Fejl i %1</translation>
+        <translation>HevelVIRT - Fejl i %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>Du bør geninstallere VirtualBox.</translation>
+        <translation>Du bør geninstallere HevelVIRT.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -57,7 +57,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - Afviklingsfejl</translation>
+        <translation>HevelVIRT - Afviklingsfejl</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -73,7 +73,7 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>De indlæste kernemoduler passer ikke til denne version af VirtualBox. Installationen af VirtualBox er tilsyneladende ikke gået godt. Du bør afinstallere VirtualBox fuldstændigt og geninstallere.</translation>
+        <translation>De indlæste kernemoduler passer ikke til denne version af HevelVIRT. Installationen af HevelVIRT er tilsyneladende ikke gået godt. Du bør afinstallere HevelVIRT fuldstændigt og geninstallere.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.</source>
@@ -81,11 +81,11 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver (vboxdrv) is either not loaded or there is a permission problem with /dev/vboxdrv. Please reinstall the kernel module by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.</source>
-        <translation type="vanished">VirtualBox&apos; Linux kernemodul (vboxdrv) er enten ikke indlæst eller der er et problem med rettighederne på /dev/vboxdrv. Geninstallér kernemodulet ved at køre&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;som root.</translation>
+        <translation type="vanished">HevelVIRT&apos; Linux kernemodul (vboxdrv) er enten ikke indlæst eller der er et problem med rettighederne på /dev/vboxdrv. Geninstallér kernemodulet ved at køre&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;som root.</translation>
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;may correct this. Make sure that you do not mix the OSE version and the PUEL version of VirtualBox.</source>
-        <translation type="vanished">De indlæste kernemoduler passer ikke til denne version af VirtualBox. Installationen af VirtualBox er tilsyneladende ikke gået godt. Kør&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt; for at afhjælpe problemet. Undgå at blande OSE og PUEL versionerne af VirtualBox.</translation>
+        <translation type="vanished">De indlæste kernemoduler passer ikke til denne version af HevelVIRT. Installationen af HevelVIRT er tilsyneladende ikke gået godt. Kør&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt; for at afhjælpe problemet. Undgå at blande OSE og PUEL versionerne af HevelVIRT.</translation>
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver is either not loaded or not set up correctly. Please try setting it up again by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/vboxconfig&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.&lt;br/&gt;&lt;br/&gt;If your system has EFI Secure Boot enabled you may also need to sign the kernel modules (vboxdrv, vboxnetflt, vboxnetadp, vboxpci) before you can load them. Please see your Linux system&apos;s documentation for more information.</source>
@@ -412,7 +412,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>Åbn browseren og gå til VirtualBox&apos; websted</translation>
+        <translation>Åbn browseren og gå til HevelVIRT&apos; websted</translation>
     </message>
     <message>
         <source>Go back to showing all suppressed warnings and messages</source>
@@ -424,11 +424,11 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation>Søg efter ny version af VirtualBox</translation>
+        <translation>Søg efter ny version af HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation>&amp;Om VirtualBox...</translation>
+        <translation>&amp;Om HevelVIRT...</translation>
     </message>
     <message>
         <source>Take Sn&amp;apshot...</source>
@@ -462,7 +462,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation>Importerer en prækonfiguration i VirtualBox</translation>
+        <translation>Importerer en prækonfiguration i HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Export Appliance...</source>
@@ -470,7 +470,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation>Eksportér en eller flere VirtualBox-virtuelle maskiner som en prækonfiguration</translation>
+        <translation>Eksportér en eller flere HevelVIRT-virtuelle maskiner som en prækonfiguration</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
@@ -522,7 +522,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation>&amp;VirtualBox websted...</translation>
+        <translation>&amp;HevelVIRT websted...</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -590,7 +590,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox</source>
-        <translation>&amp;VirtualBox</translation>
+        <translation>&amp;HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -981,7 +981,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Finder</source>
-        <translation>Vis VirtualBox maskindefinitionsfilerne i Finder</translation>
+        <translation>Vis HevelVIRT maskindefinitionsfilerne i Finder</translation>
     </message>
     <message>
         <source>S&amp;how in Explorer</source>
@@ -989,7 +989,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in Explorer</source>
-        <translation>Vis VirtualBox maskindefinitionsfilerne i Stifinder</translation>
+        <translation>Vis HevelVIRT maskindefinitionsfilerne i Stifinder</translation>
     </message>
     <message>
         <source>S&amp;how in File Manager</source>
@@ -997,7 +997,7 @@
     </message>
     <message>
         <source>Show the VirtualBox Machine Definition files in the File Manager</source>
-        <translation>Vis VirtualBox maskindefinitionsfilerne i filhåndtering</translation>
+        <translation>Vis HevelVIRT maskindefinitionsfilerne i filhåndtering</translation>
     </message>
     <message>
         <source>Cr&amp;eate Alias on Desktop</source>
@@ -1005,7 +1005,7 @@
     </message>
     <message>
         <source>Create alias files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Opretter aliaser til VirtualBox maskindefinitionsfilerne på dit skrivebord</translation>
+        <translation>Opretter aliaser til HevelVIRT maskindefinitionsfilerne på dit skrivebord</translation>
     </message>
     <message>
         <source>Cr&amp;eate Shortcut on Desktop</source>
@@ -1013,7 +1013,7 @@
     </message>
     <message>
         <source>Create shortcut files to the VirtualBox Machine Definition files on your desktop</source>
-        <translation>Opretter genveje til VirtualBox maskindefinitionsfilerne på dit skrivebord</translation>
+        <translation>Opretter genveje til HevelVIRT maskindefinitionsfilerne på dit skrivebord</translation>
     </message>
     <message>
         <source>Sort group of first selected virtual machine alphabetically</source>
@@ -1033,19 +1033,19 @@
     </message>
     <message>
         <source>&amp;VirtualBox Bug Tracker...</source>
-        <translation>&amp;VirtualBox bug tracker...</translation>
+        <translation>&amp;HevelVIRT bug tracker...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product bug tracker</source>
-        <translation>Åbn browseren og gå til VirtualBox-produktets bug tracker</translation>
+        <translation>Åbn browseren og gå til HevelVIRT-produktets bug tracker</translation>
     </message>
     <message>
         <source>&amp;VirtualBox Forums...</source>
-        <translation>&amp;VirtualBox fora...</translation>
+        <translation>&amp;HevelVIRT fora...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product forums</source>
-        <translation>Åbn browseren og gå til VirtualBox-produktets fora</translation>
+        <translation>Åbn browseren og gå til HevelVIRT-produktets fora</translation>
     </message>
     <message>
         <source>&amp;Oracle Web Site...</source>
@@ -2675,7 +2675,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
@@ -2987,7 +2987,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="obsolete">Vælger det virtuelle lydkorts type. Dette fortæller VirtualBox hvilken slags lydkort der skal stilles til rådighed for den virtuelle maskine.</translation>
+        <translation type="obsolete">Vælger det virtuelle lydkorts type. Dette fortæller HevelVIRT hvilken slags lydkort der skal stilles til rådighed for den virtuelle maskine.</translation>
     </message>
     <message>
         <source>Audio &amp;Controller</source>
@@ -4788,7 +4788,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation type="unfinished">VDI (VirtualBox diskaftryk)</translation>
+        <translation type="unfinished">VDI (HevelVIRT diskaftryk)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -6496,7 +6496,7 @@
     </message>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation type="vanished">VirtualBox-gæstetilføjelser</translation>
+        <translation type="vanished">HevelVIRT-gæstetilføjelser</translation>
     </message>
 </context>
 <context>
@@ -6507,14 +6507,14 @@
     </message>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>VirtualBox udvidelsespakke</translation>
+        <translation>HevelVIRT udvidelsespakke</translation>
     </message>
 </context>
 <context>
     <name>UIDownloaderGuestAdditions</name>
     <message>
         <source>VirtualBox Guest Additions</source>
-        <translation type="unfinished">VirtualBox-gæstetilføjelser</translation>
+        <translation type="unfinished">HevelVIRT-gæstetilføjelser</translation>
     </message>
     <message>
         <source>Select folder to save Guest Additions image to</source>
@@ -6529,7 +6529,7 @@
     </message>
     <message>
         <source>VirtualBox User Manual</source>
-        <translation type="vanished">VirtualBox brugerhåndbog</translation>
+        <translation type="vanished">HevelVIRT brugerhåndbog</translation>
     </message>
     <message>
         <source>VirtualBox User Guide</source>
@@ -7872,7 +7872,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Hvis markeret, vil VirtualBox forsøge at finde de korrekte proxy-indstillinger, der tillader download af gæstetilføjelser eller opdateringer fra netværket.</translation>
+        <translation type="obsolete">Hvis markeret, vil HevelVIRT forsøge at finde de korrekte proxy-indstillinger, der tillader download af gæstetilføjelser eller opdateringer fra netværket.</translation>
     </message>
     <message>
         <source>&amp;Direct Connection to the Internet</source>
@@ -7880,7 +7880,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Hvis markeret, vil VirtualBox bruge en direkte internetforbindelse til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="obsolete">Hvis markeret, vil HevelVIRT bruge en direkte internetforbindelse til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
     <message>
         <source>&amp;Manual Proxy Configuration</source>
@@ -7888,7 +7888,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Hvis markeret, vil VirtualBox bruge de angivne proxy-indstillinger til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="obsolete">Hvis markeret, vil HevelVIRT bruge de angivne proxy-indstillinger til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
 </context>
 <context>
@@ -8067,7 +8067,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation type="vanished">Håndtering af &amp;VirtualBox</translation>
+        <translation type="vanished">Håndtering af &amp;HevelVIRT</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -8363,7 +8363,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Hvis markeret, vil VirtualBox forsøge at finde de korrekte proxy-indstillinger, der tillader download af gæstetilføjelser eller opdateringer fra netværket.</translation>
+        <translation type="vanished">Hvis markeret, vil HevelVIRT forsøge at finde de korrekte proxy-indstillinger, der tillader download af gæstetilføjelser eller opdateringer fra netværket.</translation>
     </message>
     <message>
         <source>&amp;Auto-detect Host Proxy Settings</source>
@@ -8371,7 +8371,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Hvis markeret, vil VirtualBox bruge en direkte internetforbindelse til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="vanished">Hvis markeret, vil HevelVIRT bruge en direkte internetforbindelse til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
     <message>
         <source>&amp;Direct Connection to the Internet</source>
@@ -8379,7 +8379,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="vanished">Hvis markeret, vil VirtualBox bruge de angivne proxy-indstillinger til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="vanished">Hvis markeret, vil HevelVIRT bruge de angivne proxy-indstillinger til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
     <message>
         <source>&amp;Manual Proxy Configuration</source>
@@ -8402,7 +8402,7 @@
     <name>UIGlobalSettingsUpdate</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="vanished">Hvis markeret, vil applikationen periodisk forbinde sig til VirtualBox&apos; websted for at kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="vanished">Hvis markeret, vil applikationen periodisk forbinde sig til HevelVIRT&apos; websted for at kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -8422,7 +8422,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Choose this if you only wish to be notified about stable updates to VirtualBox.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Vælg dette, hvis du kun ønsker besked om nye stabile opdateringer til VirtualBox.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Vælg dette, hvis du kun ønsker besked om nye stabile opdateringer til HevelVIRT.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Stable Release Versions</source>
@@ -8430,7 +8430,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Choose this if you wish to be notified about all new VirtualBox releases.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Vælg dette, hvis du ønsker besked om alle nye udgivelser af VirtualBox.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Vælg dette, hvis du ønsker besked om alle nye udgivelser af HevelVIRT.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;All New Releases</source>
@@ -8438,7 +8438,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Choose this to be notified about all new VirtualBox releases and pre-release versions of VirtualBox.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Vælg dette, hvis du ønsker besked om alle nye udgivelser af VirtualBox, inklusiv præudgivelsesversioner.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Vælg dette, hvis du ønsker besked om alle nye udgivelser af HevelVIRT, inklusiv præudgivelsesversioner.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>All New Releases and &amp;Pre-Releases</source>
@@ -10542,7 +10542,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="vanished">Vælger det virtuelle lydkorts type. Dette fortæller VirtualBox hvilken slags lydkort der skal stilles til rådighed for den virtuelle maskine.</translation>
+        <translation type="vanished">Vælger det virtuelle lydkorts type. Dette fortæller HevelVIRT hvilken slags lydkort der skal stilles til rådighed for den virtuelle maskine.</translation>
     </message>
     <message>
         <source>Selects the audio output driver. The &lt;b&gt;Null Audio Driver&lt;/b&gt; makes the guest see an audio card, however every access to it will be ignored.</source>
@@ -10645,7 +10645,7 @@
     </message>
     <message>
         <source>When checked, VirtualBox will record the virtual machine session as a video file.</source>
-        <translation type="vanished">Hvis markeret, vil VirtualBox optage sessionen i den virtuelle maskine i en videofil.</translation>
+        <translation type="vanished">Hvis markeret, vil HevelVIRT optage sessionen i den virtuelle maskine i en videofil.</translation>
     </message>
     <message>
         <source>&amp;Enable Video Capture</source>
@@ -10776,7 +10776,7 @@
     </message>
     <message>
         <source>Holds the filename VirtualBox uses to save the recorded content.</source>
-        <translation type="vanished">Navnet på filen som VirtualBox gemmer det optagede indhold i.</translation>
+        <translation type="vanished">Navnet på filen som HevelVIRT gemmer det optagede indhold i.</translation>
     </message>
     <message>
         <source>Selects the resolution (frame size) of the recorded video.</source>
@@ -10812,7 +10812,7 @@
     </message>
     <message>
         <source>Remote Display is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site as otherwise your VM will be started with Remote Display disabled.</source>
-        <translation>Fjernskærm er aktiveret for den virtuelle maskine. Dette kræver dog installation af &lt;i&gt;%1&lt;/i&gt;. Installér derfor udvidelsespakken fra VirtualBox&apos; downloadsted - ellers vil den virtuelle maskine starte uden understøttelse af fjernskærm.</translation>
+        <translation>Fjernskærm er aktiveret for den virtuelle maskine. Dette kræver dog installation af &lt;i&gt;%1&lt;/i&gt;. Installér derfor udvidelsespakken fra HevelVIRT&apos; downloadsted - ellers vil den virtuelle maskine starte uden understøttelse af fjernskærm.</translation>
     </message>
     <message>
         <source>%1 MB</source>
@@ -10832,7 +10832,7 @@
     </message>
     <message>
         <source>When checked, VirtualBox will record the audio stream to video file as well.</source>
-        <translation type="vanished">Hvis markeret, vil VirtualBox også optage lydstrømmen til videofilen.</translation>
+        <translation type="vanished">Hvis markeret, vil HevelVIRT også optage lydstrømmen til videofilen.</translation>
     </message>
     <message>
         <source>&amp;Record Audio</source>
@@ -10944,7 +10944,7 @@
     </message>
     <message>
         <source>You are trying to enable disk encryption for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site.</source>
-        <translation>Du forsøger at aktivere diskkryptering for den virtuelle maskine. Dette kræver dog installation af &lt;i&gt;%1&lt;/i&gt;. Installér derfor udvidelsespakken fra VirtualBox&apos; downloadsted.</translation>
+        <translation>Du forsøger at aktivere diskkryptering for den virtuelle maskine. Dette kræver dog installation af &lt;i&gt;%1&lt;/i&gt;. Installér derfor udvidelsespakken fra HevelVIRT&apos; downloadsted.</translation>
     </message>
     <message>
         <source>Disk encryption cipher type not specified.</source>
@@ -11010,7 +11010,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual network adapter. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation type="vanished">Vælger det virtuelle netværkskorttype. Dette fortæller VirtualBox hvilken slags netværkskort der skal stilles til rådighed for den virtuelle maskine.</translation>
+        <translation type="vanished">Vælger det virtuelle netværkskorttype. Dette fortæller HevelVIRT hvilken slags netværkskort der skal stilles til rådighed for den virtuelle maskine.</translation>
     </message>
     <message>
         <source>&amp;Attached to:</source>
@@ -11981,7 +11981,7 @@
     </message>
     <message>
         <source>USB 2.0/3.0 is currently enabled for this virtual machine. However, this requires the &lt;i&gt;%1&lt;/i&gt; to be installed. Please install the Extension Pack from the VirtualBox download site or disable USB 2.0/3.0 to be able to start the machine.</source>
-        <translation type="vanished">USB 2.0/3.0 er aktiveret for denne virtuelle maskine, men dette kræver at &lt;i&gt;%1&lt;/i&gt; installeres. Installér udvidelsespakken fra VirtualBox&apos; downloadsted eller deaktivér USB 2.0/3.0 for at kunne starte maskinen.</translation>
+        <translation type="vanished">USB 2.0/3.0 er aktiveret for denne virtuelle maskine, men dette kræver at &lt;i&gt;%1&lt;/i&gt; installeres. Installér udvidelsespakken fra HevelVIRT&apos; downloadsted eller deaktivér USB 2.0/3.0 for at kunne starte maskinen.</translation>
     </message>
     <message>
         <source>Add Empty Filter</source>
@@ -13079,27 +13079,27 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Information</translation>
+        <translation>HevelVIRT - Information</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Spørgsmål</translation>
+        <translation>HevelVIRT - Spørgsmål</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Advarsel</translation>
+        <translation>HevelVIRT - Advarsel</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Fejl</translation>
+        <translation>HevelVIRT - Fejl</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Alvorlig fejl</translation>
+        <translation>HevelVIRT - Alvorlig fejl</translation>
     </message>
     <message>
         <source>Do not show this message again</source>
@@ -13112,11 +13112,11 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kunne ikke initialisere COM eller finde VirtualBox&apos; COM-server. VirtualBox&apos; server kører muligvis ikke eller kunne ikke startes.&lt;/p&gt;&lt;p&gt;Applikationen afsluttes.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kunne ikke initialisere COM eller finde HevelVIRT&apos; COM-server. HevelVIRT&apos; server kører muligvis ikke eller kunne ikke startes.&lt;/p&gt;&lt;p&gt;Applikationen afsluttes.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>Kunne ikke sætte VirtualBox&apos; globale egenskaber.</translation>
+        <translation>Kunne ikke sætte HevelVIRT&apos; globale egenskaber.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -13286,7 +13286,7 @@
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>Du kører allerede den seneste version af VirtualBox.</translation>
+        <translation>Du kører allerede den seneste version af HevelVIRT.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have &lt;b&gt;clicked the mouse&lt;/b&gt; inside the Virtual Machine display or pressed the &lt;b&gt;host key&lt;/b&gt;. This will cause the Virtual Machine to &lt;b&gt;capture&lt;/b&gt; the host mouse pointer (only if the mouse pointer integration is not currently supported by the guest OS) and the keyboard, which will make them unavailable to other applications running on your host machine.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;host key&lt;/b&gt; at any time to &lt;b&gt;uncapture&lt;/b&gt; the keyboard and mouse (if it is captured) and return them to normal operation. The currently assigned host key is shown on the status bar at the bottom of the Virtual Machine window, next to the&amp;nbsp;&lt;img src=:/hostkey_16px.png/&gt;&amp;nbsp;icon. This icon, together with the mouse icon placed nearby, indicate the current keyboard and mouse capture state.&lt;/p&gt;</source>
@@ -13302,7 +13302,7 @@
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Der er udgivet en ny version af VirtualBox! Version &lt;b&gt;%1&lt;/b&gt; er tilgængelig fra &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Du kan downloade versionen med følgende link: &lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Der er udgivet en ny version af HevelVIRT! Version &lt;b&gt;%1&lt;/b&gt; er tilgængelig fra &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Du kan downloade versionen med følgende link: &lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Release</source>
@@ -13342,7 +13342,7 @@
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution has been stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt; and the image file &lt;tt&gt;VBox.png&lt;/tt&gt;, which you can find in the &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; directory, as well as a description of what you were doing when this error happened. Note that you can also access the above files by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; if you want to power off the machine or press &lt;b&gt;Ignore&lt;/b&gt; if you want to leave it as is for debugging. Please note that debugging requires special knowledge and tools, so it is recommended to press &lt;b&gt;OK&lt;/b&gt; now.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Der opstod en alvorlig fejl under afviklingen af den virtuelle maskine og afviklingen er stoppet.&lt;/p&gt;&lt;p&gt;For hjælp med dette, se under &lt;i&gt;Community&lt;/i&gt;-sektionen på &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; eller din support-kontrakt. Hav en kopi af logfilen &lt;tt&gt;VBox.log&lt;/tt&gt; og billedfilen &lt;tt&gt;VBox.png&lt;/tt&gt;, som du finder i kataloget &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; og en beskrivelse af hvad du gjorde da fejlen opstod, klar. Du kan også finde de nødvendige filer ved at vælge &lt;b&gt;Vis log&lt;/b&gt; fra menuen &lt;b&gt;Maskine&lt;/b&gt; i VirtualBox&apos; hovedvindue.&lt;/p&gt;&lt;p&gt;Tryk &lt;b&gt;OK&lt;/b&gt; for at slukke maskinen eller tryk &lt;b&gt;Fejlsøgning&lt;/b&gt;, hvis du vil efterlade maskinen i dens nuværende tilstand. Bemærk at fejlsøgning kræver særlig viden og værktøjer, så det anbefales at vælge &lt;b&gt;OK&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Der opstod en alvorlig fejl under afviklingen af den virtuelle maskine og afviklingen er stoppet.&lt;/p&gt;&lt;p&gt;For hjælp med dette, se under &lt;i&gt;Community&lt;/i&gt;-sektionen på &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; eller din support-kontrakt. Hav en kopi af logfilen &lt;tt&gt;VBox.log&lt;/tt&gt; og billedfilen &lt;tt&gt;VBox.png&lt;/tt&gt;, som du finder i kataloget &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; og en beskrivelse af hvad du gjorde da fejlen opstod, klar. Du kan også finde de nødvendige filer ved at vælge &lt;b&gt;Vis log&lt;/b&gt; fra menuen &lt;b&gt;Maskine&lt;/b&gt; i HevelVIRT&apos; hovedvindue.&lt;/p&gt;&lt;p&gt;Tryk &lt;b&gt;OK&lt;/b&gt; for at slukke maskinen eller tryk &lt;b&gt;Fejlsøgning&lt;/b&gt;, hvis du vil efterlade maskinen i dens nuværende tilstand. Bemærk at fejlsøgning kræver særlig viden og værktøjer, så det anbefales at vælge &lt;b&gt;OK&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>The following files already exist:&lt;br /&gt;&lt;br /&gt;%1&lt;br /&gt;&lt;br /&gt;Are you sure you want to replace them? Replacing them will overwrite their contents.</source>
@@ -13350,7 +13350,7 @@
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Du benytter en beta-version af VirtualBox. Denne version er ikke egnet til produktiv brug.</translation>
+        <translation>Du benytter en beta-version af HevelVIRT. Denne version er ikke egnet til produktiv brug.</translation>
     </message>
     <message>
         <source>You are trying to shut down the guest with the ACPI power button. This is currently not possible because the guest does not support software shutdown.</source>
@@ -13414,7 +13414,7 @@
     </message>
     <message>
         <source>You are running an EXPERIMENTAL build of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Du anvender en EKSPERIMENTAL byg af VirtualBox. Denne version er ikke egnet til produktivt brug.</translation>
+        <translation>Du anvender en EKSPERIMENTAL byg af HevelVIRT. Denne version er ikke egnet til produktivt brug.</translation>
     </message>
     <message>
         <source>Restore</source>
@@ -13523,7 +13523,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions do not appear to be available on this virtual machine, and shared folders cannot be used without them. To use shared folders inside the virtual machine, please install the Guest Additions if they are not installed, or re-install them if they are not working correctly, by selecting &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu. If they are installed but the machine is not yet fully started then shared folders will be available once it is.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;VirtualBox-gæstetilføjelser er tilsyneladende ikke tilgængelige på denne virtuelle maskine og delte mapper fungerer ikke uden. For at kunne anvende delte mapper i den virtuelle maskine, skal du installere gæstetilføjelserne, hvis de ikke er installeret eller geninstallere, hvis de ikke fungerer korrekt ved at vælge &lt;b&gt;Indsæt CD-aftryk med gæstetilføjelser&lt;/b&gt; fra menuen &lt;b&gt;Enheder&lt;/b&gt;. Delte mapper er først tilgængelige, når maskinen er startet helt op.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;HevelVIRT-gæstetilføjelser er tilsyneladende ikke tilgængelige på denne virtuelle maskine og delte mapper fungerer ikke uden. For at kunne anvende delte mapper i den virtuelle maskine, skal du installere gæstetilføjelserne, hvis de ikke er installeret eller geninstallere, hvis de ikke fungerer korrekt ved at vælge &lt;b&gt;Indsæt CD-aftryk med gæstetilføjelser&lt;/b&gt; fra menuen &lt;b&gt;Enheder&lt;/b&gt;. Delte mapper er først tilgængelige, når maskinen er startet helt op.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The virtual machine window will be now switched to &lt;b&gt;Seamless&lt;/b&gt; mode. You can go back to windowed mode at any time by pressing &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Note that the &lt;i&gt;Host&lt;/i&gt; key is currently defined as &lt;b&gt;%2&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Note that the main menu bar is hidden in seamless mode. You can access it by pressing &lt;b&gt;Host+Home&lt;/b&gt;.&lt;/p&gt;</source>
@@ -13539,7 +13539,7 @@
     </message>
     <message>
         <source>Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.</source>
-        <translation>Udvidelsespakker tilføjer ny funktionalitet til VirtualBox og kan indeholde system-programmer, som potentielt kan skade dit system. Gennemse beskrivelsen nedenfor og fortsæt kun hvis du har fået udvidelsespakken fra en troværdig kilde.</translation>
+        <translation>Udvidelsespakker tilføjer ny funktionalitet til HevelVIRT og kan indeholde system-programmer, som potentielt kan skade dit system. Gennemse beskrivelsen nedenfor og fortsæt kun hvis du har fået udvidelsespakken fra en troværdig kilde.</translation>
     </message>
     <message>
         <source>&amp;Upgrade</source>
@@ -13555,7 +13555,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to remove the VirtualBox extension pack &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Are you sure you want to proceed?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Du er ved at fjerne VirtualBox udvidelsespakken &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Er du sikker på, at du vil fortsætte?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Du er ved at fjerne HevelVIRT udvidelsespakken &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Er du sikker på, at du vil fortsætte?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>The extension pack &lt;br&gt;&lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;nobr&gt;&lt;br&gt; was installed successfully.</source>
@@ -13603,11 +13603,11 @@
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the &apos;vboxusers&apos; group.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">VirtualBox har ikke rettigheder til at tilgå USB-enheder. Du kan ændre dette ved at tilføje din bruger til gruppen &apos;vboxusers&apos;. Se dokumentationen for yderligere detaljer</translation>
+        <translation type="vanished">HevelVIRT har ikke rettigheder til at tilgå USB-enheder. Du kan ændre dette ved at tilføje din bruger til gruppen &apos;vboxusers&apos;. Se dokumentationen for yderligere detaljer</translation>
     </message>
     <message>
         <source>VirtualBox is not currently allowed to access USB devices.  You can change this by allowing your user to access the &apos;usbfs&apos; folder and files.  Please see the user manual for a more detailed explanation</source>
-        <translation type="vanished">VirtualBox har ikke rettigheder til at tilgå USB-enheder. Du kan ændre dette ved at tildele din bruger adgang til usbfs-mappen og filerne deri. Se dokumentationen for yderligere detaljer</translation>
+        <translation type="vanished">HevelVIRT har ikke rettigheder til at tilgå USB-enheder. Du kan ændre dette ved at tildele din bruger adgang til usbfs-mappen og filerne deri. Se dokumentationen for yderligere detaljer</translation>
     </message>
     <message>
         <source>The USB Proxy Service has not yet been ported to this host</source>
@@ -13648,7 +13648,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM because the VirtualBox global configuration directory &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; is not accessible. Please check the permissions of this directory and of its parent directory.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kunne ikke initialisere COM da VirtualBox globale konfigurationsmappe &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; ikke er tilgængelig. Kontroller rettighederne på denne mappe og overliggende mapper&lt;/p&gt;&lt;p&gt;Programmet afsluttes.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kunne ikke initialisere COM da HevelVIRT globale konfigurationsmappe &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; ikke er tilgængelig. Kontroller rettighederne på denne mappe og overliggende mapper&lt;/p&gt;&lt;p&gt;Programmet afsluttes.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You are about to remove following virtual machine items from the machine list:&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Do you wish to proceed?&lt;/p&gt;</source>
@@ -13738,15 +13738,15 @@
     </message>
     <message>
         <source>&lt;p&gt;Cannot start the VirtualBox Manager due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kan ikke starte håndtering af VirtualBox grundet lokale begrænsninger.&lt;/p&gt;&lt;p&gt;Applikationen afsluttes.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kan ikke starte håndtering af HevelVIRT grundet lokale begrænsninger.&lt;/p&gt;&lt;p&gt;Applikationen afsluttes.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kunne ikke finde en fil indeholdende sproget &lt;b&gt;%1&lt;/b&gt; i kataloget &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Applikationen vil midlertidigt bruge systemets standardsprog. Vælg et installeret sprog i sektionen &lt;b&gt;Sprog&lt;/b&gt; tilgængelig via menupunktet &lt;b&gt;Indstillinger&lt;/b&gt; i menuen &lt;b&gt;Fil&lt;/b&gt; i håndtering af VirtualBox.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kunne ikke finde en fil indeholdende sproget &lt;b&gt;%1&lt;/b&gt; i kataloget &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Applikationen vil midlertidigt bruge systemets standardsprog. Vælg et installeret sprog i sektionen &lt;b&gt;Sprog&lt;/b&gt; tilgængelig via menupunktet &lt;b&gt;Indstillinger&lt;/b&gt; i menuen &lt;b&gt;Fil&lt;/b&gt; i håndtering af HevelVIRT.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the VirtualBox Manager window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kunne ikke åbne sprogfilen &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;VirtualBox vil derfor midlertidigt bruge engelsk. Du kan vælge det rigtige sprog i afsnittet &lt;b&gt;Sprog&lt;/b&gt; tilgængelig via menupunktet &lt;b&gt;Indstillinger&lt;/b&gt; i menuen &lt;b&gt;Fil&lt;/b&gt;i håndtering af VirtualBox.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kunne ikke åbne sprogfilen &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;HevelVIRT vil derfor midlertidigt bruge engelsk. Du kan vælge det rigtige sprog i afsnittet &lt;b&gt;Sprog&lt;/b&gt; tilgængelig via menupunktet &lt;b&gt;Indstillinger&lt;/b&gt; i menuen &lt;b&gt;Fil&lt;/b&gt;i håndtering af HevelVIRT.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>There is no virtual machine with the identifier &lt;b&gt;%1&lt;/b&gt;.</source>
@@ -13842,7 +13842,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file.&lt;/p&gt;&lt;p&gt;Do you wish to download this disk image file from the Internet?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kunne ikke finde &lt;b&gt;VirtualBox-gæstetilføjelser&lt;/b&gt; diskaftrykket &lt;/p&gt;&lt;p&gt;Vil du downloade det fra internettet?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kunne ikke finde &lt;b&gt;HevelVIRT-gæstetilføjelser&lt;/b&gt; diskaftrykket &lt;/p&gt;&lt;p&gt;Vil du downloade det fra internettet?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Download</source>
@@ -13850,27 +13850,27 @@
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Er du sikker på, at du vil downloade &lt;b&gt;VirtualBox-gæstetilføjelser&lt;/b&gt; diskaftrykket fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (%2 bytes)?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Er du sikker på, at du vil downloade &lt;b&gt;HevelVIRT-gæstetilføjelser&lt;/b&gt; diskaftrykket fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (%2 bytes)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;VirtualBox-gæstetilføjelser&lt;/b&gt; diskaftrykket er blevet downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; men kan ikke gemmes lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Vælg en anden placering til filen.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;HevelVIRT-gæstetilføjelser&lt;/b&gt; diskaftrykket er blevet downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; men kan ikke gemmes lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Vælg en anden placering til filen.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not find the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this file from the Internet?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Kunne ikke finde &lt;b&gt;VirtualBox brugermanual&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Ønsker du at downloade denne fil fra internettet?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Kunne ikke finde &lt;b&gt;HevelVIRT brugermanual&lt;/b&gt; &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Ønsker du at downloade denne fil fra internettet?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the &lt;b&gt;VirtualBox User Manual&lt;/b&gt; from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (size %2 bytes)?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;Er du sikker på, at du vil downloade &lt;b&gt;VirtualBox brugermanual&lt;/b&gt; fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (%2 bytes)?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;Er du sikker på, at du vil downloade &lt;b&gt;HevelVIRT brugermanual&lt;/b&gt; fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; (%2 bytes)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; but can&apos;t be saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Please choose another location for that file.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;VirtualBox brugermanualen blev downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; men kunne ikke gemmes lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Vælg en anden placering til filen.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;HevelVIRT brugermanualen blev downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; men kunne ikke gemmes lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Vælg en anden placering til filen.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox User Manual has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;VirtualBox brugermanualen blev downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; og gemt lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;HevelVIRT brugermanualen blev downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; og gemt lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Close</source>
@@ -13902,7 +13902,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBoxClient COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kunne ikke oprette VirtualBox&apos; COM-objekt.&lt;/p&gt;&lt;p&gt;Applikationen afsluttes.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kunne ikke oprette HevelVIRT&apos; COM-objekt.&lt;/p&gt;&lt;p&gt;Applikationen afsluttes.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to set the global VirtualBox extra data for key &lt;i&gt;%1&lt;/i&gt; to value &lt;i&gt;{%2}&lt;/i&gt;.</source>
@@ -13918,7 +13918,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot will cause the state information saved in it to be lost, and storage data spread over several image files that VirtualBox has created together with the snapshot will be merged into one file. This can be a lengthy process, and the information in the snapshot cannot be recovered.&lt;/p&gt;&lt;/p&gt;Are you sure you want to delete the selected snapshot &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Når du sletter et øjebliksbillede, mistes informationen om dets tilstand. Data spredt over flere filer som VirtualBox har dannet sammen med øjebliksbilledet vil blive lagt sammen i én fil. Dette kan tage lang tid og informationen i øjebliksbilledet kan ikke genskabes.&lt;/p&gt;&lt;/p&gt;Er du sikker på, at du vil slette det valgte øjebliksbillede &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Når du sletter et øjebliksbillede, mistes informationen om dets tilstand. Data spredt over flere filer som HevelVIRT har dannet sammen med øjebliksbilledet vil blive lagt sammen i én fil. Dette kan tage lang tid og informationen i øjebliksbilledet kan ikke genskabes.&lt;/p&gt;&lt;/p&gt;Er du sikker på, at du vil slette det valgte øjebliksbillede &lt;b&gt;%1&lt;/b&gt;?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Deleting the snapshot %1 will temporarily need more storage space. In the worst case the size of image %2 will grow by %3, however on this filesystem there is only %4 free.&lt;/p&gt;&lt;p&gt;Running out of storage space during the merge operation can result in corruption of the image and the VM configuration, i.e. loss of the VM and its data.&lt;/p&gt;&lt;p&gt;You may continue with deleting the snapshot at your own risk.&lt;/p&gt;</source>
@@ -13986,7 +13986,7 @@
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution should be stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt;, which you can find in the virtual machine log directory, as well as a description of what you were doing when this error happened. Note that you can also access the above file by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to power off the machine.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Der opstod en kritisk fejl under afvikling af den virtuelle maskine og afviklingen stoppes derfor.&lt;/p&gt;&lt;p&gt;Prøv at finde hjælp i Fællesskab-afsnittet på &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; eller via din support-aftale. Beskriv hvad du gjorde da fejlen opstod og inkluder indholdet af logfilen &lt;tt&gt;VBox.log&lt;/tt&gt;, som du finder i den virtuelle maskine log-katalog. Du kan også finde filen ved at trykke på &lt;b&gt;Vis log&lt;/b&gt; i menuen &lt;b&gt;Maskine&lt;/b&gt; i VirtualBox&apos; hovedvindue&lt;/p&gt;&lt;p&gt;Tryk &lt;b&gt;OK&lt;/b&gt; for at slukke maskinen.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Der opstod en kritisk fejl under afvikling af den virtuelle maskine og afviklingen stoppes derfor.&lt;/p&gt;&lt;p&gt;Prøv at finde hjælp i Fællesskab-afsnittet på &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; eller via din support-aftale. Beskriv hvad du gjorde da fejlen opstod og inkluder indholdet af logfilen &lt;tt&gt;VBox.log&lt;/tt&gt;, som du finder i den virtuelle maskine log-katalog. Du kan også finde filen ved at trykke på &lt;b&gt;Vis log&lt;/b&gt; i menuen &lt;b&gt;Maskine&lt;/b&gt; i HevelVIRT&apos; hovedvindue&lt;/p&gt;&lt;p&gt;Tryk &lt;b&gt;OK&lt;/b&gt; for at slukke maskinen.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The virtual machine window will be now switched to &lt;b&gt;full-screen&lt;/b&gt; mode. You can go back to windowed mode at any time by pressing &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Note that the &lt;i&gt;Host&lt;/i&gt; key is currently defined as &lt;b&gt;%2&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Note that the main menu bar is hidden in full-screen mode. You can access it by pressing &lt;b&gt;Host+Home&lt;/b&gt;.&lt;/p&gt;</source>
@@ -14006,7 +14006,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to register this disk image file and insert it into the virtual optical drive?&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;&lt;b&gt;VirtualBox-gæstetilføjelser&lt;/b&gt; diskaftrykket er blevet downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; og gemt lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Vil du indsætte dette diskaftryk i det virtuelle optiske drev?&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;&lt;b&gt;HevelVIRT-gæstetilføjelser&lt;/b&gt; diskaftrykket er blevet downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; og gemt lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Vil du indsætte dette diskaftryk i det virtuelle optiske drev?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Drag and drop operation from host to guest failed.</source>
@@ -14034,7 +14034,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Failed to acquire the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Kunne ikke indhente VirtualBox COM-objekt.&lt;/p&gt;&lt;p&gt;Programmet afsluttes nu.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Kunne ikke indhente HevelVIRT COM-objekt.&lt;/p&gt;&lt;p&gt;Programmet afsluttes nu.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -14055,7 +14055,7 @@
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;VirtualBox Guest Additions&lt;/b&gt; disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;but the SHA-256 checksum verification failed.&lt;/p&gt;&lt;p&gt;Please do the download, installation and verification manually.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;&lt;b&gt;VirtualBox-gæstetilføjelser&lt;/b&gt;-diskaftrykket er blevet downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; og gemt lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;men bekræftelsen af SHA-256-tjeksum mislykkedes.&lt;/p&gt;&lt;p&gt;Udfør download, installation og bekræftelse manuelt.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;HevelVIRT-gæstetilføjelser&lt;/b&gt;-diskaftrykket er blevet downloadet fra &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;&lt;/nobr&gt; og gemt lokalt som &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;, &lt;/nobr&gt;men bekræftelsen af SHA-256-tjeksum mislykkedes.&lt;/p&gt;&lt;p&gt;Udfør download, installation og bekræftelse manuelt.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt; has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%2&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%3&lt;/b&gt;, &lt;/nobr&gt;but the SHA-256 checksum verification failed.&lt;/p&gt;&lt;p&gt;Please do the download, installation and verification manually.&lt;/p&gt;</source>
@@ -14123,7 +14123,7 @@
     </message>
     <message>
         <source>&lt;p&gt;You are about to install a VirtualBox extension pack. Extension packs complement the functionality of VirtualBox and can contain system level software that could be potentially harmful to your system. Please review the description below and only proceed if you have obtained the extension pack from a trusted source.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Du er ved at installere en udvidelsespakke til VirtualBox. Udvidelsespakker tilføjer ny funktionalitet til VirtualBox og kan indeholde systemprogrammer, som potentielt kan skade dit system. Gennemse beskrivelsen nedenfor og fortsæt kun hvis du har fået udvidelsespakken fra en troværdig kilde.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Navn:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Beskrivelse:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Du er ved at installere en udvidelsespakke til HevelVIRT. Udvidelsespakker tilføjer ny funktionalitet til HevelVIRT og kan indeholde systemprogrammer, som potentielt kan skade dit system. Gennemse beskrivelsen nedenfor og fortsæt kun hvis du har fået udvidelsespakken fra en troværdig kilde.&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Navn:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Beskrivelse:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;An older version of the extension pack is already installed, would you like to upgrade? &lt;p&gt;%1&lt;/p&gt;&lt;p&gt;&lt;table cellpadding=0 cellspacing=5&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Name:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;New Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Current Version:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Description:&amp;nbsp;&amp;nbsp;&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%5&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/p&gt;</source>
@@ -16992,7 +16992,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Hvis markeret, vil VirtualBox forsøge at finde de korrekte proxy-indstillinger, der tillader download af gæstetilføjelser eller opdateringer fra netværket.</translation>
+        <translation type="obsolete">Hvis markeret, vil HevelVIRT forsøge at finde de korrekte proxy-indstillinger, der tillader download af gæstetilføjelser eller opdateringer fra netværket.</translation>
     </message>
     <message>
         <source>&amp;Direct Connection to the Internet</source>
@@ -17000,7 +17000,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use direct Internet connection for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Hvis markeret, vil VirtualBox bruge en direkte internetforbindelse til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="obsolete">Hvis markeret, vil HevelVIRT bruge en direkte internetforbindelse til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
     <message>
         <source>&amp;Manual Proxy Configuration</source>
@@ -17008,7 +17008,7 @@
     </message>
     <message>
         <source>When chosen, VirtualBox will use the proxy settings supplied for tasks like downloading Guest Additions from the network or checking for updates.</source>
-        <translation type="obsolete">Hvis markeret, vil VirtualBox bruge de angivne proxy-indstillinger til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="obsolete">Hvis markeret, vil HevelVIRT bruge de angivne proxy-indstillinger til at downloade gæstetilføjelserne eller kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
     <message>
         <source>VirtualBox will try to auto-detect host proxy settings for tasks like downloading Guest Additions from the network or checking for updates</source>
@@ -17039,7 +17039,7 @@
     </message>
     <message>
         <source>When checked, VirtualBox will record the virtual machine session as a video file.</source>
-        <translation type="obsolete">Hvis markeret, vil VirtualBox optage sessionen i den virtuelle maskine i en videofil.</translation>
+        <translation type="obsolete">Hvis markeret, vil HevelVIRT optage sessionen i den virtuelle maskine i en videofil.</translation>
     </message>
     <message>
         <source>File &amp;Path:</source>
@@ -17047,7 +17047,7 @@
     </message>
     <message>
         <source>Holds the filename VirtualBox uses to save the recorded content.</source>
-        <translation type="obsolete">Navnet på filen som VirtualBox gemmer det optagede indhold i.</translation>
+        <translation type="obsolete">Navnet på filen som HevelVIRT gemmer det optagede indhold i.</translation>
     </message>
     <message>
         <source>User Defined</source>
@@ -17397,7 +17397,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="vanished">VirtualBox - %1</translation>
+        <translation type="vanished">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Proxy</source>
@@ -17698,7 +17698,7 @@
     <name>UIShortcutConfigurationEditor</name>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation type="unfinished">Håndtering af &amp;VirtualBox</translation>
+        <translation type="unfinished">Håndtering af &amp;HevelVIRT</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -18978,7 +18978,7 @@
     <name>UIToolsPaneGlobal</name>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;This window represents a set of global tools which are currently opened (or can be opened). They are not related to any particular machine but to the complete VM collection. For a list of currently available tools check the corresponding menu at the right side of the main tool bar located at the top of the window. This list will be extended with new tools in future releases.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for more information and latest news.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;h3&gt;Velkommen til VirtualBox!&lt;/h3&gt;&lt;p&gt;Dette vindue repræsenterer et sæt af globale værktøjer som er åbne (eller som kan åbnes). De har ikke relation til nogen bestemt maskine men til den komplette VM-samling. Tjek den tilhørende menu i højre side af hovedværktøjslinjen øverst i vinduet, for en liste over tilgængelige værktøjer. Listen udvides med nye værktøjer i fremtidige udgivelser.&lt;/p&gt;&lt;p&gt;Du kan trykke på &lt;b&gt;%1&lt;/b&gt;-tasten for at få hjælp med det samme, eller besøge &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for mere information og seneste nyt.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;h3&gt;Velkommen til HevelVIRT!&lt;/h3&gt;&lt;p&gt;Dette vindue repræsenterer et sæt af globale værktøjer som er åbne (eller som kan åbnes). De har ikke relation til nogen bestemt maskine men til den komplette VM-samling. Tjek den tilhørende menu i højre side af hovedværktøjslinjen øverst i vinduet, for en liste over tilgængelige værktøjer. Listen udvides med nye værktøjer i fremtidige udgivelser.&lt;/p&gt;&lt;p&gt;Du kan trykke på &lt;b&gt;%1&lt;/b&gt;-tasten for at få hjælp med det samme, eller besøge &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for mere information og seneste nyt.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Tool to observe virtual storage media. Reflects all the chains of &lt;u&gt;virtual disks&lt;/u&gt; you have registered (per each storage type) within your virtual machines and allows for media operations like &lt;u&gt;copy&lt;/u&gt;, &lt;u&gt;remove&lt;/u&gt;, &lt;u&gt;release&lt;/u&gt; (detach it from VMs where it is currently attached to) and observe their properties. Allows to &lt;u&gt;edit&lt;/u&gt; medium attributes like &lt;u&gt;type&lt;/u&gt;, &lt;u&gt;location/name&lt;/u&gt;, &lt;u&gt;description&lt;/u&gt; and &lt;u&gt;size&lt;/u&gt; (for dynamical storages only).</source>
@@ -18993,11 +18993,11 @@
     <name>UIToolsPaneMachine</name>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of this window lists all virtual machines and virtual machine groups on your computer. The list is empty now because you haven&apos;t created any virtual machines yet.&lt;/p&gt;&lt;p&gt;In order to create a new virtual machine, press the &lt;b&gt;New&lt;/b&gt; button in the main tool bar located at the top of the window.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for more information and latest news.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;h3&gt;Velkommen til VirtualBox!&lt;/h3&gt;&lt;p&gt;Den venstre del af vinduet viser alle virtuelle maskiner og grupper af virtuelle maskiner på din computer. Listen er tom nu fordi du endnu ikke har oprettet nogen virtuelle maskine.&lt;/p&gt;&lt;p&gt;Tryk på &lt;b&gt;Ny&lt;/b&gt;-knappen i hovedværktøjslinjen øverst i vinduet, for at oprette en ny virtuel maskine.&lt;/p&gt;&lt;p&gt;Du kan trykke på &lt;b&gt;%1&lt;/b&gt;-tasten for at få hjælp med det samme, eller besøge &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for mere information og seneste nyt.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;h3&gt;Velkommen til HevelVIRT!&lt;/h3&gt;&lt;p&gt;Den venstre del af vinduet viser alle virtuelle maskiner og grupper af virtuelle maskiner på din computer. Listen er tom nu fordi du endnu ikke har oprettet nogen virtuelle maskine.&lt;/p&gt;&lt;p&gt;Tryk på &lt;b&gt;Ny&lt;/b&gt;-knappen i hovedværktøjslinjen øverst i vinduet, for at oprette en ny virtuel maskine.&lt;/p&gt;&lt;p&gt;Du kan trykke på &lt;b&gt;%1&lt;/b&gt;-tasten for at få hjælp med det samme, eller besøge &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for mere information og seneste nyt.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of this window lists all virtual machines and virtual machine groups on your computer.&lt;/p&gt;&lt;p&gt;The right part of this window represents a set of tools which are currently opened (or can be opened) for the currently chosen machine. For a list of currently available tools check the corresponding menu at the right side of the main tool bar located at the top of the window. This list will be extended with new tools in future releases.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for more information and latest news.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;h3&gt;Velkommen til VirtualBox!&lt;/h3&gt;&lt;p&gt;Den venstre del af vinduet viser alle virtuelle maskiner og grupper af virtuelle maskiner på din computer.&lt;/p&gt;&lt;p&gt;Den højre del af vinduet repræsenterer et sæt af værktøjer som er åbne (eller som kan åbnes) for den valgte maskine. Tjek den tilhørende menu i højre side af hovedværktøjslinjen øverst i vinduet, for en liste over tilgængelige værktøjer. Listen udvides med nye værktøjer i fremtidige udgivelser.&lt;/p&gt;&lt;p&gt;Du kan trykke på &lt;b&gt;%1&lt;/b&gt;-tasten for at få hjælp med det samme, eller besøge &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for mere information og seneste nyt.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;h3&gt;Velkommen til HevelVIRT!&lt;/h3&gt;&lt;p&gt;Den venstre del af vinduet viser alle virtuelle maskiner og grupper af virtuelle maskiner på din computer.&lt;/p&gt;&lt;p&gt;Den højre del af vinduet repræsenterer et sæt af værktøjer som er åbne (eller som kan åbnes) for den valgte maskine. Tjek den tilhørende menu i højre side af hovedværktøjslinjen øverst i vinduet, for en liste over tilgængelige værktøjer. Listen udvides med nye værktøjer i fremtidige udgivelser.&lt;/p&gt;&lt;p&gt;Du kan trykke på &lt;b&gt;%1&lt;/b&gt;-tasten for at få hjælp med det samme, eller besøge &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for mere information og seneste nyt.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Tool to observe virtual machine (VM) details. Reflects groups of &lt;u&gt;properties&lt;/u&gt; for the currently chosen VM and allows basic operations on certain properties (like the machine storage devices).</source>
@@ -19627,7 +19627,7 @@
     <name>UIUpdateSettingsEditor</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="obsolete">Hvis markeret, vil applikationen periodisk forbinde sig til VirtualBox&apos; websted for at kontrollere om en nyere udgave er tilgængelig.</translation>
+        <translation type="obsolete">Hvis markeret, vil applikationen periodisk forbinde sig til HevelVIRT&apos; websted for at kontrollere om en nyere udgave er tilgængelig.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -19698,7 +19698,7 @@
     <name>UIUpdateStepVirtualBox</name>
     <message>
         <source>Checking for a new VirtualBox version...</source>
-        <translation type="vanished">Søger efter en ny version af VirtualBox...</translation>
+        <translation type="vanished">Søger efter en ny version af HevelVIRT...</translation>
     </message>
 </context>
 <context>
@@ -19938,7 +19938,7 @@
     </message>
     <message>
         <source>&lt;p&gt;Close the virtual machine windows but keep the virtual machine running.&lt;/p&gt;&lt;p&gt;You can use the VirtualBox Manager to return to running the virtual machine in a window.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Luk VM&apos;ens vinduer, men fortsæt afviklingen af den.&lt;/p&gt;&lt;p&gt;Du kan bruge håndtering af VirtualBox til at genskabe maskinens vindue på et senere tidspunkt.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Luk VM&apos;ens vinduer, men fortsæt afviklingen af den.&lt;/p&gt;&lt;p&gt;Du kan bruge håndtering af HevelVIRT til at genskabe maskinens vindue på et senere tidspunkt.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Sends the ACPI power button press event to the virtual machine.&lt;/p&gt;&lt;p&gt;Normally, the guest operating system running inside the virtual machine will detect this event and perform a clean shutdown procedure. This is a recommended way to turn off the virtual machine because all applications running inside it will get a chance to save their data and state.&lt;/p&gt;&lt;p&gt;If the machine doesn&apos;t respond to this action then the guest operating system may be misconfigured or doesn&apos;t understand ACPI power button events at all. In this case you should select the &lt;b&gt;Power off the machine&lt;/b&gt; action to stop virtual machine execution.&lt;/p&gt;</source>
@@ -20322,11 +20322,11 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="vanished">Gem VirtualBox-log som</translation>
+        <translation type="vanished">Gem HevelVIRT-log som</translation>
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="vanished">%1 - VirtualBox logfilsfremviser</translation>
+        <translation type="vanished">%1 - HevelVIRT logfilsfremviser</translation>
     </message>
     <message>
         <source>&amp;Refresh</source>
@@ -20473,7 +20473,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="unfinished">Gem VirtualBox-log som</translation>
+        <translation type="unfinished">Gem HevelVIRT-log som</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -21731,7 +21731,7 @@
     </message>
     <message>
         <source>&lt;p&gt;VirtualBox currently supports importing appliances saved in the Open Virtualization Format (OVF). To continue, select the file to import below.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;VirtualBox understøtter import af prækonfigurationer som er gemt i Open Virtualization Format (OVF). Vælg filen, som skal importeres.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;HevelVIRT understøtter import af prækonfigurationer som er gemt i Open Virtualization Format (OVF). Vælg filen, som skal importeres.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Open Virtualization Format (%1)</source>
@@ -21743,7 +21743,7 @@
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation>Disse virtuelle maskiner og deres konfiguration er en del af prækonfigurationen og kan importeres til VirtualBox. Du kan ændre de fleste af de viste egenskaber ved at dobbeltklikke på værdierne og deaktivere andre ved hjælp af afkrydsningsfelterne.</translation>
+        <translation>Disse virtuelle maskiner og deres konfiguration er en del af prækonfigurationen og kan importeres til HevelVIRT. Du kan ændre de fleste af de viste egenskaber ved at dobbeltklikke på værdierne og deaktivere andre ved hjælp af afkrydsningsfelterne.</translation>
     </message>
     <message>
         <source>Import Virtual Appliance</source>
@@ -22108,7 +22108,7 @@
     </message>
     <message>
         <source>Please choose a descriptive name for the new virtual machine and select the type of operating system you intend to install on it. The name you choose will be used throughout VirtualBox to identify this machine.</source>
-        <translation type="vanished">Vælg et beskrivende navn til den nye virtuelle maskine og vælg typen af styresystem du planlægger at installere på den. Det valgte navn vil blive brugt overalt i VirtualBox som identifikation af maskinen.</translation>
+        <translation type="vanished">Vælg et beskrivende navn til den nye virtuelle maskine og vælg typen af styresystem du planlægger at installere på den. Det valgte navn vil blive brugt overalt i HevelVIRT som identifikation af maskinen.</translation>
     </message>
     <message>
         <source>Memory size</source>
@@ -22497,11 +22497,11 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox - Om</translation>
+        <translation>HevelVIRT - Om</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>VirtualBox grafisk brugerflade</translation>
+        <translation>HevelVIRT grafisk brugerflade</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -23438,7 +23438,7 @@
     </message>
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
-        <translation type="vanished">VDI (VirtualBox diskaftryk)</translation>
+        <translation type="vanished">VDI (HevelVIRT diskaftryk)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -23881,7 +23881,7 @@
     <message>
         <source>VDI (VirtualBox Disk Image)</source>
         <comment>UIMediumFormat</comment>
-        <translation type="obsolete">VDI (VirtualBox diskaftryk)</translation>
+        <translation type="obsolete">VDI (HevelVIRT diskaftryk)</translation>
     </message>
     <message>
         <source>VMDK (Virtual Machine Disk)</source>
@@ -23928,7 +23928,7 @@
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>VirtualBox-licens</translation>
+        <translation>HevelVIRT-licens</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>

@@ -1,91 +1,61 @@
-# Oracle VirtualBox
+# HevelVIRT
 
-VirtualBox is a general-purpose full virtualization software for x86_64
-hardware (with version 7.1 additionally for macOS/Arm), targeted at laptop,
-desktop, server and embedded use.
+HevelVIRT is a general-purpose full virtualization software forked from
+**Oracle VirtualBox** (OSE base platform packages).
 
-It features a very user friendly graphical user interface and is available for
-many popular operating systems (Linux, Windows, macOS and Solaris). Flexible
-networking setup and interactive performance are the strong points.
+It provides a graphical user interface (Qt6) and command-line management tools
+(`VBoxManage`) for running virtual machines on x86_64 hosts.
 
-Anyone with the need to run multiple operating systems simultaneously with some
-basic knowledge about PCs and operating system installation can use it to
-reduce effort with a large number of tasks including software testing.
+## Origin & Attribution
 
-## Getting started
+HevelVIRT is a fork of **VirtualBox**:
 
-VirtualBox is a complex product with multiple dependencies, some of them
-specific to the operating system on which you want to run it.
+- Upstream repository: https://github.com/VirtualBox/virtualbox
+- Upstream documentation: https://docs.oracle.com/en/virtualization/virtualbox/index.html
 
-The basics for building VirtualBox are described on the [build
-instructions](https://www.virtualbox.org/wiki/Build_instructions) page.
+All original copyright notices in source files, documentation, and license
+files are preserved as required by the license.
 
-## Documentation
+## Building (Linux / Arch)
 
-The [VirtualBox User
-Guide](https://docs.oracle.com/en/virtualization/virtualbox/index.html)
-contains all information relevant for users, including the product features and
-their configuration.
+1. Initialize the `kBuild` submodule:
 
-For developers it is recommended to start with the [technical
-documentation](https://www.virtualbox.org/wiki/Technical_documentation) which
-contains links to a broad collection of pages related to development, covering
-many aspects of the project and its features.
+   ```bash
+   git submodule update --init --depth 1 kBuild
+   ```
 
-## Examples
+2. Configure:
 
-Tutorials on how to install and use Oracle VirtualBox are available at
-[Learn to Install Oracle VirtualBox and Run Virtual Machines](https://blogs.oracle.com/linux/post/learn-to-install-oracle-virtualbox-and-run-virtual-machines)
-and [Use Oracle VirtualBox on Oracle Linux](https://docs.oracle.com/en/learn/ol-vbox/index.html).
+   ```bash
+   ./configure.py --with-kbuild-path="$PWD/kBuild/kBuild" \
+       --disable-java --disable-gsoap --disable-gsoapsources \
+       --disable-makeself --disable-openwatcom \
+       --disable-dxmt --disable-dxvk --disable-libvncserver
+   ```
 
-## Help
+3. For local unprivileged development runs, create `LocalConfig.kmk`:
 
-Oracle customers with a support contract covering Oracle VirtualBox should
-reach out to [Oracle Support](https://www.oracle.com/support/).
+   ```makefile
+   VBOX_WITHOUT_HARDENING := 1
+   # On Arch Linux, Qt6 libexec tools (moc/uic/rcc) live in /usr/lib/qt6:
+   PATH_TOOL_QT6_LIBEXEC := /usr/lib/qt6
+   PATH_SDK_QT6_LIBEXEC := /usr/lib/qt6
+   ```
 
-Everyone can use the [VirtualBox Forums](https://forums.virtualbox.org/)
-for questions about the product or discussing its functionality. Open an [issue](https://github.com/VirtualBox/virtualbox/issues)
-for bug reports or request for enhancements. Report a security vulnerability
-according to the [Reporting Vulnerabilities Guide](https://www.oracle.com/corporate/security-practices/assurance/vulnerability/reporting.html).
+4. Build and run:
 
-## Contributing
-
-This project welcomes contributions from the community. Before submitting a
-pull request, please [review our contribution guide](./CONTRIBUTING.md)
-
-## Security
-
-Please consult the [security guide](./SECURITY.md) for our responsible security vulnerability disclosure process.
+   ```bash
+   source ./env.sh
+   kmk -j"$(nproc)"
+   ./out/linux.amd64/release/bin/VirtualBox
+   ```
 
 ## License
 
-The correct copyright notice format for both documentation and software is
+HevelVIRT is distributed under the **GNU General Public License v3.0**
+(see [COPYING](./COPYING) and [LICENSE.txt](./LICENSE.txt)).
 
-    Copyright (C) [year-]year Oracle and/or its affiliates.
-
-    This file is part of VirtualBox base platform packages, as
-    available from https://www.virtualbox.org.
-
-    This program is free software; you can redistribute it and/or
-    modify it under the terms of the GNU General Public License
-    as published by the Free Software Foundation, in version 3 of the
-    License.
-
-    This program is distributed in the hope that it will be useful, but
-    WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
-    General Public License for more details.
-
-    You should have received a copy of the GNU General Public License
-    along with this program; if not, see <https://www.gnu.org/licenses>.
-
-You must include the year the content was first released (on any platform) and
-the most recent year in which it was revised:
-
-    Copyright (C) 2025 Oracle and/or its affiliates.
-
-Released under the GNU General Public License v3.0 as shown at
-[COPYING](./COPYING) which contains clarifications regarding allowed licenses
-for other code using parts of the project which are covered by multiple
-licenses.
-
+- Original VirtualBox code: `Copyright (C) 2004-2026 Oracle and/or its affiliates.`
+- Certain VirtualBox header files carry an upstream GPL-3.0 / CDDL-1.0 dual-license exception (see [COPYING](./COPYING) and [COPYING.CDDL](./COPYING.CDDL)).
+- Third-party component licenses are documented in `doc/manual/en_US/dita/topics/licensing/vbox-base` (see [THIRD_PARTY_LICENSES.txt](./THIRD_PARTY_LICENSES.txt)).
+- HevelVIRT modifications are licensed under GPL-3.0-only.

@@ -98,7 +98,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - ajonaikainen virhe</translation>
+        <translation>HevelVIRT - ajonaikainen virhe</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -114,7 +114,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - virhe kohdassa %1</translation>
+        <translation>HevelVIRT - virhe kohdassa %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -740,7 +740,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="unfinished">&amp;VirtualBox-WWW-sivusto...</translation>
+        <translation type="unfinished">&amp;HevelVIRT-WWW-sivusto...</translation>
     </message>
     <message>
         <source>C&amp;heck for Updates...</source>
@@ -2755,7 +2755,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
@@ -3076,7 +3076,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="obsolete">Valitsee virtuaalisen äänikortin tyypin. Riippuen tästä arvosta, VirtualBox tarjoaa erityyppisiä äänilaitteita virtuaalikoneelle.</translation>
+        <translation type="obsolete">Valitsee virtuaalisen äänikortin tyypin. Riippuen tästä arvosta, HevelVIRT tarjoaa erityyppisiä äänilaitteita virtuaalikoneelle.</translation>
     </message>
     <message>
         <source>Audio &amp;Controller</source>
@@ -6377,11 +6377,11 @@
     </message>
     <message>
         <source>Downloading the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</source>
-        <translation type="obsolete">Lataa VirtualBox-asiakaslisäyksien CD-levykuva &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
+        <translation type="obsolete">Lataa HevelVIRT-asiakaslisäyksien CD-levykuva &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
     </message>
     <message>
         <source>Cancel the VirtualBox Guest Additions disk image file download</source>
-        <translation type="obsolete">Peru VirtualBox-asiakaslisäyksien CD-levykuvan lataus</translation>
+        <translation type="obsolete">Peru HevelVIRT-asiakaslisäyksien CD-levykuvan lataus</translation>
     </message>
     <message>
         <source>The download process has been cancelled by the user.</source>
@@ -6408,11 +6408,11 @@
     </message>
     <message>
         <source>Downloading the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</source>
-        <translation type="obsolete">Noudetaan VirtualBox-asiakaslisäosien CD-levykuva &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
+        <translation type="obsolete">Noudetaan HevelVIRT-asiakaslisäosien CD-levykuva &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;...&lt;/nobr&gt;</translation>
     </message>
     <message>
         <source>Cancel the VirtualBox Guest Additions disk image file download</source>
-        <translation type="obsolete">Peru VirtualBox-asiakaslisäosien CD-levykuvan nouto</translation>
+        <translation type="obsolete">Peru HevelVIRT-asiakaslisäosien CD-levykuvan nouto</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to save the downloaded file as &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;</source>
@@ -6628,7 +6628,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Please specify a filename into which the appliance information will be written. Currently VirtualBox supports the Open Virtualization Format (OVF).</source>
-        <translation type="obsolete">Valitse tiedostonimi, johon laitteistokuvan tiedot kirjoitetaan. Tällä hetkellä VirtualBox tulee avointa virtualisointimuotoa (OVF).</translation>
+        <translation type="obsolete">Valitse tiedostonimi, johon laitteistokuvan tiedot kirjoitetaan. Tällä hetkellä HevelVIRT tulee avointa virtualisointimuotoa (OVF).</translation>
     </message>
     <message>
         <source>&amp;Export &gt;</source>
@@ -9298,7 +9298,7 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Tämä apulainen auttaa laitteistokuvan tuonnissa. &lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Siirry apulaisen seuraavalle sivulle &lt;span style=&quot; font-weight:600;&quot;&gt;Seuraava&lt;/span&gt;-napista ja edelliselle sivulle &lt;span style=&quot; font-weight:600;&quot;&gt;Takaisin&lt;/span&gt;-napista.&lt;/p&gt;
-&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Jotta voisit tuoda laitteistokuvan, sinun täytyy ensin valita sen määrittävä tiedosto. Tällä hetkellä VirtualBox tukee avoimen virtualisointimuodon mukaisia tiedostoja (OVF). Valitse tuotava tiedosto alla olevasta luettelosta jatkaaksesi:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Jotta voisit tuoda laitteistokuvan, sinun täytyy ensin valita sen määrittävä tiedosto. Tällä hetkellä HevelVIRT tukee avoimen virtualisointimuodon mukaisia tiedostoja (OVF). Valitse tuotava tiedosto alla olevasta luettelosta jatkaaksesi:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt; &amp;Back</source>
@@ -10288,7 +10288,7 @@ p, li { white-space: pre-wrap; }
     <name>UIMachineLogic</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>Snapshot %1</source>
@@ -10362,7 +10362,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="vanished">Valitsee virtuaalisen äänikortin tyypin. Riippuen tästä arvosta, VirtualBox tarjoaa erityyppisiä äänilaitteita virtuaalikoneelle.</translation>
+        <translation type="vanished">Valitsee virtuaalisen äänikortin tyypin. Riippuen tästä arvosta, HevelVIRT tarjoaa erityyppisiä äänilaitteita virtuaalikoneelle.</translation>
     </message>
     <message>
         <source>Extended Features:</source>
@@ -10624,7 +10624,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Defines the type of the virtual IDE controller. Depending on this value, VirtualBox will provide different virtual IDE hardware devices to the guest OS.</source>
-        <translation type="obsolete">Määrittää virtuaalisen IDE-ohjaimen tyypin. Tästä arvosta riippuen VirtualBox näyttää erityyppisen IDE-ohjaimen virtuaalikoneelle.</translation>
+        <translation type="obsolete">Määrittää virtuaalisen IDE-ohjaimen tyypin. Tästä arvosta riippuen HevelVIRT näyttää erityyppisen IDE-ohjaimen virtuaalikoneelle.</translation>
     </message>
     <message>
         <source>&amp;IDE Controller Type:</source>
@@ -10799,7 +10799,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Selects the type of the virtual network adapter. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation type="vanished">Valitsee virtuaalisen verkkosovittimen tyypin. Tästä arvosta riippuen VirtualBox tarjoaa erilaisia verkkolaitteita virtuaalikoneelle.</translation>
+        <translation type="vanished">Valitsee virtuaalisen verkkosovittimen tyypin. Tästä arvosta riippuen HevelVIRT tarjoaa erilaisia verkkolaitteita virtuaalikoneelle.</translation>
     </message>
     <message>
         <source>&amp;Attached to:</source>
@@ -11371,7 +11371,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Defines the type of the virtual IDE controller. Depending on this value, VirtualBox will provide different virtual IDE hardware devices to the guest OS.</source>
-        <translation type="obsolete">Määrittää virtuaalisen IDE-ohjaimen tyypin. Tästä arvosta riippuen VirtualBox näyttää erityyppisen IDE-ohjaimen virtuaalikoneelle.</translation>
+        <translation type="obsolete">Määrittää virtuaalisen IDE-ohjaimen tyypin. Tästä arvosta riippuen HevelVIRT näyttää erityyppisen IDE-ohjaimen virtuaalikoneelle.</translation>
     </message>
     <message>
         <source>Add Attachment</source>
@@ -12485,27 +12485,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - tietoja</translation>
+        <translation>HevelVIRT - tietoja</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - kysymys</translation>
+        <translation>HevelVIRT - kysymys</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - varoitus</translation>
+        <translation>HevelVIRT - varoitus</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - virhe</translation>
+        <translation>HevelVIRT - virhe</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - kriittinen virhe</translation>
+        <translation>HevelVIRT - kriittinen virhe</translation>
     </message>
     <message>
         <source>Do not show this message again</source>
@@ -12534,7 +12534,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;COM-alustus epäonistui, tai VirtualBoxin COM-palvelinta ei löytynyt. Mitä luultavimmin VirtualBox-palvelin ei ole käynnissä tai sen käynnistys epäonnistui.&lt;/p&gt;&lt;p&gt;Ohjelma lopetetaan nyt.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;COM-alustus epäonistui, tai VirtualBoxin COM-palvelinta ei löytynyt. Mitä luultavimmin HevelVIRT-palvelin ei ole käynnissä tai sen käynnistys epäonnistui.&lt;/p&gt;&lt;p&gt;Ohjelma lopetetaan nyt.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -12546,7 +12546,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Could not access USB on the host system, because neither the USB file system (usbfs) nor the DBus and hal services are currently available. If you wish to use host USB devices inside guest systems, you must correct this and restart VirtualBox.</source>
-        <translation type="obsolete">Isäntäjärjestelmän USB-laitteisiin ei päästä käsiksi, koska USB-tiedostojärjestelmä (usbfs) tai DBUS -ja HAL-palvelut eivät ole käytettävissä. Jos haluat käyttää isäntäkoneen USB-laitteita virtuaalikoneista, sinun täytyy korjata tämä ongelma ja käynnistää VirtualBox uudestaan.</translation>
+        <translation type="obsolete">Isäntäjärjestelmän USB-laitteisiin ei päästä käsiksi, koska USB-tiedostojärjestelmä (usbfs) tai DBUS -ja HAL-palvelut eivät ole käytettävissä. Jos haluat käyttää isäntäkoneen USB-laitteita virtuaalikoneista, sinun täytyy korjata tämä ongelma ja käynnistää HevelVIRT uudestaan.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -12868,7 +12868,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Failed to register the VirtualBox product&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;VirtualBox-tuotteen rekisteröinti epäonnistui&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;HevelVIRT-tuotteen rekisteröinti epäonnistui&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to save the global VirtualBox settings to &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;</source>
@@ -13054,7 +13054,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="obsolete">&amp;VirtualBox-WWW-sivusto...</translation>
+        <translation type="obsolete">&amp;HevelVIRT-WWW-sivusto...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
@@ -13070,7 +13070,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">R&amp;ekisteröi VirtualBox...</translation>
+        <translation type="obsolete">R&amp;ekisteröi HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
@@ -13224,7 +13224,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Your existing VirtualBox settings files were automatically converted from the old format to a new format required by the new version of VirtualBox.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to start VirtualBox now or press &lt;b&gt;More&lt;/b&gt; if you want to get more information about what files were converted and access additional actions.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;Exit&lt;/b&gt; to terminate the VirtualBox application without saving the results of the conversion to disk.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Aikaisemmat VirtualBoxin asetuksesi on muunnettu automaattisesti uuden VirtualBoxin vaatimaan uuteen muotoon.&lt;/p&gt;&lt;p&gt;Paina nappia &lt;b&gt;OK&lt;/b&gt; käynnistääksesi VirtualBox heti, tai paina nappia &lt;b&gt;Lisätietoja&lt;/b&gt;, jos haluat tietää lisää muunnetuista tiedostoista ja päästä käsiksi muihin valintoihin.&lt;/p&gt;&lt;p&gt;Paina nappia &lt;b&gt;Sulje&lt;/b&gt;, jos haluat keskeyttää VirtualBoxin tallentamatta muunnoksen tuloksia levylle.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Aikaisemmat VirtualBoxin asetuksesi on muunnettu automaattisesti uuden VirtualBoxin vaatimaan uuteen muotoon.&lt;/p&gt;&lt;p&gt;Paina nappia &lt;b&gt;OK&lt;/b&gt; käynnistääksesi HevelVIRT heti, tai paina nappia &lt;b&gt;Lisätietoja&lt;/b&gt;, jos haluat tietää lisää muunnetuista tiedostoista ja päästä käsiksi muihin valintoihin.&lt;/p&gt;&lt;p&gt;Paina nappia &lt;b&gt;Sulje&lt;/b&gt;, jos haluat keskeyttää VirtualBoxin tallentamatta muunnoksen tuloksia levylle.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;More</source>
@@ -13242,7 +13242,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;li&gt;&lt;b&gt;Exit&lt;/b&gt; to terminate VirtualBox without saving the results of the conversion to disk.&lt;/li&gt;</source>
-        <translation type="obsolete">&lt;li&gt;&lt;b&gt;Sulje&lt;/b&gt; VirtualBox tallentamatta muunnoksen tuloksia levylle.&lt;/li&gt;</translation>
+        <translation type="obsolete">&lt;li&gt;&lt;b&gt;Sulje&lt;/b&gt; HevelVIRT tallentamatta muunnoksen tuloksia levylle.&lt;/li&gt;</translation>
     </message>
     <message>
         <source>O&amp;verwrite</source>
@@ -17420,7 +17420,7 @@ Kaikki VirtualBoxin komponentit käyttävät sitä koneen tunnistukseen.&lt;/p&g
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
 </context>
 <context>
@@ -20018,11 +20018,11 @@ Kaikki VirtualBoxin komponentit käyttävät sitä koneen tunnistukseen.&lt;/p&g
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Tallenna VirtualBox-loki nimellä</translation>
+        <translation type="obsolete">Tallenna HevelVIRT-loki nimellä</translation>
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - VirtualBox-lokikatselin</translation>
+        <translation type="obsolete">%1 - HevelVIRT-lokikatselin</translation>
     </message>
     <message>
         <source>&amp;Refresh</source>
@@ -20157,7 +20157,7 @@ Kaikki VirtualBoxin komponentit käyttävät sitä koneen tunnistukseen.&lt;/p&g
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="unfinished">Tallenna VirtualBox-loki nimellä</translation>
+        <translation type="unfinished">Tallenna HevelVIRT-loki nimellä</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -21755,7 +21755,7 @@ Kaikki VirtualBoxin komponentit käyttävät sitä koneen tunnistukseen.&lt;/p&g
     <message>
         <source>&lt;qt&gt;VirtualBox Graphical User Interface Version %1&lt;br&gt;
 %2&lt;/qt&gt;</source>
-        <translation type="obsolete">&lt;qt&gt;VirtualBox - graafinen käyttöliittymä; versio %1&lt;br&gt;
+        <translation type="obsolete">&lt;qt&gt;HevelVIRT - graafinen käyttöliittymä; versio %1&lt;br&gt;
 %2&lt;/qt&gt;</translation>
     </message>
     <message>
@@ -21771,12 +21771,12 @@ Kaikki VirtualBoxin komponentit käyttävät sitä koneen tunnistukseen.&lt;/p&g
     <name>VBoxAboutNonOSEDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation type="obsolete">VirtualBox - tietoja</translation>
+        <translation type="obsolete">HevelVIRT - tietoja</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface
 Version %1</source>
-        <translation type="obsolete">VirtualBox - graafinen käyttöliittymä; versio %1</translation>
+        <translation type="obsolete">HevelVIRT - graafinen käyttöliittymä; versio %1</translation>
     </message>
 </context>
 <context>
@@ -21938,11 +21938,11 @@ Version %1</source>
     </message>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>innotek VirtualBox</source>
-        <translation type="obsolete">innotek VirtualBox</translation>
+        <translation type="obsolete">innotek HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Fullscreen Mode</source>
@@ -22101,7 +22101,7 @@ Version %1</source>
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="obsolete">&amp;VirtualBox-WWW-sivusto...</translation>
+        <translation type="obsolete">&amp;HevelVIRT-WWW-sivusto...</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
@@ -22260,7 +22260,7 @@ Version %1</source>
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source>Switch to seamless desktop integration mode</source>
@@ -22376,7 +22376,7 @@ Version %1</source>
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">R&amp;ekisteröi VirtualBox...</translation>
+        <translation type="obsolete">R&amp;ekisteröi HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
@@ -22760,7 +22760,7 @@ Version %1</source>
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
 </context>
 <context>
@@ -24222,7 +24222,7 @@ Version %1</source>
     </message>
     <message>
         <source>VirtualBox Preferences</source>
-        <translation type="obsolete">VirtualBox-asetukset</translation>
+        <translation type="obsolete">HevelVIRT-asetukset</translation>
     </message>
     <message>
         <source>New Filter %1</source>
@@ -24735,11 +24735,11 @@ Version %1</source>
     <name>VBoxSelectorWnd</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>innotek VirtualBox</source>
-        <translation type="obsolete">innotek VirtualBox</translation>
+        <translation type="obsolete">innotek HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Details</source>
@@ -24864,7 +24864,7 @@ Version %1</source>
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="obsolete">&amp;VirtualBox-WWW-sivusto...</translation>
+        <translation type="obsolete">&amp;HevelVIRT-WWW-sivusto...</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
@@ -24944,7 +24944,7 @@ Version %1</source>
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">R&amp;ekisteröi VirtualBox...</translation>
+        <translation type="obsolete">R&amp;ekisteröi HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
@@ -24984,7 +24984,7 @@ Version %1</source>
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source>Display the Virtual Media Manager window</source>
@@ -25708,7 +25708,7 @@ to access it from a Linux OS. This feature requires Guest Additions.&lt;/qt&gt;<
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - VirtualBox-lokikatselin</translation>
+        <translation type="obsolete">%1 - HevelVIRT-lokikatselin</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -25716,7 +25716,7 @@ to access it from a Linux OS. This feature requires Guest Additions.&lt;/qt&gt;<
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Tallenna VirtualBox-loki nimellä</translation>
+        <translation type="obsolete">Tallenna HevelVIRT-loki nimellä</translation>
     </message>
     <message>
         <source>Help</source>
@@ -26308,7 +26308,7 @@ to access it from a Linux OS. This feature requires Guest Additions.&lt;/qt&gt;<
     </message>
     <message>
         <source>VirtualBox Host Interface %1</source>
-        <translation type="obsolete">VirtualBox-isäntäkoneen liitäntä %1</translation>
+        <translation type="obsolete">HevelVIRT-isäntäkoneen liitäntä %1</translation>
     </message>
     <message>
         <source>9</source>

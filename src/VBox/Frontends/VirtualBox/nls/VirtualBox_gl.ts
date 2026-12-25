@@ -56,7 +56,7 @@
     </message>
     <message>
         <source>VirtualBox - Error In %1</source>
-        <translation>VirtualBox - Erro en %1</translation>
+        <translation>HevelVIRT - Erro en %1</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;b&gt;%1 (rc=%2)&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -64,7 +64,7 @@
     </message>
     <message>
         <source>Please try reinstalling VirtualBox.</source>
-        <translation>Unha solución podería ser a reinstalación do VirtualBox.</translation>
+        <translation>Unha solución podería ser a reinstalación do HevelVIRT.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.&lt;br/&gt;&lt;br/&gt;There are known problems with Linux 2.6.29. If you are running such a kernel, please edit /usr/src/vboxdrv-*/Makefile and enable &lt;i&gt;VBOX_USE_INSERT_PAGE = 1&lt;/i&gt;. After that, re-compile the kernel module by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root.</source>
@@ -72,7 +72,7 @@
     </message>
     <message>
         <source>The VirtualBox Linux kernel driver (vboxdrv) is either not loaded or there is a permission problem with /dev/vboxdrv. Please reinstall the kernel module by executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;as root. Users of Ubuntu, Fedora or Mandriva should install the DKMS package first. This package keeps track of Linux kernel changes and recompiles the vboxdrv kernel module if necessary.</source>
-        <translation type="obsolete">O controlador do núcleo Linux de VirtualBox (vboxdrv) non está cargado ou existe un problema cos permisos de /dev/vboxdrv. Reconfigura o módulo do núcleo executando&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;como usuario root. Usuarios de Ubuntu, Fedora ou Mandriva deberían instalar primeiro o paquete DKMS. Este paquete vixía os cambios do núcleo Linux e recompila o módulo do núcleo vboxdrv se é necesario.</translation>
+        <translation type="obsolete">O controlador do núcleo Linux de HevelVIRT (vboxdrv) non está cargado ou existe un problema cos permisos de /dev/vboxdrv. Reconfigura o módulo do núcleo executando&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;como usuario root. Usuarios de Ubuntu, Fedora ou Mandriva deberían instalar primeiro o paquete DKMS. Este paquete vixía os cambios do núcleo Linux e recompila o módulo do núcleo vboxdrv se é necesario.</translation>
     </message>
     <message>
         <source>Make sure the kernel module has been loaded successfully.</source>
@@ -80,7 +80,7 @@
     </message>
     <message>
         <source>VirtualBox - Runtime Error</source>
-        <translation>VirtualBox - Erro en tempo de execución</translation>
+        <translation>HevelVIRT - Erro en tempo de execución</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cannot access the kernel driver!&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;</source>
@@ -96,11 +96,11 @@
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Please try completely uninstalling and reinstalling VirtualBox.</source>
-        <translation>Os módulos de VirtualBox do núcleo non se axustan a esta versión de VirtualBox. Polo visto a instalación de Virtualbox non foi correcta. Unha solución podería ser desinstalar completamente VirtualBox e a súa reinstalación.</translation>
+        <translation>Os módulos de HevelVIRT do núcleo non se axustan a esta versión de HevelVIRT. Polo visto a instalación de Virtualbox non foi correcta. Unha solución podería ser desinstalar completamente HevelVIRT e a súa reinstalación.</translation>
     </message>
     <message>
         <source>The VirtualBox kernel modules do not match this version of VirtualBox. The installation of VirtualBox was apparently not successful. Executing&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;may correct this. Make sure that you do not mix the OSE version and the PUEL version of VirtualBox.</source>
-        <translation type="vanished">Os módulos de VirtualBox do núcleo non se axustan a esta versión de VirtualBox. Polo visto a instalación de Virtualbox non foi correcta. Ao executar&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;debería arranxarse este problema. Asegúrese de que non mestura a versión OSE e a versión PUEL de VirtualBox.</translation>
+        <translation type="vanished">Os módulos de HevelVIRT do núcleo non se axustan a esta versión de HevelVIRT. Polo visto a instalación de Virtualbox non foi correcta. Ao executar&lt;br/&gt;&lt;br/&gt;  &lt;font color=blue&gt;&apos;/sbin/rcvboxdrv setup&apos;&lt;/font&gt;&lt;br/&gt;&lt;br/&gt;debería arranxarse este problema. Asegúrese de que non mestura a versión OSE e a versión PUEL de HevelVIRT.</translation>
     </message>
     <message>
         <source>This error means that the kernel driver was either not able to allocate enough memory or that some mapping operation failed.</source>
@@ -604,7 +604,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation type="unfinished">Abre o navegador e vai ao sitio web do produto VirtualBox</translation>
+        <translation type="unfinished">Abre o navegador e vai ao sitio web do produto HevelVIRT</translation>
     </message>
     <message>
         <source>Go back to showing all suppressed warnings and messages</source>
@@ -612,7 +612,7 @@
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation type="unfinished">Comproba se hai unha nova versión de VirtualBox</translation>
+        <translation type="unfinished">Comproba se hai unha nova versión de HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
@@ -646,7 +646,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation type="unfinished">Importa un servizo virtualizado (appliance) no VirtualBox</translation>
+        <translation type="unfinished">Importa un servizo virtualizado (appliance) no HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Export Appliance...</source>
@@ -654,7 +654,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation type="unfinished">Exportar un servizo virtualizado (Appliance) desde máquinas virtuais de VirtualBox</translation>
+        <translation type="unfinished">Exportar un servizo virtualizado (Appliance) desde máquinas virtuais de HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Preferences...</source>
@@ -723,7 +723,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="unfinished">Sitio web de &amp;VirtualBox...</translation>
+        <translation type="unfinished">Sitio web de &amp;HevelVIRT...</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -2733,7 +2733,7 @@
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>VirtualBox - Preferences</source>
@@ -3046,7 +3046,7 @@
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="obsolete">Seleccione o tipo da tarxeta de son virtual. Dependendo deste valor, VirtualBox proporcionará diferente hardware de audio á máquina virtual.</translation>
+        <translation type="obsolete">Seleccione o tipo da tarxeta de son virtual. Dependendo deste valor, HevelVIRT proporcionará diferente hardware de audio á máquina virtual.</translation>
     </message>
     <message>
         <source>Audio &amp;Controller</source>
@@ -7546,7 +7546,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;You have started a newly created virtual machine for the first time. This wizard will help you to perform the steps necessary for booting an operating system of your choice on the virtual machine.&lt;/p&gt;&lt;p&gt;Note that you will not be able to install an operating system into this virtual machine right now because you did not attach any hard disk to it. If this is not what you want, you can cancel the execution of this wizard, select &lt;b&gt;Settings&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window to access the settings window of this machine and change the hard disk configuration.&lt;/p&gt;&lt;p&gt;Use the &lt;b&gt;Next&lt;/b&gt; button to go to the next page of the wizard and the &lt;b&gt;Back&lt;/b&gt; button to return to the previous page. You can also press &lt;b&gt;Cancel&lt;/b&gt; if you want to cancel the execution of this wizard.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Iniciou por primeira vez unha máquina virtual creada recentemente. Este asistente axudárao a efectuar os pasos necesarios para iniciar un sistema operativo da súa escolla na máquina virtual.&lt;/p&gt;&lt;p&gt;Nota que agora non poderá instalar un sistema operativo nesta máquina virtual porque non conectou ningún disco ríxido a máquina. Se non é isto o que quere, pode cancelar a execución deste asistente. Seleccione &lt;b&gt;Configuracións&lt;/b&gt; desde o menú &lt;b&gt;Máquina&lt;/b&gt; da xanela principal de VirtualBox para acceder ao diálogo de configuracións desta máquina e cambiar a configuración do disco ríxido.&lt;/p&gt;&lt;p&gt;Empregue o botón &lt;b&gt;Seguinte&lt;/b&gt; para ir á seguinte páxina do asistente e o botón &lt;b&gt;Volver&lt;/b&gt; para regresar á páxina anterior. Tamén pode premer en &lt;b&gt;Cancelar&lt;/b&gt; se quere cancelar a execución deste asistente.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Iniciou por primeira vez unha máquina virtual creada recentemente. Este asistente axudárao a efectuar os pasos necesarios para iniciar un sistema operativo da súa escolla na máquina virtual.&lt;/p&gt;&lt;p&gt;Nota que agora non poderá instalar un sistema operativo nesta máquina virtual porque non conectou ningún disco ríxido a máquina. Se non é isto o que quere, pode cancelar a execución deste asistente. Seleccione &lt;b&gt;Configuracións&lt;/b&gt; desde o menú &lt;b&gt;Máquina&lt;/b&gt; da xanela principal de HevelVIRT para acceder ao diálogo de configuracións desta máquina e cambiar a configuración do disco ríxido.&lt;/p&gt;&lt;p&gt;Empregue o botón &lt;b&gt;Seguinte&lt;/b&gt; para ir á seguinte páxina do asistente e o botón &lt;b&gt;Volver&lt;/b&gt; para regresar á páxina anterior. Tamén pode premer en &lt;b&gt;Cancelar&lt;/b&gt; se quere cancelar a execución deste asistente.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Select the type of media you would like to use for booting an operating system.&lt;/p&gt;</source>
@@ -8601,7 +8601,7 @@ p, li { white-space: pre-wrap; }
     <name>UIGlobalSettingsUpdate</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="vanished">Cando está marcada, o aplicativo conectarase periodicamente ao sitio web de VirtualBox e comprobará se unha nova versión de VirtualBox está dispoñíbel.</translation>
+        <translation type="vanished">Cando está marcada, o aplicativo conectarase periodicamente ao sitio web de HevelVIRT e comprobará se unha nova versión de HevelVIRT está dispoñíbel.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -9533,7 +9533,7 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Este asistente guiarao a través do proceso de importación dun servizo virtualizado. &lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Empregue o botón &lt;span style=&quot; font-weight:600;&quot;&gt;Seguinte&lt;/span&gt; para ir á seguinte páxina do asistente e o botón &lt;span style=&quot; font-weight:600;&quot;&gt;Volver&lt;/span&gt; para regresar á páxina anterior.&lt;/p&gt;
-&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Para importar un servizo virtualizado ten que seleccionar un ficheiro que describe o servizo virtualizado primeiro. Actualmente VirtualBox admite o formato aberto de virtualización ou Open Virtualization Format (OVF). Para continuar, seleccione abaixo o ficheiro para importar:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Para importar un servizo virtualizado ten que seleccionar un ficheiro que describe o servizo virtualizado primeiro. Actualmente HevelVIRT admite o formato aberto de virtualización ou Open Virtualization Format (OVF). Para continuar, seleccione abaixo o ficheiro para importar:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>&lt; &amp;Back</source>
@@ -9553,7 +9553,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation type="obsolete">Estas son as máquinas virtuais descritas no ficheiro de servizos virtualizados (appliance) cos seus mapeos correspondentes para importar a VirtualBox. Vostede pode cambiar as propiedades mostradas facendo dobre clic nos elementos e desactivar outras empregando as caixas de verificación de abaixo.</translation>
+        <translation type="obsolete">Estas son as máquinas virtuais descritas no ficheiro de servizos virtualizados (appliance) cos seus mapeos correspondentes para importar a HevelVIRT. Vostede pode cambiar as propiedades mostradas facendo dobre clic nos elementos e desactivar outras empregando as caixas de verificación de abaixo.</translation>
     </message>
     <message>
         <source>Restore Defaults</source>
@@ -9583,7 +9583,7 @@ p, li { white-space: pre-wrap; }
     <name>UIImportApplianceWzdPage2</name>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation type="obsolete">Estas son as máquinas virtuais descritas no ficheiro de servizos virtualizados (appliance) cos seus mapeos correspondentes para importar a VirtualBox. Vostede pode cambiar as propiedades mostradas facendo dobre clic nos elementos e desactivar outras empregando as caixas de verificación de abaixo.</translation>
+        <translation type="obsolete">Estas son as máquinas virtuais descritas no ficheiro de servizos virtualizados (appliance) cos seus mapeos correspondentes para importar a HevelVIRT. Vostede pode cambiar as propiedades mostradas facendo dobre clic nos elementos e desactivar outras empregando as caixas de verificación de abaixo.</translation>
     </message>
     <message>
         <source>Appliance Import Settings</source>
@@ -10540,7 +10540,7 @@ p, li { white-space: pre-wrap; }
     <name>UIMachineLogic</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>Snapshot %1</source>
@@ -10614,7 +10614,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Selects the type of the virtual sound card. Depending on this value, VirtualBox will provide different audio hardware to the virtual machine.</source>
-        <translation type="vanished">Seleccione o tipo da tarxeta de son virtual. Dependendo deste valor, VirtualBox proporcionará diferente hardware de audio á máquina virtual.</translation>
+        <translation type="vanished">Seleccione o tipo da tarxeta de son virtual. Dependendo deste valor, HevelVIRT proporcionará diferente hardware de audio á máquina virtual.</translation>
     </message>
     <message>
         <source>Extended Features:</source>
@@ -10866,7 +10866,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Selects the type of the virtual network adapter. Depending on this value, VirtualBox will provide different network hardware to the virtual machine.</source>
-        <translation type="vanished">Selecciona o tipo do adaptador de rede virtual. Dependendo deste valor, VirtualBox proporcionará diferente hardware de rede á máquina virtual.</translation>
+        <translation type="vanished">Selecciona o tipo do adaptador de rede virtual. Dependendo deste valor, HevelVIRT proporcionará diferente hardware de rede á máquina virtual.</translation>
     </message>
     <message>
         <source>&amp;Attached to:</source>
@@ -11328,7 +11328,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Defines the type of the virtual IDE controller. Depending on this value, VirtualBox will provide different virtual IDE hardware devices to the guest OS.</source>
-        <translation type="obsolete">Define o tipo do controlador do IDE virtual. Dependendo deste valor, VirtualBox proporcionará diferentes dispositivos hardware IDE virtuais para o sistema operativo convidado.</translation>
+        <translation type="obsolete">Define o tipo do controlador do IDE virtual. Dependendo deste valor, HevelVIRT proporcionará diferentes dispositivos hardware IDE virtuais para o sistema operativo convidado.</translation>
     </message>
     <message>
         <source>&amp;Name:</source>
@@ -12480,27 +12480,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Información</translation>
+        <translation>HevelVIRT - Información</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Pregunta</translation>
+        <translation>HevelVIRT - Pregunta</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Aviso</translation>
+        <translation>HevelVIRT - Aviso</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Erro</translation>
+        <translation>HevelVIRT - Erro</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - Erro crítico</translation>
+        <translation>HevelVIRT - Erro crítico</translation>
     </message>
     <message>
         <source>Do not show this message again</source>
@@ -12513,15 +12513,15 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Failed to initialize COM or to find the VirtualBox COM server. Most likely, the VirtualBox server is not running or failed to start.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Produciuse un fallo ao iniciar COM ou non se encontrou o servidor COM de VirtualBox. Probablemente, o servidor VirtualBox non se esté executando ou fallou ao iniciarse.&lt;/p&gt;&lt;p&gt;O aplicativo terminará agora.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Produciuse un fallo ao iniciar COM ou non se encontrou o servidor COM de HevelVIRT. Probablemente, o servidor HevelVIRT non se esté executando ou fallou ao iniciarse.&lt;/p&gt;&lt;p&gt;O aplicativo terminará agora.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to create the VirtualBox COM object.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao crear o obxeto COM de VirtualBox.&lt;/p&gt;&lt;p&gt;O aplicativo terminará agora.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao crear o obxeto COM de HevelVIRT.&lt;/p&gt;&lt;p&gt;O aplicativo terminará agora.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to set global VirtualBox properties.</source>
-        <translation>Produciuse un fallo ao definir as propiedades globais de VirtualBox.</translation>
+        <translation>Produciuse un fallo ao definir as propiedades globais de HevelVIRT.</translation>
     </message>
     <message>
         <source>Failed to access the USB subsystem.</source>
@@ -12637,7 +12637,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Cannot run VirtualBox in &lt;i&gt;VM Selector&lt;/i&gt; mode due to local restrictions.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Non é posíbel executar VirtualBox no modo &lt;i&gt;Selector de máquina virtual (VM)&lt;/i&gt; debido ás restricións locais.&lt;/p&gt;&lt;p&gt;O aplicativo terminará agora.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Non é posíbel executar HevelVIRT no modo &lt;i&gt;Selector de máquina virtual (VM)&lt;/i&gt; debido ás restricións locais.&lt;/p&gt;&lt;p&gt;O aplicativo terminará agora.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;nobr&gt;Fatal Error&lt;/nobr&gt;</source>
@@ -12703,23 +12703,23 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Could not find a language file for the language &lt;b&gt;%1&lt;/b&gt; in the directory &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The language will be temporarily reset to the system default language. Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the main VirtualBox window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Non foi posíbel encontrar un ficheiro idioma para o &lt;b&gt;%1&lt;/b&gt; no cartafol &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;O idioma restabelecerase temporalmente ao predefinido do sistema. Vaia ao diálogo &lt;b&gt;Preferencias&lt;/b&gt; que pode abrir desde o menú &lt;b&gt;Ficheiro&lt;/b&gt; da xanela principal de VirtualBox e seleccione un dos idiomas existentes na sección &lt;b&gt;Idioma&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Non foi posíbel encontrar un ficheiro idioma para o &lt;b&gt;%1&lt;/b&gt; no cartafol &lt;b&gt;&lt;nobr&gt;%2&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;O idioma restabelecerase temporalmente ao predefinido do sistema. Vaia ao diálogo &lt;b&gt;Preferencias&lt;/b&gt; que pode abrir desde o menú &lt;b&gt;Ficheiro&lt;/b&gt; da xanela principal de HevelVIRT e seleccione un dos idiomas existentes na sección &lt;b&gt;Idioma&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Could not load the language file &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;The language will be temporarily reset to English (built-in). Please go to the &lt;b&gt;Preferences&lt;/b&gt; window which you can open from the &lt;b&gt;File&lt;/b&gt; menu of the main VirtualBox window, and select one of the existing languages on the &lt;b&gt;Language&lt;/b&gt; page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Non foi posíbel cargar o ficheiro de idioma &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;O idioma restabelecerase temporalmente a Inglés (integrado). Vaia ao diálogo &lt;b&gt;Preferencias&lt;/b&gt; que pode abrir desde o menú &lt;b&gt;Ficheiro&lt;/b&gt; da xanela principal de VirtualBox e seleccione un dos idiomas existentes na sección &lt;b&gt;Idioma&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Non foi posíbel cargar o ficheiro de idioma &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;. &lt;p&gt;O idioma restabelecerase temporalmente a Inglés (integrado). Vaia ao diálogo &lt;b&gt;Preferencias&lt;/b&gt; que pode abrir desde o menú &lt;b&gt;Ficheiro&lt;/b&gt; da xanela principal de HevelVIRT e seleccione un dos idiomas existentes na sección &lt;b&gt;Idioma&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions installed in the Guest OS are too old: the installed version is %1, the expected version is %2. Some features that require Guest Additions (mouse integration, guest display auto-resize) will most likely stop working properly.&lt;/p&gt;&lt;p&gt;Please update the Guest Additions to the current version by choosing &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Os aplicativos para o sistema operativo convidado de VirtualBox instalados no sistema operativo convidado son antigos: a versión instalada é a %1 e requírese a versión %2. Algunhas características que requiren dos aplicativos para o sistema operativo convidado (a integración do rato, o redimensionamento automático da pantalla do convidado) probablemente deixarán de traballar de maneira correcta.&lt;/p&gt;&lt;p&gt;Actualice os aplicativos para o sistema operativo convidado á versión máis recente elixindo &lt;b&gt;Instalar os aplicativos para o sistema operativo convidado&lt;/b&gt; desde o menú &lt;b&gt;Dispositivos&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Os aplicativos para o sistema operativo convidado de HevelVIRT instalados no sistema operativo convidado son antigos: a versión instalada é a %1 e requírese a versión %2. Algunhas características que requiren dos aplicativos para o sistema operativo convidado (a integración do rato, o redimensionamento automático da pantalla do convidado) probablemente deixarán de traballar de maneira correcta.&lt;/p&gt;&lt;p&gt;Actualice os aplicativos para o sistema operativo convidado á versión máis recente elixindo &lt;b&gt;Instalar os aplicativos para o sistema operativo convidado&lt;/b&gt; desde o menú &lt;b&gt;Dispositivos&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions installed in the Guest OS are outdated: the installed version is %1, the expected version is %2. Some features that require Guest Additions (mouse integration, guest display auto-resize) may not work as expected.&lt;/p&gt;&lt;p&gt;It is recommended to update the Guest Additions to the current version  by choosing &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Os aplicativos para o sistema operativo convidado de VirtualBox instalados no sistema operativo convidado están desactualizados: a versión instalada é a %1 e requírese a versión %2. Algunhas características que requiren dos aplicativos para o sistema operativo convidado (a integración do rato, o redimensionamento automático da pantalla do convidado) poden non traballar como se espera.&lt;/p&gt;&lt;p&gt;Recoméndase actualizar os aplicativos para o sistema operativo convidado á versión máis recente elixindo &lt;b&gt;Instalar os aplicativos para o sistema operativo convidado&lt;/b&gt; desde o menú &lt;b&gt;Dispositivos&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Os aplicativos para o sistema operativo convidado de HevelVIRT instalados no sistema operativo convidado están desactualizados: a versión instalada é a %1 e requírese a versión %2. Algunhas características que requiren dos aplicativos para o sistema operativo convidado (a integración do rato, o redimensionamento automático da pantalla do convidado) poden non traballar como se espera.&lt;/p&gt;&lt;p&gt;Recoméndase actualizar os aplicativos para o sistema operativo convidado á versión máis recente elixindo &lt;b&gt;Instalar os aplicativos para o sistema operativo convidado&lt;/b&gt; desde o menú &lt;b&gt;Dispositivos&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions installed in the Guest OS are too recent for this version of VirtualBox: the installed version is %1, the expected version is %2.&lt;/p&gt;&lt;p&gt;Using a newer version of Additions with an older version of VirtualBox is not supported. Please install the current version of the Guest Additions by choosing &lt;b&gt;Insert Guest Additions CD image&lt;/b&gt; from the &lt;b&gt;Devices&lt;/b&gt; menu.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Os aplicativos para o sistema operativo convidado de VirtualBox instalados no sistema operativo convidado son demasiado recentes: a versión instalada é a %1 e requírese a versión %2.&lt;/p&gt;&lt;p&gt;Non é compatíbel o uso dunha versión máis nova dos aplicativos para o sistema operativo convidado cunha versión máis vella de VirtualBox. Instale a versión actual dos aplicativos para o sistema operativo convidado elixindo &lt;b&gt;Instalar os aplicativos para o sistema operativo convidado&lt;/b&gt; desde o menú &lt;b&gt;Dispositivos&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Os aplicativos para o sistema operativo convidado de HevelVIRT instalados no sistema operativo convidado son demasiado recentes: a versión instalada é a %1 e requírese a versión %2.&lt;/p&gt;&lt;p&gt;Non é compatíbel o uso dunha versión máis nova dos aplicativos para o sistema operativo convidado cunha versión máis vella de HevelVIRT. Instale a versión actual dos aplicativos para o sistema operativo convidado elixindo &lt;b&gt;Instalar os aplicativos para o sistema operativo convidado&lt;/b&gt; desde o menú &lt;b&gt;Dispositivos&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to change the snapshot folder path of the virtual machine &lt;b&gt;%1&lt;b&gt; to &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;&lt;/nobr&gt;.</source>
@@ -12731,19 +12731,19 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Could not find the VirtualBox Guest Additions disk image file file &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; or &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to download this disk image file from the Internet?&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Non foi posíbel encontrar o ficheiro imaxe de CD dos aplicativos para o sistema operativo convidado de VirtualBox &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; ou &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Quere descargar esta imaxe de CD desde a Internet?&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Non foi posíbel encontrar o ficheiro imaxe de CD dos aplicativos para o sistema operativo convidado de HevelVIRT &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; ou &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Quere descargar esta imaxe de CD desde a Internet?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to download the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;%3&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao descargar a imaxe de CD dos aplicativos para o sistema operativo convidado de VirtualBox desde &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;%3&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao descargar a imaxe de CD dos aplicativos para o sistema operativo convidado de HevelVIRT desde &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;%3&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to download the VirtualBox Guest Additions disk image file from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; (size %3 bytes)?&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Está seguro de que quere descargar a imaxe de CD dos aplicativos para o sistema operativo convidado de VirtualBox desde &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; (tamaño %3 bytes)?&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Está seguro de que quere descargar a imaxe de CD dos aplicativos para o sistema operativo convidado de HevelVIRT desde &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; (tamaño %3 bytes)?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The VirtualBox Guest Additions disk image file has been successfully downloaded from &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; and saved locally as &lt;nobr&gt;&lt;b&gt;%3&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Do you wish to register this disk image file and insert it into the virtual CD/DVD drive?&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;A imaxe de CD dos aplicativos para o sistema operativo convidado de VirtualBox descargouse correctamente desde &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; e gardouse localmente como &lt;nobr&gt;&lt;b&gt;%3&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Quere rexistrar esta imaxe de CD e montala na unidade de CD/DVD virtual?&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;A imaxe de CD dos aplicativos para o sistema operativo convidado de HevelVIRT descargouse correctamente desde &lt;nobr&gt;&lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;&lt;/nobr&gt; e gardouse localmente como &lt;nobr&gt;&lt;b&gt;%3&lt;/b&gt;.&lt;/nobr&gt;&lt;/p&gt;&lt;p&gt;Quere rexistrar esta imaxe de CD e montala na unidade de CD/DVD virtual?&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;The virtual machine window is optimized to work in &lt;b&gt;%1&amp;nbsp;bit&lt;/b&gt; color mode but the virtual display is currently set to &lt;b&gt;%2&amp;nbsp;bit&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Please open the display properties dialog of the guest OS and select a &lt;b&gt;%3&amp;nbsp;bit&lt;/b&gt; color mode, if it is available, for best possible performance of the virtual video subsystem.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Note&lt;/b&gt;. Some operating systems, like OS/2, may actually work in 32&amp;nbsp;bit mode but report it as 24&amp;nbsp;bit (16 million colors). You may try to select a different color mode to see if this message disappears or you can simply disable the message now if you are sure the required color mode (%4&amp;nbsp;bit) is not available in the guest OS.&lt;/p&gt;</source>
@@ -12767,11 +12767,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Congratulations! You have been successfully registered as a user of VirtualBox.&lt;/p&gt;&lt;p&gt;Thank you for finding time to fill out the registration form!&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Parabéns! Rexistrouse correctamente como usuario do VirtualBox.&lt;/p&gt;&lt;p&gt;Grazas por dedicar tempo para cubrir o formulario de rexistro!&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Parabéns! Rexistrouse correctamente como usuario do HevelVIRT.&lt;/p&gt;&lt;p&gt;Grazas por dedicar tempo para cubrir o formulario de rexistro!&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to save the global VirtualBox settings to &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao gardar as configuracións globais de VirtualBox en &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao gardar as configuracións globais de HevelVIRT en &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Failed to load the global GUI configuration from &lt;b&gt;&lt;nobr&gt;%1&lt;/nobr&gt;&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;The application will now terminate.&lt;/p&gt;</source>
@@ -12892,7 +12892,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>Xa está instalada a última versión de VirtualBox. Repita a comprobación de versión máis tarde.</translation>
+        <translation>Xa está instalada a última versión de HevelVIRT. Repita a comprobación de versión máis tarde.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have &lt;b&gt;clicked the mouse&lt;/b&gt; inside the Virtual Machine display or pressed the &lt;b&gt;host key&lt;/b&gt;. This will cause the Virtual Machine to &lt;b&gt;capture&lt;/b&gt; the host mouse pointer (only if the mouse pointer integration is not currently supported by the guest OS) and the keyboard, which will make them unavailable to other applications running on your host machine.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;host key&lt;/b&gt; at any time to &lt;b&gt;uncapture&lt;/b&gt; the keyboard and mouse (if it is captured) and return them to normal operation. The currently assigned host key is shown on the status bar at the bottom of the Virtual Machine window, next to the&amp;nbsp;&lt;img src=:/hostkey_16px.png/&gt;&amp;nbsp;icon. This icon, together with the mouse icon placed nearby, indicate the current keyboard and mouse capture state.&lt;/p&gt;</source>
@@ -12924,11 +12924,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation type="obsolete">Sitio web de &amp;VirtualBox...</translation>
+        <translation type="obsolete">Sitio web de &amp;HevelVIRT...</translation>
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation type="obsolete">Abre o navegador e vai ao sitio web do produto VirtualBox</translation>
+        <translation type="obsolete">Abre o navegador e vai ao sitio web do produto HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -12940,11 +12940,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>R&amp;egister VirtualBox...</source>
-        <translation type="obsolete">R&amp;existro de VirtualBox...</translation>
+        <translation type="obsolete">R&amp;existro de HevelVIRT...</translation>
     </message>
     <message>
         <source>Open VirtualBox registration form</source>
-        <translation type="obsolete">Abrir formulario de rexistro de VirtualBox</translation>
+        <translation type="obsolete">Abrir formulario de rexistro de HevelVIRT</translation>
     </message>
     <message>
         <source>C&amp;heck for Updates...</source>
@@ -12952,7 +12952,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Check for a new VirtualBox version</source>
-        <translation type="obsolete">Comproba se hai unha nova versión de VirtualBox</translation>
+        <translation type="obsolete">Comproba se hai unha nova versión de HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
@@ -12964,7 +12964,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Unha nova versión de VirtualBox foi publicada! A versión &lt;b&gt;%1&lt;/b&gt; está dispoñíbel en &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Pode descargar esta versión directamente desde esta ligazón:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Unha nova versión de HevelVIRT foi publicada! A versión &lt;b&gt;%1&lt;/b&gt; está dispoñíbel en &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Pode descargar esta versión directamente desde esta ligazón:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Are you sure you want to release the %1 &lt;nobr&gt;&lt;b&gt;%2&lt;/b&gt;&lt;/nobr&gt;?&lt;/p&gt;&lt;p&gt;This will detach it from the following virtual machine(s): &lt;b&gt;%3&lt;/b&gt;.&lt;/p&gt;</source>
@@ -13068,7 +13068,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Your existing VirtualBox settings files were automatically converted from the old format to a new format required by the new version of VirtualBox.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to start VirtualBox now or press &lt;b&gt;More&lt;/b&gt; if you want to get more information about what files were converted and access additional actions.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;Exit&lt;/b&gt; to terminate the VirtualBox application without saving the results of the conversion to disk.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Convertéronse automaticamente os ficheiros existentes de configuracións de VirtualBox desde o formato antigo ao novo formato necesario para a nova versión de VirtualBox.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Aceptar&lt;/b&gt; para iniciar VirtualBox agora ou prema en &lt;b&gt;Máis&lt;/b&gt; se quere obter máis información sobre que ficheiros se converteron e acceder a accións adicionais.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Saír&lt;/b&gt; para terminar o aplicativo VirtualBox sen gardar os resultados da conversión no disco.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Convertéronse automaticamente os ficheiros existentes de configuracións de HevelVIRT desde o formato antigo ao novo formato necesario para a nova versión de HevelVIRT.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Aceptar&lt;/b&gt; para iniciar HevelVIRT agora ou prema en &lt;b&gt;Máis&lt;/b&gt; se quere obter máis información sobre que ficheiros se converteron e acceder a accións adicionais.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Saír&lt;/b&gt; para terminar o aplicativo HevelVIRT sen gardar os resultados da conversión no disco.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;More</source>
@@ -13082,11 +13082,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;The following VirtualBox settings files have been automatically converted to the new settings file format version &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;However, the results of the conversion were not saved back to disk yet. Please press:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Backup&lt;/b&gt; to create backup copies of the settings files in the old format before saving them in the new format;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Overwrite&lt;/b&gt; to save all auto-converted files without creating backup copies (it will not be possible to use these settings files with an older version of VirtualBox afterwards);&lt;/li&gt;%2&lt;/ul&gt;&lt;p&gt;It is recommended to always select &lt;b&gt;Backup&lt;/b&gt; because in this case it will be possible to go back to the previous version of VirtualBox (if necessary) without losing your current settings. See the VirtualBox Manual for more information about downgrading.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Os seguintes ficheiros de configuración de VirtualBox convertéronse automaticamente a nova versión de formato de ficheiro de configuracións &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Porén, os resultados da conversión non se gardaron en disco aínda. Prema en:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Copia de seguranza&lt;/b&gt; para crear copias de seguranza dos ficheiros de configuración no anterior formato antes de gardalos no novo formato;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Sobrescribir&lt;/b&gt; para gardar todos os ficheiros convertidos automaticamente sen crear copias de seguranza (despois non será posíbel empregar estes ficheiros de configuración cunha versión anterior de VirtualBox);&lt;/li&gt;%2&lt;/ul&gt;&lt;p&gt;Sempre se recomenda seleccionar &lt;b&gt;Copia de seguranza&lt;/b&gt; porque neste caso (se for necesario) sería posíbel regresar á versión previa de VirtualBox sen perder a súa configuración actual. Consultar o manual de VirtualBox para máis información sobre volver a unha versión anterior.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Os seguintes ficheiros de configuración de HevelVIRT convertéronse automaticamente a nova versión de formato de ficheiro de configuracións &lt;b&gt;%1&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Porén, os resultados da conversión non se gardaron en disco aínda. Prema en:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Copia de seguranza&lt;/b&gt; para crear copias de seguranza dos ficheiros de configuración no anterior formato antes de gardalos no novo formato;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Sobrescribir&lt;/b&gt; para gardar todos os ficheiros convertidos automaticamente sen crear copias de seguranza (despois non será posíbel empregar estes ficheiros de configuración cunha versión anterior de HevelVIRT);&lt;/li&gt;%2&lt;/ul&gt;&lt;p&gt;Sempre se recomenda seleccionar &lt;b&gt;Copia de seguranza&lt;/b&gt; porque neste caso (se for necesario) sería posíbel regresar á versión previa de HevelVIRT sen perder a súa configuración actual. Consultar o manual de HevelVIRT para máis información sobre volver a unha versión anterior.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;li&gt;&lt;b&gt;Exit&lt;/b&gt; to terminate VirtualBox without saving the results of the conversion to disk.&lt;/li&gt;</source>
-        <translation type="obsolete">&lt;li&gt;&lt;b&gt;Saír&lt;/b&gt; para finalizar VirtualBox sen gardar os resultados da conversión ao disco.&lt;/li&gt;</translation>
+        <translation type="obsolete">&lt;li&gt;&lt;b&gt;Saír&lt;/b&gt; para finalizar HevelVIRT sen gardar os resultados da conversión ao disco.&lt;/li&gt;</translation>
     </message>
     <message>
         <source>O&amp;verwrite</source>
@@ -13095,7 +13095,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;A critical error has occurred while running the virtual machine and the machine execution has been stopped.&lt;/p&gt;&lt;p&gt;For help, please see the Community section on &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; or your support contract. Please provide the contents of the log file &lt;tt&gt;VBox.log&lt;/tt&gt; and the image file &lt;tt&gt;VBox.png&lt;/tt&gt;, which you can find in the &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt; directory, as well as a description of what you were doing when this error happened. Note that you can also access the above files by selecting &lt;b&gt;Show Log&lt;/b&gt; from the &lt;b&gt;Machine&lt;/b&gt; menu of the main VirtualBox window.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; if you want to power off the machine or press &lt;b&gt;Ignore&lt;/b&gt; if you want to leave it as is for debugging. Please note that debugging requires special knowledge and tools, so it is recommended to press &lt;b&gt;OK&lt;/b&gt; now.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ocorreu un erro crítico mentres se executaba a máquina virtual e se detivo a súa execución.&lt;/p&gt;&lt;p&gt;Para obter axuda, consulte a sección Comunidade en &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ou ao servizo de asistencia que teña contratado. Proporcione os contidos do ficheiro de rexistro &lt;tt&gt;VBox.log&lt;/tt&gt; e o ficheiro de imaxe &lt;tt&gt;VBox.png&lt;/tt&gt;, os cales pode localizar no cartafol &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;, así como unha descrición do que estaba a facer cando sucedeu este erro. Nota que tamén pode acceder aos ficheiros de arriba seleccionando &lt;b&gt;Mostrar rexistro&lt;/b&gt; desde o menú &lt;b&gt;Máquina&lt;/b&gt; da xanela principal de VirtualBox.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Aceptar&lt;/b&gt; se quere apagar a máquina ou prema en &lt;b&gt;Ignorar&lt;/b&gt; se quere deixala como está para depuración. Nota que a depuración require coñecementos e ferramentas especiais, polo que se recomenda premer en &lt;b&gt;Aceptar&lt;/b&gt; agora.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;Ocorreu un erro crítico mentres se executaba a máquina virtual e se detivo a súa execución.&lt;/p&gt;&lt;p&gt;Para obter axuda, consulte a sección Comunidade en &lt;a href=https://www.virtualbox.org&gt;https://www.virtualbox.org&lt;/a&gt; ou ao servizo de asistencia que teña contratado. Proporcione os contidos do ficheiro de rexistro &lt;tt&gt;VBox.log&lt;/tt&gt; e o ficheiro de imaxe &lt;tt&gt;VBox.png&lt;/tt&gt;, os cales pode localizar no cartafol &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;, así como unha descrición do que estaba a facer cando sucedeu este erro. Nota que tamén pode acceder aos ficheiros de arriba seleccionando &lt;b&gt;Mostrar rexistro&lt;/b&gt; desde o menú &lt;b&gt;Máquina&lt;/b&gt; da xanela principal de HevelVIRT.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Aceptar&lt;/b&gt; se quere apagar a máquina ou prema en &lt;b&gt;Ignorar&lt;/b&gt; se quere deixala como está para depuración. Nota que a depuración require coñecementos e ferramentas especiais, polo que se recomenda premer en &lt;b&gt;Aceptar&lt;/b&gt; agora.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>hard disk</source>
@@ -13122,11 +13122,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>You are running a prerelease version of VirtualBox. This version is not suitable for production use.</source>
-        <translation>Está a executar unha versión prerelease de VirtualBox. Esta versión non é axeitada para o uso en produción.</translation>
+        <translation>Está a executar unha versión prerelease de HevelVIRT. Esta versión non é axeitada para o uso en produción.</translation>
     </message>
     <message>
         <source>Could not access USB on the host system, because neither the USB file system (usbfs) nor the DBus and hal services are currently available. If you wish to use host USB devices inside guest systems, you must correct this and restart VirtualBox.</source>
-        <translation type="obsolete">Non foi posíbel acceder ao USB no sistema anfitrión, porque nin o sistema de ficheiros USB (usbfs), nin o DBUS, nin os servizos da capa de abstracción de hardware (HAL) están dispoñíbeis actualmente. Se desexa empregar os dispositivos USB do anfitrión dentro dos sistemas convidados debe corrixir isto e reiniciar VirtualBox.</translation>
+        <translation type="obsolete">Non foi posíbel acceder ao USB no sistema anfitrión, porque nin o sistema de ficheiros USB (usbfs), nin o DBUS, nin os servizos da capa de abstracción de hardware (HAL) están dispoñíbeis actualmente. Se desexa empregar os dispositivos USB do anfitrión dentro dos sistemas convidados debe corrixir isto e reiniciar HevelVIRT.</translation>
     </message>
     <message>
         <source>You are trying to shut down the guest with the ACPI power button. This is currently not possible because the guest does not support software shutdown.</source>
@@ -13175,7 +13175,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Your existing VirtualBox settings files will be automatically converted from the old format to a new format required by the new version of VirtualBox.&lt;/p&gt;&lt;p&gt;Press &lt;b&gt;OK&lt;/b&gt; to start VirtualBox now or press &lt;b&gt;Exit&lt;/b&gt; if you want to terminate the VirtualBox application without any further actions.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Converteranse automaticamente os ficheiros existentes de configuracións de VirtualBox desde o formato antigo ao novo formato necesario para a nova versión de VirtualBox.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Aceptar&lt;/b&gt; para iniciar VirtualBox agora ou prema en &lt;b&gt;Saír&lt;/b&gt; se quere terminar o aplicativo VirtualBox sen máis accións.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Converteranse automaticamente os ficheiros existentes de configuracións de HevelVIRT desde o formato antigo ao novo formato necesario para a nova versión de HevelVIRT.&lt;/p&gt;&lt;p&gt;Prema en &lt;b&gt;Aceptar&lt;/b&gt; para iniciar HevelVIRT agora ou prema en &lt;b&gt;Saír&lt;/b&gt; se quere terminar o aplicativo HevelVIRT sen máis accións.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to open appliance.</source>
@@ -13223,7 +13223,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Failed to register the VirtualBox product.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao rexistrar o produto VirtualBox.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Produciuse un fallo ao rexistrar o produto HevelVIRT.&lt;/p&gt;&lt;p&gt;%1&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Failed to check files.</source>
@@ -16273,7 +16273,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;This wizard will guide you through the steps that are necessary to create a new virtual machine for VirtualBox.&lt;/p&gt;&lt;p&gt;Use the &lt;b&gt;Next&lt;/b&gt; button to go the next page of the wizard and the &lt;b&gt;Back&lt;/b&gt; button to return to the previous page.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Este asistente guiarao a través dos pasos que son necesarios para crear unha nova máquina virtual para VirtualBox.&lt;/p&gt;&lt;p&gt;Empregue o botón &lt;b&gt;Seguinte&lt;/b&gt; para ir á seguinte páxina do asistente e o botón &lt;b&gt;Volver&lt;/b&gt; para regresar á páxina anterior.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Este asistente guiarao a través dos pasos que son necesarios para crear unha nova máquina virtual para HevelVIRT.&lt;/p&gt;&lt;p&gt;Empregue o botón &lt;b&gt;Seguinte&lt;/b&gt; para ir á seguinte páxina do asistente e o botón &lt;b&gt;Volver&lt;/b&gt; para regresar á páxina anterior.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt; &amp;Back</source>
@@ -16285,7 +16285,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Enter a name for the new virtual machine and select the type of the guest operating system you plan to install onto the virtual machine.&lt;/p&gt;&lt;p&gt;The name of the virtual machine usually indicates its software and hardware configuration. It will be used by all VirtualBox components to identify your virtual machine.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Insira un nome para a nova máquina virtual e seleccione o tipo de sistema operativo convidado que planea instalar na máquina virtual.&lt;/p&gt;&lt;p&gt;O nome da máquina virtual xeralmente indica a súa configuración de hardware e software. Será empregado por todos os compoñentes de VirtualBox para identificar a súa máquina virtual.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Insira un nome para a nova máquina virtual e seleccione o tipo de sistema operativo convidado que planea instalar na máquina virtual.&lt;/p&gt;&lt;p&gt;O nome da máquina virtual xeralmente indica a súa configuración de hardware e software. Será empregado por todos os compoñentes de HevelVIRT para identificar a súa máquina virtual.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;You are going to create a new virtual machine with the following parameters:&lt;/p&gt;</source>
@@ -16356,7 +16356,7 @@ p, li { white-space: pre-wrap; }
     <name>UINewVMWzdPage2</name>
     <message>
         <source>&lt;p&gt;Enter a name for the new virtual machine and select the type of the guest operating system you plan to install onto the virtual machine.&lt;/p&gt;&lt;p&gt;The name of the virtual machine usually indicates its software and hardware configuration. It will be used by all VirtualBox components to identify your virtual machine.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Insira un nome para a nova máquina virtual e seleccione o tipo de sistema operativo convidado que planea instalar na máquina virtual.&lt;/p&gt;&lt;p&gt;O nome da máquina virtual xeralmente indica a súa configuración de hardware e software. Será empregado por todos os compoñentes de VirtualBox para identificar a súa máquina virtual.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Insira un nome para a nova máquina virtual e seleccione o tipo de sistema operativo convidado que planea instalar na máquina virtual.&lt;/p&gt;&lt;p&gt;O nome da máquina virtual xeralmente indica a súa configuración de hardware e software. Será empregado por todos os compoñentes de HevelVIRT para identificar a súa máquina virtual.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>N&amp;ame</source>
@@ -17159,7 +17159,7 @@ p, li { white-space: pre-wrap; }
     <name>UISelectorWindow</name>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of this window is  a list of all virtual machines on your computer. The list is empty now because you haven&apos;t created any virtual machines yet.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;In order to create a new virtual machine, press the &lt;b&gt;New&lt;/b&gt; button in the main tool bar located at the top of the window.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for the latest information and news.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;h3&gt;Dámoslle a benvida a VirtualBox.&lt;/h3&gt;&lt;p&gt;A parte esquerda desta xanela destínase a mostrar unha lista de todas as máquinas virtuais do seu computador. Neste intre a lista está baleira porque aínda non creou ningunha máquina virtual.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;Para crear unha nova máquina virtual prema no botón &lt;b&gt;Novo&lt;/b&gt; da barra de ferramentas localizada na parte superior da xanela principal.&lt;/p&gt;&lt;p&gt;Pode premer a tecla &lt;b&gt;%1&lt;/b&gt; para obter axuda ou visitar &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; para consultar as últimas novas e información.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;h3&gt;Dámoslle a benvida a HevelVIRT.&lt;/h3&gt;&lt;p&gt;A parte esquerda desta xanela destínase a mostrar unha lista de todas as máquinas virtuais do seu computador. Neste intre a lista está baleira porque aínda non creou ningunha máquina virtual.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;Para crear unha nova máquina virtual prema no botón &lt;b&gt;Novo&lt;/b&gt; da barra de ferramentas localizada na parte superior da xanela principal.&lt;/p&gt;&lt;p&gt;Pode premer a tecla &lt;b&gt;%1&lt;/b&gt; para obter axuda ou visitar &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; para consultar as últimas novas e información.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -17304,7 +17304,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Display</source>
@@ -19133,7 +19133,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>VirtualBox Update Wizard</source>
-        <translation type="obsolete">Asistente de actualización de VirtualBox</translation>
+        <translation type="obsolete">Asistente de actualización de HevelVIRT</translation>
     </message>
     <message>
         <source>Check for Updates</source>
@@ -19149,7 +19149,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Unha nova versión de VirtualBox foi publicada! A versión &lt;b&gt;%1&lt;/b&gt; está dispoñíbel en &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Pode descargar esta versión directamente desde esta ligazón:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Unha nova versión de HevelVIRT foi publicada! A versión &lt;b&gt;%1&lt;/b&gt; está dispoñíbel en &lt;a href=&quot;https://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Pode descargar esta versión directamente desde esta ligazón:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;p&gt;Unable to obtain the new version information due to the following network error:&lt;/p&gt;&lt;p&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/p&gt;</source>
@@ -19157,18 +19157,18 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation type="obsolete">Xa está instalada a última versión de VirtualBox. Repita a comprobación de versión máis tarde.</translation>
+        <translation type="obsolete">Xa está instalada a última versión de HevelVIRT. Repita a comprobación de versión máis tarde.</translation>
     </message>
     <message>
         <source>&lt;p&gt;This wizard will connect to the VirtualBox web-site and check if a newer version of VirtualBox is available.&lt;/p&gt;&lt;p&gt;Use the &lt;b&gt;Check&lt;/b&gt; button to check for a new version now or the &lt;b&gt;Cancel&lt;/b&gt; button if you do not want to perform this check.&lt;/p&gt;&lt;p&gt;You can run this wizard at any time by choosing &lt;b&gt;Check for Updates...&lt;/b&gt; from the &lt;b&gt;Help&lt;/b&gt; menu.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Este asistente conectarao ao sitio web de VirtualBox e comprobará se unha nova versión de VirtualBox está dispoñíbel.&lt;/p&gt;&lt;p&gt;Emprega o botón &lt;b&gt;Comprobar&lt;/b&gt;para comprobar agora unha nova versión ou o botón &lt;b&gt;Cancelar&lt;/b&gt; se non quere realizar esta comprobación.&lt;/p&gt;&lt;p&gt;Pode executar este asistente en calquera momento escollendo &lt;b&gt;Comprobar actualizacións...&lt;/b&gt; desde o menú &lt;b&gt;Axuda&lt;/b&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Este asistente conectarao ao sitio web de HevelVIRT e comprobará se unha nova versión de HevelVIRT está dispoñíbel.&lt;/p&gt;&lt;p&gt;Emprega o botón &lt;b&gt;Comprobar&lt;/b&gt;para comprobar agora unha nova versión ou o botón &lt;b&gt;Cancelar&lt;/b&gt; se non quere realizar esta comprobación.&lt;/p&gt;&lt;p&gt;Pode executar este asistente en calquera momento escollendo &lt;b&gt;Comprobar actualizacións...&lt;/b&gt; desde o menú &lt;b&gt;Axuda&lt;/b&gt;.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
     <name>UIUpdateSettingsEditor</name>
     <message>
         <source>When checked, the application will periodically connect to the VirtualBox website and check whether a new VirtualBox version is available.</source>
-        <translation type="obsolete">Cando está marcada, o aplicativo conectarase periodicamente ao sitio web de VirtualBox e comprobará se unha nova versión de VirtualBox está dispoñíbel.</translation>
+        <translation type="obsolete">Cando está marcada, o aplicativo conectarase periodicamente ao sitio web de HevelVIRT e comprobará se unha nova versión de HevelVIRT está dispoñíbel.</translation>
     </message>
     <message>
         <source>&amp;Check for Updates</source>
@@ -19908,11 +19908,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Gardar rexistro de VirtualBox como</translation>
+        <translation type="obsolete">Gardar rexistro de HevelVIRT como</translation>
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - Visualizador de rexistro de VirtualBox</translation>
+        <translation type="obsolete">%1 - Visualizador de rexistro de HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Refresh</source>
@@ -20047,7 +20047,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="unfinished">Gardar rexistro de VirtualBox como</translation>
+        <translation type="unfinished">Gardar rexistro de HevelVIRT como</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -21072,7 +21072,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>These are the virtual machines contained in the appliance and the suggested settings of the imported VirtualBox machines. You can change many of the properties shown by double-clicking on the items and disable others using the check boxes below.</source>
-        <translation type="unfinished">Estas son as máquinas virtuais descritas no ficheiro de servizos virtualizados (appliance) cos seus mapeos correspondentes para importar a VirtualBox. Vostede pode cambiar as propiedades mostradas facendo dobre clic nos elementos e desactivar outras empregando as caixas de verificación de abaixo.</translation>
+        <translation type="unfinished">Estas son as máquinas virtuais descritas no ficheiro de servizos virtualizados (appliance) cos seus mapeos correspondentes para importar a HevelVIRT. Vostede pode cambiar as propiedades mostradas facendo dobre clic nos elementos e desactivar outras empregando as caixas de verificación de abaixo.</translation>
     </message>
     <message>
         <source>Import Virtual Appliance</source>
@@ -21688,11 +21688,11 @@ p, li { white-space: pre-wrap; }
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>Sobre VirtualBox</translation>
+        <translation>Sobre HevelVIRT</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>Interface gráfica de usuario de VirtualBox</translation>
+        <translation>Interface gráfica de usuario de HevelVIRT</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -21750,7 +21750,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxConsoleWnd</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>&amp;Fullscreen Mode</source>
@@ -22142,7 +22142,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source>Indicates the status of the hardware virtualization features used by this virtual machine:&lt;br&gt;&lt;nobr&gt;&lt;b&gt;%1:&lt;/b&gt;&amp;nbsp;%2&lt;/nobr&gt;&lt;br&gt;&lt;nobr&gt;&lt;b&gt;%3:&lt;/b&gt;&amp;nbsp;%4&lt;/nobr&gt;</source>
@@ -22254,7 +22254,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>VirtualBox - %1</source>
-        <translation type="obsolete">VirtualBox - %1</translation>
+        <translation type="obsolete">HevelVIRT - %1</translation>
     </message>
     <message>
         <source>Network</source>
@@ -23514,7 +23514,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>Licenza de VirtualBox</translation>
+        <translation>Licenza de HevelVIRT</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>
@@ -23772,7 +23772,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxRegistrationDlg</name>
     <message>
         <source>VirtualBox Registration Dialog</source>
-        <translation type="obsolete">Diálogo de rexistro de VirtualBox</translation>
+        <translation type="obsolete">Diálogo de rexistro de HevelVIRT</translation>
     </message>
     <message>
         <source>Enter your full name using Latin characters.</source>
@@ -23784,7 +23784,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Welcome to the VirtualBox Registration Form!</source>
-        <translation type="obsolete">Benvida ao formulario de rexistro de VirtualBox!</translation>
+        <translation type="obsolete">Benvida ao formulario de rexistro de HevelVIRT!</translation>
     </message>
     <message>
         <source>Could not perform connection handshake.</source>
@@ -23800,7 +23800,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;p&gt;Please fill out this registration form to let us know that you use VirtualBox and, optionally, to keep you informed about VirtualBox news and updates.&lt;/p&gt;&lt;p&gt;Please use Latin characters only to fill in  the fields below. Sun Microsystems will use this information only to gather product usage statistics and to send you VirtualBox newsletters. In particular, Sun Microsystems will never pass your data to third parties. Detailed information about how we use your personal data can be found in the &lt;b&gt;Privacy Policy&lt;/b&gt; section of the VirtualBox Manual or on the &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Privacy Policy&lt;/a&gt; page of the VirtualBox web-site.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p&gt;Cubra este formulario de rexistro para permitirnos saber que emprega VirtualBox e, opcionalmente, telo informado sobre as novas e actualizacións de VirtualBox.&lt;/p&gt;&lt;p&gt;Empregue caracteres latinos para cubrir os campos de abaixo. Nota que Sun Microsystems soamente empregará esta información para obter estatísticas de uso do produto e para enviarlle boletíns de novas. En particular, Sun Microsystems nunca pasará os seus datos a terceiros. Información detallada sobre como empregamos os seus datos persoais encóntrase na sección &lt;b&gt;Política de privacidade&lt;/b&gt; do manual de VirtualBox ou no sitio web de VirtualBox na páxina &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Privacy Policy&lt;/a&gt;.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;p&gt;Cubra este formulario de rexistro para permitirnos saber que emprega HevelVIRT e, opcionalmente, telo informado sobre as novas e actualizacións de HevelVIRT.&lt;/p&gt;&lt;p&gt;Empregue caracteres latinos para cubrir os campos de abaixo. Nota que Sun Microsystems soamente empregará esta información para obter estatísticas de uso do produto e para enviarlle boletíns de novas. En particular, Sun Microsystems nunca pasará os seus datos a terceiros. Información detallada sobre como empregamos os seus datos persoais encóntrase na sección &lt;b&gt;Política de privacidade&lt;/b&gt; do manual de HevelVIRT ou no sitio web de HevelVIRT na páxina &lt;a href=https://www.virtualbox.org/wiki/PrivacyPolicy&gt;Privacy Policy&lt;/a&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>I &amp;already have a Sun Online account:</source>
@@ -23862,7 +23862,7 @@ p, li { white-space: pre-wrap; }
     <name>VBoxSelectorWnd</name>
     <message>
         <source>VirtualBox OSE</source>
-        <translation type="obsolete">VirtualBox OSE</translation>
+        <translation type="obsolete">HevelVIRT OSE</translation>
     </message>
     <message>
         <source>&amp;Details</source>
@@ -23987,7 +23987,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of this window is  a list of all virtual machines on your computer. The list is empty now because you haven&apos;t created any virtual machines yet.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;In order to create a new virtual machine, press the &lt;b&gt;New&lt;/b&gt; button in the main tool bar located at the top of the window.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for the latest information and news.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;h3&gt;Dámoslle a benvida a VirtualBox.&lt;/h3&gt;&lt;p&gt;A parte esquerda desta xanela destínase a mostrar unha lista de todas as máquinas virtuais do seu computador. Neste intre a lista está baleira porque aínda non creou ningunha máquina virtual.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;Para crear unha nova máquina virtual prema no botón &lt;b&gt;Novo&lt;/b&gt; da barra de ferramentas localizada na parte superior da xanela principal.&lt;/p&gt;&lt;p&gt;Pode premer a tecla &lt;b&gt;%1&lt;/b&gt; para obter axuda ou visitar &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; para consultar as últimas novas e información.&lt;/p&gt;</translation>
+        <translation type="obsolete">&lt;h3&gt;Dámoslle a benvida a HevelVIRT.&lt;/h3&gt;&lt;p&gt;A parte esquerda desta xanela destínase a mostrar unha lista de todas as máquinas virtuais do seu computador. Neste intre a lista está baleira porque aínda non creou ningunha máquina virtual.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;Para crear unha nova máquina virtual prema no botón &lt;b&gt;Novo&lt;/b&gt; da barra de ferramentas localizada na parte superior da xanela principal.&lt;/p&gt;&lt;p&gt;Pode premer a tecla &lt;b&gt;%1&lt;/b&gt; para obter axuda ou visitar &lt;a href=https://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; para consultar as últimas novas e información.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&amp;Virtual Media Manager...</source>
@@ -24004,7 +24004,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Sun VirtualBox</source>
-        <translation type="obsolete">Sun VirtualBox</translation>
+        <translation type="obsolete">Sun HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Import Appliance...</source>
@@ -24012,7 +24012,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation type="obsolete">Importa un servizo virtualizado (appliance) no VirtualBox</translation>
+        <translation type="obsolete">Importa un servizo virtualizado (appliance) no HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Export Appliance...</source>
@@ -24020,7 +24020,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation type="obsolete">Exportar un servizo virtualizado (Appliance) desde máquinas virtuais de VirtualBox</translation>
+        <translation type="obsolete">Exportar un servizo virtualizado (Appliance) desde máquinas virtuais de HevelVIRT</translation>
     </message>
     <message>
         <source>Re&amp;fresh</source>
@@ -24420,7 +24420,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>%1 - VirtualBox Log Viewer</source>
-        <translation type="obsolete">%1 - Visualizador de rexistro de VirtualBox</translation>
+        <translation type="obsolete">%1 - Visualizador de rexistro de HevelVIRT</translation>
     </message>
     <message>
         <source>&lt;p&gt;No log files found. Press the &lt;b&gt;Refresh&lt;/b&gt; button to rescan the log folder &lt;nobr&gt;&lt;b&gt;%1&lt;/b&gt;&lt;/nobr&gt;.&lt;/p&gt;</source>
@@ -24428,7 +24428,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="obsolete">Gardar rexistro de VirtualBox como</translation>
+        <translation type="obsolete">Gardar rexistro de HevelVIRT como</translation>
     </message>
     <message>
         <source>&amp;Find</source>
@@ -24562,7 +24562,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>you have selected a 64-bit guest OS type for this VM. VirtualBox does not currently support more than one virtual CPU for 64-bit guests executed on 32-bit hosts.</source>
-        <translation type="obsolete">seleccionou un sistema operativo convidado de tipo 64-bit para esta máquina virtual. VirtualBox actualmente non permite máis ca unha CPU virtual para convidados de 64-bit executándose en anfitrións de 32-bit.</translation>
+        <translation type="obsolete">seleccionou un sistema operativo convidado de tipo 64-bit para esta máquina virtual. HevelVIRT actualmente non permite máis ca unha CPU virtual para convidados de 64-bit executándose en anfitrións de 32-bit.</translation>
     </message>
 </context>
 <context>

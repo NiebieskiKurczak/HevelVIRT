@@ -408,7 +408,7 @@
     </message>
     <message>
         <source>Open the browser and go to the VirtualBox product web site</source>
-        <translation>פתח את הדפדפן ועבור לאתר רשת מוצר VirtualBox</translation>
+        <translation>פתח את הדפדפן ועבור לאתר רשת מוצר HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Network Operations Manager...</source>
@@ -416,7 +416,7 @@
     </message>
     <message>
         <source>&amp;About VirtualBox...</source>
-        <translation>&amp;אודות VirtualBox...</translation>
+        <translation>&amp;אודות HevelVIRT...</translation>
     </message>
     <message>
         <source>Take Sn&amp;apshot...</source>
@@ -454,7 +454,7 @@
     </message>
     <message>
         <source>Import an appliance into VirtualBox</source>
-        <translation>יבא מתקן לתוך VirtualBox</translation>
+        <translation>יבא מתקן לתוך HevelVIRT</translation>
     </message>
     <message>
         <source>&amp;Export Appliance...</source>
@@ -462,7 +462,7 @@
     </message>
     <message>
         <source>Export one or more VirtualBox virtual machines as an appliance</source>
-        <translation>יצא מכונה וירטואלית VirtualBox אחת או יותר בתור מתקן</translation>
+        <translation>יצא מכונה וירטואלית HevelVIRT אחת או יותר בתור מתקן</translation>
     </message>
     <message>
         <source>&amp;Preferences...</source>
@@ -564,7 +564,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Web Site...</source>
-        <translation>אתר רשת &amp;VirtualBox...</translation>
+        <translation>אתר רשת &amp;HevelVIRT...</translation>
     </message>
     <message>
         <source>&amp;Reset All Warnings</source>
@@ -5835,7 +5835,7 @@
     </message>
     <message>
         <source>VirtualBox Extension Pack</source>
-        <translation>חבילת הרחבות VirtualBox</translation>
+        <translation>חבילת הרחבות HevelVIRT</translation>
     </message>
 </context>
 <context>
@@ -5857,7 +5857,7 @@
     </message>
     <message>
         <source>VirtualBox User Manual</source>
-        <translation type="vanished">מדריך משתמש VirtualBox</translation>
+        <translation type="vanished">מדריך משתמש HevelVIRT</translation>
     </message>
     <message>
         <source>VirtualBox User Guide</source>
@@ -6946,7 +6946,7 @@
     </message>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation type="vanished">מנהל &amp;VirtualBox</translation>
+        <translation type="vanished">מנהל &amp;HevelVIRT</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -9610,7 +9610,7 @@
     </message>
     <message>
         <source>USB 2.0 is currently enabled for this virtual machine. However, this requires the &lt;b&gt;%1&lt;/b&gt; to be installed. Please install the Extension Pack from the VirtualBox download site or disable USB 2.0 to be able to start the machine.</source>
-        <translation type="vanished">‏USB 2.0 כעת מאופשר עבור מכונה וירטואלית זו. עם זאת, זה מצריך כי &lt;b&gt;%1&lt;/b&gt; יהיה מותקן. אנא התקן את Extension Pack מתוך אתר הורדות VirtualBox או נטרל USB 2.0 כדי שתהא לך האפשרות להתחיל את המכונה.</translation>
+        <translation type="vanished">‏USB 2.0 כעת מאופשר עבור מכונה וירטואלית זו. עם זאת, זה מצריך כי &lt;b&gt;%1&lt;/b&gt; יהיה מותקן. אנא התקן את Extension Pack מתוך אתר הורדות HevelVIRT או נטרל USB 2.0 כדי שתהא לך האפשרות להתחיל את המכונה.</translation>
     </message>
 </context>
 <context>
@@ -10388,27 +10388,27 @@
     <message>
         <source>VirtualBox - Information</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - מידע</translation>
+        <translation>HevelVIRT - מידע</translation>
     </message>
     <message>
         <source>VirtualBox - Question</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - שאלה</translation>
+        <translation>HevelVIRT - שאלה</translation>
     </message>
     <message>
         <source>VirtualBox - Warning</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - אזהרה</translation>
+        <translation>HevelVIRT - אזהרה</translation>
     </message>
     <message>
         <source>VirtualBox - Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - שגיאה</translation>
+        <translation>HevelVIRT - שגיאה</translation>
     </message>
     <message>
         <source>VirtualBox - Critical Error</source>
         <comment>msg box title</comment>
-        <translation>VirtualBox - שגיאה קריטית</translation>
+        <translation>HevelVIRT - שגיאה קריטית</translation>
     </message>
     <message>
         <source>Do not show this message again</source>
@@ -10491,7 +10491,7 @@
     </message>
     <message>
         <source>You are already running the most recent version of VirtualBox.</source>
-        <translation>אתה כבר מריץ את הגרסא האחרונה ביותר של VirtualBox.</translation>
+        <translation>אתה כבר מריץ את הגרסא האחרונה ביותר של HevelVIRT.</translation>
     </message>
     <message>
         <source>&lt;p&gt;You have &lt;b&gt;clicked the mouse&lt;/b&gt; inside the Virtual Machine display or pressed the &lt;b&gt;host key&lt;/b&gt;. This will cause the Virtual Machine to &lt;b&gt;capture&lt;/b&gt; the host mouse pointer (only if the mouse pointer integration is not currently supported by the guest OS) and the keyboard, which will make them unavailable to other applications running on your host machine.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;host key&lt;/b&gt; at any time to &lt;b&gt;uncapture&lt;/b&gt; the keyboard and mouse (if it is captured) and return them to normal operation. The currently assigned host key is shown on the status bar at the bottom of the Virtual Machine window, next to the&amp;nbsp;&lt;img src=:/hostkey_16px.png/&gt;&amp;nbsp;icon. This icon, together with the mouse icon placed nearby, indicate the current keyboard and mouse capture state.&lt;/p&gt;</source>
@@ -10503,7 +10503,7 @@
     </message>
     <message>
         <source>&lt;p&gt;A new version of VirtualBox has been released! Version &lt;b&gt;%1&lt;/b&gt; is available at &lt;a href=&quot;http://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;You can download this version using the link:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</source>
-        <translation type="vanished">&lt;p&gt;גרסא חדשה של VirtualBox שוחררה! גרסא &lt;b&gt;%1&lt;/b&gt; זמינה כעת באתר &lt;a href=&quot;http://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;באפשרותך להוריד את גרסא זו באמצעות הקישור:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;p&gt;גרסא חדשה של HevelVIRT שוחררה! גרסא &lt;b&gt;%1&lt;/b&gt; זמינה כעת באתר &lt;a href=&quot;http://www.virtualbox.org/&quot;&gt;virtualbox.org&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;באפשרותך להוריד את גרסא זו באמצעות הקישור:&lt;/p&gt;&lt;p&gt;&lt;a href=%2&gt;%3&lt;/a&gt;&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Release</source>
@@ -14155,7 +14155,7 @@
     </message>
     <message>
         <source>&lt;h3&gt;Welcome to VirtualBox!&lt;/h3&gt;&lt;p&gt;The left part of this window is  a list of all virtual machines on your computer. The list is empty now because you haven&apos;t created any virtual machines yet.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;In order to create a new virtual machine, press the &lt;b&gt;New&lt;/b&gt; button in the main tool bar located at the top of the window.&lt;/p&gt;&lt;p&gt;You can press the &lt;b&gt;%1&lt;/b&gt; key to get instant help, or visit &lt;a href=http://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; for the latest information and news.&lt;/p&gt;</source>
-        <translation type="vanished">&lt;h3&gt;ברוכים הבאים אל VirtualBox!&lt;/h3&gt;&lt;p&gt;החלק הימני של חלון זה הינו רשימה של מכונות וירטואליות שעל מחשבך. הרשימה כעת הינה ריקה מכיוון שעדיין לא יצרת אף מכונה וירטואלית.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;כדי ליצור מכונה וירטואלית חדשה, לחץ על הלחצן &lt;b&gt;חדש&lt;/b&gt; בסרגל כלים ראשי אשר ממוקם בשיאו של החלון.&lt;/p&gt;&lt;p&gt;באפשרותך ללחוץ על המקש &lt;b&gt;%1&lt;/b&gt; כדי לקבל עזרה מידית, או לבקר בכתובת &lt;a href=http://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; עבור המידע והחדשות העדכניים ביותר.&lt;/p&gt;</translation>
+        <translation type="vanished">&lt;h3&gt;ברוכים הבאים אל HevelVIRT!&lt;/h3&gt;&lt;p&gt;החלק הימני של חלון זה הינו רשימה של מכונות וירטואליות שעל מחשבך. הרשימה כעת הינה ריקה מכיוון שעדיין לא יצרת אף מכונה וירטואלית.&lt;img src=:/welcome.png align=right/&gt;&lt;/p&gt;&lt;p&gt;כדי ליצור מכונה וירטואלית חדשה, לחץ על הלחצן &lt;b&gt;חדש&lt;/b&gt; בסרגל כלים ראשי אשר ממוקם בשיאו של החלון.&lt;/p&gt;&lt;p&gt;באפשרותך ללחוץ על המקש &lt;b&gt;%1&lt;/b&gt; כדי לקבל עזרה מידית, או לבקר בכתובת &lt;a href=http://www.virtualbox.org&gt;www.virtualbox.org&lt;/a&gt; עבור המידע והחדשות העדכניים ביותר.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -14509,7 +14509,7 @@
     <name>UIShortcutConfigurationEditor</name>
     <message>
         <source>&amp;VirtualBox Manager</source>
-        <translation type="unfinished">מנהל &amp;VirtualBox</translation>
+        <translation type="unfinished">מנהל &amp;HevelVIRT</translation>
     </message>
     <message>
         <source>Virtual &amp;Machine</source>
@@ -16162,7 +16162,7 @@
     <name>UIUpdateStepVirtualBox</name>
     <message>
         <source>Checking for a new VirtualBox version...</source>
-        <translation type="vanished">כעת בודק עבור גירסה חדשה של VirtualBox...</translation>
+        <translation type="vanished">כעת בודק עבור גירסה חדשה של HevelVIRT...</translation>
     </message>
 </context>
 <context>
@@ -16805,7 +16805,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="vanished">שמור יומן VirtualBox בתור</translation>
+        <translation type="vanished">שמור יומן HevelVIRT בתור</translation>
     </message>
     <message>
         <source>&amp;Refresh</source>
@@ -16940,7 +16940,7 @@
     </message>
     <message>
         <source>Save VirtualBox Log As</source>
-        <translation type="unfinished">שמור יומן VirtualBox בתור</translation>
+        <translation type="unfinished">שמור יומן HevelVIRT בתור</translation>
     </message>
     <message>
         <source>Go to the next bookmark</source>
@@ -18696,11 +18696,11 @@
     <name>VBoxAboutDlg</name>
     <message>
         <source>VirtualBox - About</source>
-        <translation>VirtualBox - אודות</translation>
+        <translation>HevelVIRT - אודות</translation>
     </message>
     <message>
         <source>VirtualBox Graphical User Interface</source>
-        <translation>ממשק משתמש גרפי VirtualBox</translation>
+        <translation>ממשק משתמש גרפי HevelVIRT</translation>
     </message>
     <message>
         <source>Version %1</source>
@@ -19475,7 +19475,7 @@
     <name>VBoxLicenseViewer</name>
     <message>
         <source>VirtualBox License</source>
-        <translation>רשיון VirtualBox</translation>
+        <translation>רשיון HevelVIRT</translation>
     </message>
     <message>
         <source>I &amp;Agree</source>

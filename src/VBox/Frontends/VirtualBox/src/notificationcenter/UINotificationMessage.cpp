@@ -326,8 +326,7 @@ void UINotificationMessage::askUserToDownloadExtensionPack(const QString &strExt
     createMessage(
         QApplication::translate("UIMessageCenter", "Update is required ..."),
         QApplication::translate("UIMessageCenter", "<p>You have version %1 of the <b><nobr>%2</nobr></b> installed.</p>"
-                                                   "<p>You should download and install version %3 of this extension pack from "
-                                                   "Oracle!</p>").arg(strExtPackVersion, strExtPackName, strVBoxVersion));
+                                                   "<p>You should download and install a matching version %3 of this extension pack.</p>").arg(strExtPackVersion, strExtPackName, strVBoxVersion));
 }
 
 /* static */

@@ -5087,6 +5087,7 @@ void Appliance::i_importMachineGeneric(const ovf::VirtualSystem &vsysThis,
             if (LogIsEnabled())
             {
                 size_t i = 0;
+    RT_NOREF(i);
                 for (list<VirtualSystemDescriptionEntry*>::const_iterator itHD = avsdeHDs.begin();
                      itHD != avsdeHDs.end(); ++itHD, i++)
                      Log(("avsdeHDs[%zu]: strRef=%s strOvf=%s\n", i, (*itHD)->strRef.c_str(), (*itHD)->strOvf.c_str()));
@@ -6195,6 +6196,7 @@ void Appliance::i_importMachines(ImportStack &stack)
     list< ComObjPtr<VirtualSystemDescription> >::const_iterator it1;
     /* Iterate through all virtual systems of that appliance */
     size_t i = 0;
+    RT_NOREF(i);
     for (it  = reader.m_llVirtualSystems.begin(), it1  = m->virtualSystemDescriptions.begin();
          it != reader.m_llVirtualSystems.end() && it1 != m->virtualSystemDescriptions.end();
          ++it, ++it1, ++i)
