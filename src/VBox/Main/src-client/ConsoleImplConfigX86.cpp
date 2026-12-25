@@ -955,10 +955,16 @@ int Console::i_configConstructorX86(PUVM pUVM, PVM pVM, PCVMMR3VTABLE pVMM, Auto
          */
         if (enmExecEngine == VMExecutionEngine_Default)
         {
-            /* Use NEM rather than HM. */
+            /* HevelVIRT: Native First — use KVM on Linux and Hyper-V/WHPX on Windows by default. */
+#if defined(RT_OS_LINUX) || defined(RT_OS_WINDOWS)
+            BOOL fUseNativeApi = true;
+            InsertConfigInteger(pHM, "UseNEMInstead", fUseNativeApi);
+            InsertConfigInteger(pHM, "FallbackToNEM", fUseNativeApi);
+#else
             BOOL fUseNativeApi = false;
             hrc = platformX86->GetHWVirtExProperty(HWVirtExPropertyType_UseNativeApi, &fUseNativeApi); H();
             InsertConfigInteger(pHM, "UseNEMInstead", fUseNativeApi);
+#endif
         }
 
         /* Enable workaround for missing TLB flush for OS/2 guests, see ticketref:20625. */

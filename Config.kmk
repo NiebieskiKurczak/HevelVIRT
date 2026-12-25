@@ -107,6 +107,8 @@ VBOX_VENDOR       = HevelVIRT Contributors
 VBOX_VENDOR_SHORT = HevelVIRT
 VBOX_PRODUCT      = HevelVIRT
 VBOX_PUEL_PRODUCT = $(VBOX_PRODUCT) Extension Pack
+# HevelVIRT: Keep legacy VBox HM/vboxdrv hypervisor enabled as maintenance-only fallback.
+HEVELVIRT_WITH_LEGACY_HM ?= 1
 # Not all could be done automatically. Here is a list of known places which
 # have to be updated manually, please keep this up to date:
 #	src/VBox/Devices/PC/PXE/client/uinit.asm
@@ -9654,6 +9656,9 @@ ifndef VBOX_SVN_REV
   # as the $Rev: 115443 $ is not expanded, so we have to set it based on the information in the repo.
   #
   VBOX_SVN_REV_FALLBACK := $(shell $(GIT) log -1 $(PATH_ROOT)/Config.kmk | $(SED) -e 's/^[ \t]*//' -e '/svn:sync-xref-src-repo-rev\: r/!d' -e 's/svn:sync-xref-src-repo-rev\: r*//; t a; :a q')
+  ifeq ($(VBOX_SVN_REV_FALLBACK),)
+   VBOX_SVN_REV_FALLBACK := $(VBOX_SVN_REV_CONFIG_FALLBACK)
+  endif
  endif
 
  # Rule for generating a timestamp and updating the real thing on change.
@@ -9672,6 +9677,7 @@ ifndef VBOX_SVN_REV
 	-$(REDIRECT) -E 'LC_ALL=C' -wo $@.tmp -- $(GIT) log -1 $(PATH_ROOT)
 	$(SED) -e 's/^[ \t]*//' -e '/svn:sync-xref-src-repo-rev\: r/!d' -e 's/svn:sync-xref-src-repo-rev\: r*/export VBOX_SVN_REV=/; t a; :a q' --output $@ $@.tmp
 	$(QUIET)$(RM) -f $@.tmp
+	$(QUIET)test -s $@ || $(APPEND) $@ 'export VBOX_SVN_REV=$(VBOX_SVN_REV_FALLBACK)'
   else
 	$(QUIET)$(APPEND) $@ 'export VBOX_SVN_REV=$(VBOX_SVN_REV_FALLBACK)'
   endif

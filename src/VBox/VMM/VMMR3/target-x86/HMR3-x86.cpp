@@ -360,7 +360,11 @@ VMMR3_INT_DECL(int) HMR3Init(PVM pVM)
     /** @cfgm{/HM/UseNEMInstead, bool, true}
      * Don't use HM, use NEM instead. */
     bool fUseNEMInstead = false;
+#if defined(RT_OS_LINUX) || defined(RT_OS_WINDOWS)
+    rc = CFGMR3QueryBoolDef(pCfgHm, "UseNEMInstead", &fUseNEMInstead, true);
+#else
     rc = CFGMR3QueryBoolDef(pCfgHm, "UseNEMInstead", &fUseNEMInstead, false);
+#endif
     AssertRCReturn(rc, rc);
     if (fUseNEMInstead && pVM->fHMEnabled)
     {
