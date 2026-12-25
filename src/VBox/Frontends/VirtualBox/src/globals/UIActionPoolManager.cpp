@@ -4341,7 +4341,7 @@ void UIActionPoolManager::updateMenuFileTools()
         pMenu->addAction(action(UIActionIndexMN_M_File_M_Tools_T_VirtualMediaManager));
         pMenu->addAction(action(UIActionIndexMN_M_File_M_Tools_T_NetworkManager));
     }
-    pMenu->addAction(action(UIActionIndexMN_M_File_M_Tools_T_CloudProfileManager));
+    /* HevelVIRT: Oracle Cloud Profile Manager removed from Tools menu. */
     pMenu->addAction(action(UIActionIndexMN_M_File_M_Tools_T_VMActivityOverview));
     //pMenu->addAction(action(UIActionIndexMN_M_File_M_Tools_T_MachineManager));
 

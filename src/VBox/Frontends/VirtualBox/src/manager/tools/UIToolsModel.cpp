@@ -510,7 +510,7 @@ void UIToolsModel::prepareItems()
             prepareItem(UIToolType_Extensions);
             prepareItem(UIToolType_Media);
             prepareItem(UIToolType_Network);
-            prepareItem(UIToolType_Cloud);
+            /* HevelVIRT: Oracle Cloud tab removed. */
             prepareItem(UIToolType_Resources);
             prepareItem(UIToolType_Toggle);
             break;

@@ -268,8 +268,7 @@ static const VBMGCMD g_aCommands[] =
     { "convertfromraw",     HELP_CMD_CONVERTFROMRAW,    handleConvertFromRaw,       VBMG_CMD_F_NO_COM },
     { "convertdd",          HELP_CMD_CONVERTFROMRAW,    handleConvertFromRaw,       VBMG_CMD_F_NO_COM },
     { "usbdevsource",       HELP_CMD_USBDEVSOURCE,      handleUSBDevSource,         0 },
-    { "cloudprofile",       HELP_CMD_CLOUDPROFILE,      handleCloudProfile,         0 },
-    { "cloud",              HELP_CMD_CLOUD,             handleCloud,                0 },
+    /* HevelVIRT: Oracle Cloud commands (cloudprofile, cloud) removed. */
 #ifdef VBOX_WITH_UPDATE_AGENT
     { "updatecheck",        HELP_CMD_UPDATECHECK,       handleUpdateCheck,          0 },
 #endif

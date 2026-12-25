@@ -87,7 +87,7 @@ linux-bin_SOURCES = \
 	vboxdrv.sh \
 	vboxweb-service.sh \
 	VBox.sh=>VBox.sh \
-	$(if $(VBOX_WITH_PYTHON),$(PATH_ROOT)/src/VBox/Frontends/VBoxShell/vboxshell.py=>vboxshell.py,)
+	 \
 
 INSTALLS += linux-scripts
 linux-scripts_INST = $(VBOX_LNX_INST_STAGE_DIR_REL)/
@@ -230,7 +230,7 @@ VBOX_LNX_NO_STRIP = \
 		.autoreg \
 		components/VBoxXPCOMBase.xpt \
 		components/VirtualBox_XPCOM.xpt) \
-	$(if $(VBOX_WITH_PYTHON),vboxshell.py,) \
+	 \
 	$(if $(and $(VBOX_WITH_EXTPACK_VNC),$(VBOX_WITHOUT_EXTPACK_VNC_PACKING)), \
 		ExtensionPacks/VNC/ExtPack.xml \
 		ExtensionPacks/VNC/ExtPack-license.html \

@@ -288,7 +288,6 @@ EXPORTS
     _ZN17RTCRestOutputBaseD1Ev
     _ZN17RTCRestOutputBaseD2Ev
     _ZN20RTCRestClientApiBase12setServerUrlEPKc
-    _ZN20RTCRestClientApiBase14ociSignRequestEP14RTHTTPINTERNALRK9RTCString12RTHTTPMETHODS4_jP10RTCRKEYINTS4_
     _ZN20RTCRestClientApiBase15setServerSchemeEPKc
     _ZN20RTCRestClientApiBase16setServerUrlPartEPKcmmS1_m
     _ZN20RTCRestClientApiBase17setServerBasePathEPKc

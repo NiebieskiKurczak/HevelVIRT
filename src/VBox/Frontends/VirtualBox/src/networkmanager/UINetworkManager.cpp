@@ -414,6 +414,7 @@ void UINetworkManagerWidget::sltRetranslateUI()
         m_pTabWidget->setTabText(0, UINetworkManager::tr("Host-only Networks"));
         m_pTabWidget->setTabText(1, UINetworkManager::tr("NAT Networks"));
         m_pTabWidget->setTabText(2, UINetworkManager::tr("Cloud Networks"));
+        m_pTabWidget->setTabVisible(2, false);
     }
 
     /* Translate host network tree-widget: */

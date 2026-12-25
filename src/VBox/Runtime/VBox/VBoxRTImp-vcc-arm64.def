@@ -491,7 +491,6 @@ EXPORTS
     ?mutableRaw@RTCString@@QEAAPEADXZ                                           ; (public: char * __cdecl RTCString::mutableRaw(void))
     ?npos@RTCString@@2_KB DATA                                                  ; (public: static unsigned __int64 const RTCString::npos)
     ?nullValue@RTCRestOutputBase@@QEAAXXZ                                       ; (public: void __cdecl RTCRestOutputBase::nullValue(void))
-    ?ociSignRequest@RTCRestClientApiBase@@IEAAHPEAURTHTTPINTERNAL@@AEBVRTCString@@W4RTHTTPMETHOD@@1IPEAURTCRKEYINT@@1@Z  ; (protected: int __cdecl RTCRestClientApiBase::ociSignRequest(struct RTHTTPINTERNAL *,class RTCString const &,enum RTHTTPMETHOD,class RTCString const &,unsigned int,struct RTCRKEYINT *,class RTCString const &))
     ?output@RTCRestOutputPrettyToString@@UEAA_KPEBD_K@Z                         ; (public: virtual unsigned __int64 __cdecl RTCRestOutputPrettyToString::output(char const *,unsigned __int64))
     ?output@RTCRestOutputToString@@UEAA_KPEBD_K@Z                               ; (public: virtual unsigned __int64 __cdecl RTCRestOutputToString::output(char const *,unsigned __int64))
     ?outputIndentation@RTCRestOutputPrettyBase@@IEAAXXZ                         ; (protected: void __cdecl RTCRestOutputPrettyBase::outputIndentation(void))
