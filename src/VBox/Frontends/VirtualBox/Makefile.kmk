@@ -609,6 +609,7 @@ VirtualBox_QT_MOCHDRS = \
 	src/manager/tools/UIToolsView.h \
 	src/manager/tools/UIToolsItem.h \
 	src/medium/UIMediumDetailsWidget.h \
+	src/medium/UIEasyInstallCacheWidget.h \
 	src/medium/UIMediumManager.h \
 	src/activity/overview/UIVMActivityOverviewWidget.h \
 	src/activity/overview/UIVMActivityOverviewModelView.h \
@@ -647,6 +648,9 @@ VirtualBox_QT_MOCHDRS = \
 	src/wizards/newcloudvm/UIWizardNewCloudVMPageExpert.h \
 	src/wizards/newcloudvm/UIWizardNewCloudVMPageProperties.h \
 	src/wizards/newcloudvm/UIWizardNewCloudVMPageSource.h \
+	src/wizards/newvm/UIEasyInstallDownloader.h \
+	src/wizards/newvm/UIEasyInstallDialog.h \
+	src/wizards/newvm/UIWindowsIsoResolver.h \
 	src/wizards/newvm/UIWizardNewVM.h \
 	src/wizards/newvm/UIWizardNewVMNameOSTypePage.h \
 	src/wizards/newvm/UIWizardNewVMUnattendedPage.h \
@@ -1150,6 +1154,7 @@ VirtualBox_SOURCES = \
 	src/manager/tools/UIToolsView.cpp \
 	src/manager/tools/UIToolsItem.cpp \
 	src/medium/UIMediumDetailsWidget.cpp \
+	src/medium/UIEasyInstallCacheWidget.cpp \
 	src/medium/UIMediumManager.cpp \
 	src/activity/overview/UIVMActivityOverviewWidget.cpp \
 	src/activity/overview/UIVMActivityOverviewModelView.cpp \
@@ -1189,6 +1194,10 @@ VirtualBox_SOURCES = \
 	src/wizards/newcloudvm/UIWizardNewCloudVMPageExpert.cpp \
 	src/wizards/newcloudvm/UIWizardNewCloudVMPageProperties.cpp \
 	src/wizards/newcloudvm/UIWizardNewCloudVMPageSource.cpp \
+	src/wizards/newvm/UIEasyInstallCatalog.cpp \
+	src/wizards/newvm/UIEasyInstallDownloader.cpp \
+	src/wizards/newvm/UIEasyInstallDialog.cpp \
+	src/wizards/newvm/UIWindowsIsoResolver.cpp \
 	src/wizards/newvm/UIWizardNewVM.cpp \
 	src/wizards/newvm/UIWizardNewVMNameOSTypePage.cpp \
 	src/wizards/newvm/UIWizardNewVMUnattendedPage.cpp \
@@ -1628,7 +1637,7 @@ endif
 # The Qt modules we're using.
 # (The include directory and lib/framework for each module will be added by the Qt unit.)
 #
-VirtualBox_QT_MODULES = Core Gui Widgets PrintSupport StateMachine
+VirtualBox_QT_MODULES = Core Gui Widgets PrintSupport StateMachine Network
 VirtualBox_QT_MODULES.win += EntryPoint
 
 

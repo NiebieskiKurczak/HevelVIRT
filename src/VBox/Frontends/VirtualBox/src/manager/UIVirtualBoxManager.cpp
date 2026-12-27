@@ -91,6 +91,7 @@
 #include "UIWizardImportApp.h"
 #include "UIWizardNewCloudVM.h"
 #include "UIWizardNewVD.h"
+#include "UIEasyInstallDialog.h"
 #include "UIWizardNewVM.h"
 #ifdef VBOX_GUI_WITH_NETWORK_MANAGER
 # include "UIUpdateManager.h"
@@ -1247,6 +1248,14 @@ void UIVirtualBoxManager::sltPerformExit()
 
 void UIVirtualBoxManager::sltOpenWizard(WizardType enmType)
 {
+    /* Use Easy Install dialog for new VM creation when no ISO path was pre-supplied: */
+    if (enmType == WizardType_NewVM && m_strISOFilePath.isEmpty())
+    {
+        UIEasyInstallDialog dlg(this, m_strGroupName);
+        dlg.exec();
+        return;
+    }
+
     /* Create instance if not yet created: */
     if (!m_wizards.contains(enmType))
     {

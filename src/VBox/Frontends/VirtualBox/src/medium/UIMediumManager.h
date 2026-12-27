@@ -51,6 +51,7 @@ class QIDialogButtonBox;
 class QILabel;
 class QITreeWidget;
 class UIActionPool;
+class UIEasyInstallCacheWidget;
 class UIMedium;
 class UIMediumDetailsWidget;
 class UIMediumItem;
@@ -368,6 +369,8 @@ private:
         QTabWidget                  *m_pTabWidget;
         /** Holds the tab-widget tab-count. */
         const int                    m_iTabCount;
+        /** Holds the Easy Install cache tab widget. */
+        UIEasyInstallCacheWidget    *m_pCacheWidget;
         /** Holds the map of tree-widget instances. */
         QMap<int, QITreeWidget*>     m_trees;
         /** Holds whether hard-drive tab-widget have inaccessible item. */

@@ -53,6 +53,7 @@
 #include "UIMediumDetailsWidget.h"
 #include "UIMediumItem.h"
 #include "UIMediumEnumerator.h"
+#include "UIEasyInstallCacheWidget.h"
 #include "UIMediumManager.h"
 #include "UIMediumSearchWidget.h"
 #include "UIMediumTools.h"
@@ -173,6 +174,7 @@ UIMediumManagerWidget::UIMediumManagerWidget(EmbedTo enmEmbedding, UIActionPool 
     , m_fPreventChangeCurrentItem(false)
     , m_pTabWidget(0)
     , m_iTabCount(3)
+    , m_pCacheWidget(0)
     , m_fInaccessibleHD(false)
     , m_fInaccessibleCD(false)
     , m_fInaccessibleFD(false)
@@ -210,6 +212,8 @@ void UIMediumManagerWidget::sltRetranslateUI()
         m_pTabWidget->setTabText(tabIndex(UIMediumDeviceType_HardDisk), UIMediumManager::tr("&Hard disks"));
         m_pTabWidget->setTabText(tabIndex(UIMediumDeviceType_DVD), UIMediumManager::tr("&Optical disks"));
         m_pTabWidget->setTabText(tabIndex(UIMediumDeviceType_Floppy), UIMediumManager::tr("&Floppy disks"));
+        if (m_pCacheWidget)
+            m_pTabWidget->setTabText(m_iTabCount, UIMediumManager::tr("&Easy Install (cache)"));
     }
 
     /* Translate HD tree-widget: */
@@ -642,6 +646,10 @@ void UIMediumManagerWidget::sltHandleCurrentTabChanged()
     if (m_pDetailsWidget)
         m_pDetailsWidget->setCurrentType(currentMediumType());
 
+    /* Refresh Easy Install cache when its tab becomes active: */
+    if (m_pCacheWidget && m_pTabWidget && m_pTabWidget->currentIndex() == m_iTabCount)
+        m_pCacheWidget->refresh();
+
     enableClearAction();
     enableEditAction();
 
@@ -914,6 +922,9 @@ void UIMediumManagerWidget::prepareTabWidget()
         /* Create tabs: */
         for (int i = 0; i < m_iTabCount; ++i)
             prepareTab((UIMediumDeviceType)i);
+        /* Append Easy Install ISO cache tab: */
+        m_pCacheWidget = new UIEasyInstallCacheWidget(m_pTabWidget);
+        m_pTabWidget->addTab(m_pCacheWidget, UIMediumManager::tr("&Easy Install (cache)"));
         /* Configure tab-widget: */
         m_pTabWidget->setFocusPolicy(Qt::TabFocus);
         m_pTabWidget->setTabIcon(tabIndex(UIMediumDeviceType_HardDisk), m_iconHD);
@@ -1541,6 +1552,10 @@ UIMediumDeviceType UIMediumManagerWidget::currentMediumType() const
 {
     /* Invalid if tab-widget doesn't exists: */
     if (!m_pTabWidget)
+        return UIMediumDeviceType_Invalid;
+
+    /* Invalid when on the Easy Install cache tab: */
+    if (m_pTabWidget->currentIndex() >= m_iTabCount)
         return UIMediumDeviceType_Invalid;
 
     /* Return current medium type: */
